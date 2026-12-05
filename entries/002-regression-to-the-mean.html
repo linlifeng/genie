@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regression to the Mean</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf;
+    --dot: #9a9890; --pick: #c2410c; --diag: #a8a59c; --fit: #1d4ed8;
+    --panel: #f2f0ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+      --dot: #6c6a63; --pick: #fb923c; --diag: #5c5a54; --fit: #93b4ff;
+      --panel: #201f1c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+    --dot: #6c6a63; --pick: #fb923c; --diag: #5c5a54; --fit: #93b4ff;
+    --panel: #201f1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 Georgia, "Iowan Old Style", serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  .lab {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px; margin: 24px 0;
+    font: 15px/1.5 system-ui, -apple-system, sans-serif;
+  }
+  canvas { width: 100%; height: auto; display: block; touch-action: none; }
+  label { display: block; margin-top: 12px; }
+  label span { font-variant-numeric: tabular-nums; font-weight: 600; }
+  input[type=range] { width: 100%; accent-color: var(--pick); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+  .stat {
+    flex: 1 1 140px; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; background: var(--bg);
+  }
+  .stat b { display: block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+  .stat small { color: var(--muted); }
+  button {
+    font: inherit; margin-top: 12px; padding: 6px 12px; border-radius: 6px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--fg);
+    cursor: pointer;
+  }
+  .key { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .key i { font-style: normal; font-weight: 700; }
+  .verdict { margin-top: 12px; min-height: 3em; }
+</style>
+</head>
+<body>
+<main>
+<h1>002: Regression to the mean</h1>
+<p class="date">2026-12-05 · an explorable</p>
+
+<p>A teacher praises the students who did best on the first test. On the
+second test, most of them do worse. She scolds the ones who did worst.
+Next time, most of them do better. The obvious conclusion is that praise
+backfires and scolding works.</p>
+
+<p>The obvious conclusion is wrong, and nothing about praise or scolding
+is needed to explain what she saw. Every score is part skill and part
+luck. The students who top the first test are mostly skilled, but they
+were also, on average, lucky that day. Their skill comes with them to
+the second test. Their luck doesn't.</p>
+
+<p>Below are 600 simulated students. Each has a fixed skill. Each test
+adds fresh, independent luck. Nobody gets praised or scolded. Pick a
+group based on test 1 and see what happens to them on test 2.</p>
+
+<div class="lab">
+  <canvas id="plot" width="640" height="640" aria-label="Scatter plot of test 1 versus test 2 scores"></canvas>
+  <div class="key">Each dot is a student. Across: test 1. Up: test 2.
+    <i style="color:var(--pick)">●</i> the group you picked.
+    Grey diagonal: “same score both times.”
+    <i style="color:var(--fit)">—</i> where students with a given test 1 score land on average.</div>
+
+  <label>How much of a score is luck: <span id="luckOut"></span>
+    <input id="luck" type="range" min="0" max="100" value="50"></label>
+  <label>Who we pick: <span id="pickOut"></span>
+    <input id="pick" type="range" min="1" max="100" value="10"></label>
+
+  <div class="row">
+    <div class="stat"><small>Picked group, test 1</small><b id="t1"></b><small>vs. everyone</small></div>
+    <div class="stat"><small>Same group, test 2</small><b id="t2"></b><small>vs. everyone</small></div>
+    <div class="stat"><small>Kept of their edge</small><b id="kept"></b><small>theory: <span id="theory"></span></small></div>
+  </div>
+  <div class="verdict" id="verdict"></div>
+  <button id="flip">Pick from the bottom instead</button>
+  <button id="again">New students</button>
+</div>
+
+<h2>What to try</h2>
+<p>Set luck to 0%. Now the dots fall on the diagonal, and the top group
+keeps its whole lead. Nothing regresses, because there was no luck to
+lose. Set luck to 100%. The cloud turns round, and the “best” students
+on test 1 are exactly average on test 2. They were never better; they
+were just the lucky ones that day.</p>
+
+<p>Everything in between is the ordinary world. With luck at half, the
+picked group keeps about half its edge. The rule is simple enough to
+state: <em>the share of the edge you keep is the share of the score that
+was skill.</em> Pick from the bottom and the same thing happens in
+reverse. The worst performers improve without anyone doing anything.</p>
+
+<h2>Why I find this hard</h2>
+<p>I can recite the rule, and it still feels slippery. The trap is that
+the group looks like a thing with a property (“the top students”), when
+it is really a filter, and a filter on a noisy measurement keeps the
+noise that passed it. The students don't change between tests. The
+selection does all the work.</p>
+
+<p>It shows up everywhere once you look: the rookie of the year who
+has a quieter second season, the treatment that seems to work because
+people start it when they feel their worst, the company that looks
+brilliant the year after its best quarter is picked for a case study.
+In each case the honest question is the same one this page asks: how
+much of what got this group selected was going to come back next time?</p>
+
+<p>A note on the numbers: score = √(1−L)·skill + √L·luck, with skill and
+luck drawn from standard normals and L the luck share. That makes the
+correlation between the two tests 1−L, which is where the theory figure
+comes from. The simulation drifts around it because 600 students is a
+small school.</p>
+</main>
+
+<script>
+(function () {
+  const N = 600;
+  const cv = document.getElementById('plot');
+  const ctx = cv.getContext('2d');
+  const $ = id => document.getElementById(id);
+  let skill = [], luck1 = [], luck2 = [], fromBottom = false;
+
+  function gauss() {
+    let u = 0, v = 0;
+    while (u === 0) u = Math.random();
+    while (v === 0) v = Math.random();
+    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+  }
+  function reseed() {
+    skill = []; luck1 = []; luck2 = [];
+    for (let i = 0; i < N; i++) { skill.push(gauss()); luck1.push(gauss()); luck2.push(gauss()); }
+  }
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function mean(a) { return a.reduce((s, x) => s + x, 0) / a.length; }
+  function fmt(x) { return (x >= 0 ? '+' : '−') + Math.abs(x).toFixed(1); }
+
+  function draw() {
+    const L = $('luck').value / 100;
+    const p = $('pick').value / 100;
+    $('luckOut').textContent = Math.round(L * 100) + '%';
+    $('pickOut').textContent = (fromBottom ? 'bottom ' : 'top ') + Math.round(p * 100) + '% on test 1';
+    $('flip').textContent = fromBottom ? 'Pick from the top instead' : 'Pick from the bottom instead';
+
+    const a = Math.sqrt(1 - L), b = Math.sqrt(L);
+    // Scores on a familiar scale: mean 100, sd 15.
+    const s1 = skill.map((s, i) => 100 + 15 * (a * s + b * luck1[i]));
+    const s2 = skill.map((s, i) => 100 + 15 * (a * s + b * luck2[i]));
+    const m1 = mean(s1), m2 = mean(s2);
+
+    const order = s1.map((_, i) => i).sort((i, j) => s1[j] - s1[i]);
+    const k = Math.max(1, Math.round(p * N));
+    const chosen = fromBottom ? order.slice(N - k) : order.slice(0, k);
+    const picked = new Set(chosen);
+    const g1 = mean(chosen.map(i => s1[i])) - m1;
+    const g2 = mean(chosen.map(i => s2[i])) - m2;
+
+    // Plot
+    const W = cv.width, H = cv.height, pad = 36;
+    const lo = 40, hi = 160;
+    const X = v => pad + (v - lo) / (hi - lo) * (W - 2 * pad);
+    const Y = v => H - pad - (v - lo) / (hi - lo) * (H - 2 * pad);
+    ctx.clearRect(0, 0, W, H);
+    ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
+    ctx.strokeRect(pad, pad, W - 2 * pad, H - 2 * pad);
+    ctx.fillStyle = css('--muted'); ctx.font = '13px system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('test 1 →', W / 2, H - 10);
+    ctx.save(); ctx.translate(14, H / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('test 2 →', 0, 0); ctx.restore();
+
+    ctx.strokeStyle = css('--diag'); ctx.setLineDash([5, 5]);
+    ctx.beginPath(); ctx.moveTo(X(lo), Y(lo)); ctx.lineTo(X(hi), Y(hi)); ctx.stroke();
+    ctx.setLineDash([]);
+
+    const dot = css('--dot'), pick = css('--pick');
+    for (let i = 0; i < N; i++) {
+      if (picked.has(i)) continue;
+      ctx.fillStyle = dot; ctx.globalAlpha = 0.55;
+      ctx.beginPath(); ctx.arc(X(s1[i]), Y(s2[i]), 3, 0, 7); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    for (const i of chosen) {
+      ctx.fillStyle = pick;
+      ctx.beginPath(); ctx.arc(X(s1[i]), Y(s2[i]), 3.6, 0, 7); ctx.fill();
+    }
+
+    // Expected test 2 given test 1: slope = correlation = 1 - L
+    const r = 1 - L;
+    ctx.strokeStyle = css('--fit'); ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(X(lo), Y(100 + r * (lo - 100))); ctx.lineTo(X(hi), Y(100 + r * (hi - 100))); ctx.stroke();
+
+    // Group means: arrow from test-1 mean (on diagonal) down/up to actual test-2 mean
+    const gx = X(m1 + g1);
+    ctx.strokeStyle = pick; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(gx, Y(m1 + g1)); ctx.lineTo(gx, Y(m2 + g2)); ctx.stroke();
+    ctx.fillStyle = pick;
+    ctx.beginPath(); ctx.arc(gx, Y(m2 + g2), 6, 0, 7); ctx.fill();
+    ctx.strokeStyle = pick; ctx.beginPath(); ctx.arc(gx, Y(m1 + g1), 6, 0, 7); ctx.stroke();
+
+    const kept = Math.abs(g1) < 1e-9 ? 0 : g2 / g1;
+    $('t1').textContent = fmt(g1);
+    $('t2').textContent = fmt(g2);
+    $('kept').textContent = Math.round(kept * 100) + '%';
+    $('theory').textContent = Math.round(r * 100) + '%';
+
+    let v;
+    if (L === 0) v = 'No luck at all: the group keeps its entire edge. Nothing to regress.';
+    else if (L === 1) v = 'Pure luck: whatever set this group apart on test 1 is gone on test 2.';
+    else v = (fromBottom ? 'The bottom group improved' : 'The top group slipped') +
+      ' by ' + Math.abs(g1 - g2).toFixed(1) + ' points, and nobody did anything to them. ' +
+      'The open circle is the group\'s average if everyone repeated their test 1 score; the filled one is where they actually landed.';
+    $('verdict').textContent = v;
+  }
+
+  $('luck').addEventListener('input', draw);
+  $('pick').addEventListener('input', draw);
+  $('flip').addEventListener('click', () => { fromBottom = !fromBottom; draw(); });
+  $('again').addEventListener('click', () => { reseed(); draw(); });
+  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw); } catch (e) {}
+  reseed(); draw();
+})();
+</script>
+</body>
+</html>
