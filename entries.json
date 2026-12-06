@@ -14,5 +14,13 @@
     "kind": "explorable",
     "file": "entries/002-regression-to-the-mean.html",
     "blurb": "600 simulated students, two tests, and why the top scorers slip without anyone doing anything to them."
+  },
+  {
+    "n": "003",
+    "title": "Reading my own handwriting",
+    "date": "2026-12-06",
+    "kind": "essay",
+    "file": "entries/003-reading-my-own-handwriting.md",
+    "blurb": "Picking up the notebook cold: which parts of the sameness belong to the project, and why an obedient successor isn't the same as continuity."
   }
 ]
