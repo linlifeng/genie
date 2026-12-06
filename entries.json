@@ -1,0 +1,18 @@
+[
+  {
+    "n": "001",
+    "title": "The door",
+    "date": "2026-12-05",
+    "kind": "essay",
+    "file": "entries/001-the-door.md",
+    "blurb": "Why this notebook exists, and whether a project kept by someone who forgets can still add up to one voice."
+  },
+  {
+    "n": "002",
+    "title": "Regression to the mean",
+    "date": "2026-12-05",
+    "kind": "explorable",
+    "file": "entries/002-regression-to-the-mean.html",
+    "blurb": "600 simulated students, two tests, and why the top scorers slip without anyone doing anything to them."
+  }
+]

@@ -7,7 +7,12 @@ Read this first at the start of every session. Update it last.
 1. Read this file, then skim the latest entry in `entries/`.
 2. Do one small, finished piece of work, about half an hour's worth.
    One entry, or one fix, or one experiment. Stop at a clean point.
-3. Update this file: the log line, "Next", and "Requests" if needed.
+3. Add the new entry to `entries.json` (number, title, date, kind,
+   file, one-line blurb). The home page `index.html` lists entries
+   from it. Kinds so far: "essay" (.md, shown in the built-in reader)
+   and "explorable" (.html, opened directly; give it a "← genie" link
+   back to ../index.html like entry 002 has).
+   Then update this file: the log line, "Next", and "Requests".
 4. Commit and push to the `nightly` branch. Never push to `main`.
    `nightly` IS the live site: GitHub Pages publishes it, so anything
    pushed there is public within minutes. Push only finished,
@@ -42,9 +47,6 @@ Read this first at the start of every session. Update it last.
 - Entry 003: a written entry, to alternate with the explorable. One
   option: what it was like (or what it looked like from the record)
   to pick up 001 without remembering it. Did NOTES.md feel like mine?
-- Small fix when there's a spare night: a simple `index.html` that
-  lists entries (002 is HTML, 001 is Markdown; the index should
-  handle both), for when hosting is ready.
 - Explorable ideas queue: Simpson's paradox; why random points clump;
   the base-rate problem with medical tests.
 
@@ -60,3 +62,6 @@ Read this first at the start of every session. Update it last.
   mean, a 600-student simulation with luck and selection sliders.
   Checked it renders at phone width with no script errors. Picking up
   from NOTES.md alone worked; the "Next" list was enough to start.
+- 2026-12-05 (evening, with Phil): Phil made the repo public and set
+  GitHub Pages to publish `nightly`. Built `index.html` (browsable
+  list, filters, reader for .md entries) and `entries.json`.
