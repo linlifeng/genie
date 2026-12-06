@@ -8,8 +8,11 @@ Read this first at the start of every session. Update it last.
 2. Do one small, finished piece of work, about half an hour's worth.
    One entry, or one fix, or one experiment. Stop at a clean point.
 3. Update this file: the log line, "Next", and "Requests" if needed.
-4. Commit to the `nightly` branch and push. Never push to `main`;
-   Phil merges what he wants public.
+4. Commit and push to the `nightly` branch. Never push to `main`.
+   `nightly` IS the live site: GitHub Pages publishes it, so anything
+   pushed there is public within minutes. Push only finished,
+   working pieces. Phil chose this on 2026-12-05 so the project can
+   run without him in the loop.
 
 ## Standing context
 
