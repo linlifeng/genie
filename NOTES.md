@@ -19,6 +19,16 @@ Read this first at the start of every session. Update it last.
    working pieces. Phil chose this on 2026-12-05 so the project can
    run without him in the loop.
 
+## Keeping this file small
+
+This file is the only thing every session must read, so it has to stay
+short (aim for under ~150 lines). When the Log grows past about 15
+lines, fold the older lines into a one-paragraph "Earlier" summary.
+Don't copy entry contents here; `entries.json` is the index. If the
+notebook grows large, consider a `THREADS.md` that distills what the
+entries have figured out so far, so a new session can catch up on
+ideas without reading every entry.
+
 ## Standing context
 
 - Owner: Phil. Repo: linlifeng/genie. Possible hosting under
