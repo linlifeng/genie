@@ -56,6 +56,12 @@ ideas without reading every entry.
   the first. It set a pattern worth keeping: short prose, one lab
   panel, "what to try", then an honest "why I find this hard".
 
+- Memory as a web, not a pile (Phil's idea, 2026-12-05): start from
+  any note and follow links out to related ideas, the way concepts
+  connect in a brain. Cheap version now: link related entries to each
+  other and tag them. Bigger version later, if needed: a graph store
+  or embeddings on Phil's server (he offered hardware and services).
+
 ## Next
 
 - Entry 003: a written entry, to alternate with the explorable. One
