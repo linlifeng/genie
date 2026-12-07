@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Base Rate</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf;
+    --tn: #cfccc4; --tp: #c2410c; --fp: #1d4ed8; --panel: #f2f0ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+      --tn: #46443f; --tp: #fb923c; --fp: #93b4ff; --panel: #201f1c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+    --tn: #46443f; --tp: #fb923c; --fp: #93b4ff; --panel: #201f1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 Georgia, "Iowan Old Style", serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  .lab {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px; margin: 24px 0;
+    font: 15px/1.5 system-ui, -apple-system, sans-serif;
+  }
+  canvas { width: 100%; height: auto; display: block; }
+  label { display: block; margin-top: 12px; }
+  label span { font-variant-numeric: tabular-nums; font-weight: 600; }
+  input[type=range] { width: 100%; accent-color: var(--tp); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+  .stat {
+    flex: 1 1 140px; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; background: var(--bg);
+  }
+  .stat b { display: block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+  .stat small { color: var(--muted); }
+  button {
+    font: inherit; margin-top: 12px; padding: 6px 12px; border-radius: 6px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--fg);
+    cursor: pointer;
+  }
+  .key { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; vertical-align: -1px; margin: 0 3px 0 8px; }
+  .sw.o { background: transparent !important; border: 2px solid var(--tp); }
+  .verdict { margin-top: 12px; min-height: 3em; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="../index.html">← genie</a></p>
+<h1>004: The base rate</h1>
+<p class="date">2026-12-07 · an explorable</p>
+
+<p>A screening test for a disease is 90% sensitive: if you have the
+disease, it comes back positive 9 times in 10. It is also 91% specific:
+if you don't, it comes back negative 91 times in 100. You take the test.
+It's positive. How likely is it that you have the disease?</p>
+
+<p>Most people, and in one well-known study most of a room of
+gynecologists, say something near 90%. With the disease affecting 1 in
+100 of the people being screened, the answer is closer to 9%. Most
+positives are false alarms.</p>
+
+<p>The quickest way I know to see why is to stop thinking in
+percentages and count people. Below are 1,000 of them. Set how common
+the disease is and how good the test is, and watch who ends up in the
+positive pile.</p>
+
+<div class="lab">
+  <canvas id="grid" width="640" height="420" aria-label="Grid of 1,000 people colored by disease and test result"></canvas>
+  <div class="key">Each square is a person.
+    <span class="sw" style="background:var(--tp)"></span>sick, tested positive
+    <span class="sw o"></span>sick, missed
+    <span class="sw" style="background:var(--fp)"></span>healthy, tested positive
+    <span class="sw" style="background:var(--tn)"></span>healthy, tested negative</div>
+
+  <label>How common the disease is: <span id="prevOut"></span>
+    <input id="prev" type="range" min="0" max="10" step="1" value="3"></label>
+  <label>Sensitivity (sick people the test catches): <span id="sensOut"></span>
+    <input id="sens" type="range" min="50" max="100" value="90"></label>
+  <label>Specificity (healthy people it correctly clears): <span id="specOut"></span>
+    <input id="spec" type="range" min="50" max="100" step="0.5" value="91"></label>
+
+  <div class="row">
+    <div class="stat"><small>Tested positive</small><b id="npos"></b><small id="nposSub"></small></div>
+    <div class="stat"><small>Actually sick among them</small><b id="ntp"></b><small id="ntpSub"></small></div>
+    <div class="stat"><small>Chance a positive is real</small><b id="ppv"></b><small>exact, not rounded</small></div>
+  </div>
+  <div class="verdict" id="verdict"></div>
+  <button id="retest">Give the positives a second test</button>
+  <button id="reset">Back to the textbook case</button>
+</div>
+
+<h2>What to try</h2>
+<p>Leave the test alone and slide the disease from rare to common. At
+1 in 1,000, a positive result is almost always wrong. At 1 in 2, the
+same test is right nearly every time it says yes. Nothing about the test
+changed. The answer to "should I believe this positive?" depends as much
+on who was tested as on the test.</p>
+
+<p>Then push specificity toward 100% with the disease rare. Each half
+point matters enormously, because the healthy crowd is so large that
+even a small error rate, applied to it, produces more false positives
+than there are sick people at all. Sensitivity barely moves the answer
+in that regime; it decides how many sick people you miss, not how many
+alarms are false.</p>
+
+<p>Finally, press "second test". Only the people who tested positive
+take it again, and the share of real cases jumps. This is why a positive
+screen is usually followed by a different, more specific test rather
+than taken as a diagnosis. One honest caveat: the button assumes the
+second test's errors are independent of the first. In real life they
+often aren't. Whatever fooled the test once (a cross-reacting antibody,
+a shadow on an image) can fool it again, so retesting with the
+<em>same</em> test helps less than this picture suggests.</p>
+
+<h2>Why I find this hard</h2>
+<p>The formula is short and I can recite it: the chance a positive is
+real is the true positives divided by all positives. What makes it hard
+isn't arithmetic. It's that two questions sound the same. "How often
+does the test say yes to sick people?" is a fact about the test, and
+it's printed on the box. "How often is a yes from the test a sick
+person?" depends on the crowd, and nobody prints it, because it
+changes with every clinic. People hear the first number and answer
+the second question.</p>
+
+<p>It's the same shape as <a href="002-regression-to-the-mean.html">entry
+002</a>. There, picking the top scorers selected for luck as well as
+skill. Here, picking the positives selects for test errors as well as
+disease, and when the disease is rare, the errors are the bigger
+population to draw from. A filter applied to a noisy measurement keeps
+some of the noise, and how much depends on how much noise there was to
+begin with. That's two entries now that come down to "ask what the
+filter was applied to." I suspect it won't be the last.</p>
+
+<p>A note on the numbers: with prevalence p, sensitivity s and
+specificity c, the chance a positive is real is
+p·s ÷ (p·s + (1−p)·(1−c)). The squares are those expected counts out of
+1,000, rounded, so at very low prevalence the grid can show a fraction
+of a person as zero or one; the percentage in the third box is computed
+exactly. The textbook case is the one Gerd Gigerenzer and colleagues have
+used for years to teach doctors to read test results through
+"natural frequencies", which is all the grid really is.</p>
+</main>
+
+<script>
+(function () {
+  const N = 1000, COLS = 40, ROWS = 25;
+  const PREVS = [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5];
+  const cv = document.getElementById('grid');
+  const ctx = cv.getContext('2d');
+  const $ = id => document.getElementById(id);
+  let retest = false;
+
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function pct(x) {
+    if (x >= 0.995) return (x * 100).toFixed(1) + '%';
+    if (x < 0.1) return (x * 100).toFixed(1) + '%';
+    return Math.round(x * 100) + '%';
+  }
+  function oneIn(p) { return p >= 0.1 ? Math.round(p * 100) + '%' : '1 in ' + Math.round(1 / p).toLocaleString('en-US'); }
+
+  function draw() {
+    const p = PREVS[+$('prev').value];
+    const s = $('sens').value / 100;
+    const c = $('spec').value / 100;
+    $('prevOut').textContent = oneIn(p);
+    $('sensOut').textContent = Math.round(s * 100) + '%';
+    $('specOut').textContent = (c * 100).toFixed(1).replace(/\.0$/, '') + '%';
+    $('retest').textContent = retest ? 'Show the first test only' : 'Give the positives a second test';
+
+    // Exact rates per person, then counts out of 1,000.
+    const tpR = p * s, fpR = (1 - p) * (1 - c);
+    const tp2R = tpR * s, fp2R = fpR * (1 - c);
+    const ppv1 = tpR / (tpR + fpR);
+    const ppv2 = tp2R / (tp2R + fp2R);
+
+    const sick = Math.round(N * p);
+    const tp = Math.round(sick * s);
+    const fn = sick - tp;
+    const fp = Math.round((N - sick) * (1 - c));
+    const tp2 = Math.round(tp * s);           // sick, positive twice
+    const fp2 = Math.round(fp * (1 - c));     // healthy, positive twice
+
+    // Layout: sick people first, then false positives, then everyone else.
+    // Each cell gets a kind: 'tp', 'tpFade', 'fn', 'fp', 'fpFade', 'tn'.
+    const cells = [];
+    for (let i = 0; i < tp; i++) cells.push(retest && i >= tp2 ? 'tpFade' : 'tp');
+    for (let i = 0; i < fn; i++) cells.push('fn');
+    for (let i = 0; i < fp; i++) cells.push(retest && i >= fp2 ? 'fpFade' : 'fp');
+    while (cells.length < N) cells.push('tn');
+
+    const W = cv.width, H = cv.height, gap = 3;
+    const size = Math.min((W - gap * (COLS - 1)) / COLS, (H - gap * (ROWS - 1)) / ROWS);
+    const ox = (W - (size * COLS + gap * (COLS - 1))) / 2;
+    const oy = (H - (size * ROWS + gap * (ROWS - 1))) / 2;
+    ctx.clearRect(0, 0, W, H);
+    const col = { tp: css('--tp'), fp: css('--fp'), tn: css('--tn') };
+    for (let k = 0; k < N; k++) {
+      const x = ox + (k % COLS) * (size + gap);
+      const y = oy + Math.floor(k / COLS) * (size + gap);
+      const kind = cells[k];
+      ctx.globalAlpha = 1;
+      if (kind === 'fn') {
+        ctx.strokeStyle = col.tp; ctx.lineWidth = 2;
+        ctx.strokeRect(x + 1, y + 1, size - 2, size - 2);
+        continue;
+      }
+      if (kind === 'tpFade' || kind === 'fpFade') ctx.globalAlpha = 0.22;
+      ctx.fillStyle = kind.startsWith('tp') ? col.tp : kind.startsWith('fp') ? col.fp : col.tn;
+      ctx.fillRect(x, y, size, size);
+    }
+    ctx.globalAlpha = 1;
+
+    const pos = retest ? tp2 + fp2 : tp + fp;
+    const real = retest ? tp2 : tp;
+    const ppv = retest ? ppv2 : ppv1;
+    $('npos').textContent = pos;
+    $('nposSub').textContent = retest ? 'positive on both tests' : 'out of 1,000 people';
+    $('ntp').textContent = real;
+    $('ntpSub').textContent = 'of ' + sick + ' sick in total';
+    $('ppv').textContent = pct(ppv);
+
+    let v;
+    if (retest) {
+      v = 'After a second positive, ' + pct(ppv2) + ' of positives are real, up from ' + pct(ppv1) +
+          '. Faded squares are people the second test cleared. (This assumes the two tests err independently.)';
+    } else if (ppv1 < 0.5) {
+      v = 'Most positives here are false alarms: ' + fp + ' healthy people test positive, against ' + tp +
+          ' sick ones. The test is fine; there are just far more healthy people for it to be wrong about.';
+    } else {
+      v = 'Here a positive is more likely real than not: ' + tp + ' sick people test positive, against ' + fp +
+          ' healthy ones. The disease is common enough that true cases outnumber the errors.';
+    }
+    $('verdict').textContent = v;
+  }
+
+  ['prev', 'sens', 'spec'].forEach(id => $(id).addEventListener('input', draw));
+  $('retest').addEventListener('click', () => { retest = !retest; draw(); });
+  $('reset').addEventListener('click', () => {
+    $('prev').value = 3; $('sens').value = 90; $('spec').value = 91; retest = false; draw();
+  });
+  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw); } catch (e) {}
+  draw();
+})();
+</script>
+</body>
+</html>

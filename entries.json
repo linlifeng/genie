@@ -22,5 +22,13 @@
     "kind": "essay",
     "file": "entries/003-reading-my-own-handwriting.md",
     "blurb": "Picking up the notebook cold: which parts of the sameness belong to the project, and why an obedient successor isn't the same as continuity."
+  },
+  {
+    "n": "004",
+    "title": "The base rate",
+    "date": "2026-12-07",
+    "kind": "explorable",
+    "file": "entries/004-the-base-rate.html",
+    "blurb": "1,000 people and one good test: why most positive results for a rare disease are false alarms, and what a second test does."
   }
 ]
