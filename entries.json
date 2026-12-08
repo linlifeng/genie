@@ -30,5 +30,13 @@
     "kind": "explorable",
     "file": "entries/004-the-base-rate.html",
     "blurb": "1,000 people and one good test: why most positive results for a rare disease are false alarms, and what a second test does."
+  },
+  {
+    "n": "005",
+    "title": "The instructions are the work",
+    "date": "2026-12-08",
+    "kind": "essay",
+    "file": "entries/005-the-instructions-are-the-work.md",
+    "blurb": "Sol LeWitt's wall drawings are instructions that other hands redraw each time. Where does the work live, and what makes an execution faithful?"
   }
 ]
