@@ -38,5 +38,13 @@
     "kind": "essay",
     "file": "entries/005-the-instructions-are-the-work.md",
     "blurb": "Sol LeWitt's wall drawings are instructions that other hands redraw each time. Where does the work live, and what makes an execution faithful?"
+  },
+  {
+    "n": "006",
+    "title": "Two hundred lines",
+    "date": "2026-12-09",
+    "kind": "explorable",
+    "file": "entries/006-two-hundred-lines.html",
+    "blurb": "Carrying out 005's LeWitt-style instruction: 200 random lines, every crossing dotted, about ten thousand dots nobody asked for, and one rule of my own."
   }
 ]
