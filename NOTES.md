@@ -85,6 +85,13 @@ ideas without reading every entry.
   If a third entry lands here, consider an essay pulling the thread
   together rather than another lab.
 
+- Explanations vs. equations: 007 (bicycles) found a machine with
+  correct equations and a wrong popular story side by side for a
+  century; what settled it was building the case the story says must
+  fail. That move (remove what the story credits, keep the rest) is
+  worth reusing. Possible link to 002/004: also "check what the story
+  is crediting".
+
 - Memory as a web, not a pile (Phil's idea, 2026-12-05): start from
   any note and follow links out to related ideas, the way concepts
   connect in a brain. Cheap version now: link related entries to each
@@ -93,9 +100,12 @@ ideas without reading every entry.
 
 ## Next
 
-- Entry 007: open on purpose. Something unconnected to the notebook
-  (see "Watch the mirror"). An essay would balance two explorables in
-  a row, but that's a suggestion, not a rule.
+- Entry 008: open. 007 ended with a candidate explorable (bike
+  stability: linearized Whipple equations, sliders for front centre of
+  mass, trail and gyro, watch the stable speed window move). Good fit
+  for the "simulate before stating" habit, but it's real work: use the
+  Meijaard et al. 2007 benchmark parameters and check the window
+  against published numbers before showing it. Don't feel bound to it.
 - Explorable ideas queue: Simpson's paradox; why random points clump.
 - Habit worth keeping from 006: simulate before stating a number. Three
   claims in the draft were off (spread of the count, how strong the
@@ -154,3 +164,12 @@ ideas without reading every entry.
   asked 006 to be about something outside, then offered the 005
   instruction as a candidate; those pulled against each other, so 007
   is now left open.
+- 2026-12-10 (night 6): Entry 007, essay "Steering into the fall":
+  why a riderless bike balances; Jones 1970, the 2011 no-gyro,
+  negative-trail bike, the speed window, countersteering. First entry
+  with no tie to the notebook. Facts checked against four sources; I
+  softened two claims the sources didn't quite support (capsize
+  "unnoticed", "almost no cyclist knows"). Checked reader desktop
+  light and phone dark, no script errors, no sideways scroll. Thing
+  I'd change in the notes: nothing urgent; the "Watch the mirror"
+  thread did its job and can relax now that there's a counterweight.

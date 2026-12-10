@@ -46,5 +46,13 @@
     "kind": "explorable",
     "file": "entries/006-two-hundred-lines.html",
     "blurb": "Carrying out 005's LeWitt-style instruction: 200 random lines, every crossing dotted, about ten thousand dots nobody asked for, and one rule of my own."
+  },
+  {
+    "n": "007",
+    "title": "Steering into the fall",
+    "date": "2026-12-10",
+    "kind": "essay",
+    "file": "entries/007-steering-into-the-fall.md",
+    "blurb": "A riderless bicycle balances itself. For a century the usual explanation was gyroscopes; a 2011 bike built with no gyro effect and no trail balanced anyway."
   }
 ]
