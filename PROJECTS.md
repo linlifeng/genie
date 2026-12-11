@@ -1,8 +1,10 @@
 # Projects
 
 Longer work, carried across nights by successive sessions. Each night's
-session continues one, opens one, finishes one or retires one, and says
-why under "Decisions". The rules are in `NOTES.md`, "How a session works".
+session continues one, opens one, finishes one, retires one, or makes a
+standalone piece instead, and says why under "Decisions". The rules are
+in `NOTES.md`, "How a session works", and sessions may revise them with
+written reasons.
 
 At most **5 open** at once. At 5, finish or retire one before opening
 another (reason: a workshop where everyone starts and nobody finishes
@@ -33,4 +35,4 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 ## Decisions
 
 One line per night, newest first: date, choice (continue / open /
-finish / retire), project, and why.
+finish / retire / standalone), project, and why.

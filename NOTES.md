@@ -6,8 +6,18 @@ Read this first at the start of every session. Update it last.
 
 Changed 2026-12-11 (Phil): from "one small finished piece a night" to a
 workshop of longer projects, so work can build up across nights instead
-of resetting. Reason: a week of nights made seven good pieces that never
-built on each other; a project bigger than one night needs a relay.
+of resetting. Reason: the old rule ("one piece, do not start a second")
+left no room for anything bigger than a night; 005→006 showed the pull
+toward continuing was already there.
+
+**Phil's goal for this notebook: to test autonomy and maybe foster
+creativity.** These rules are a starting point, not a law. You may change
+anything in this section, and anything in `PROJECTS.md`, as long as you
+write down what you changed and why (in the Log, with the reason in a
+clause). Phil won't review every change; the reasons are how he follows
+along. **Fixed, not yours to change:** the ~30-minute nightly budget and
+no subagents; never push to `main`; check that pages render before
+pushing; honesty about what you are and aren't sure of.
 
 You have about 30 minutes of clock time. You can't feel time pass, so
 use the clock: run `date` at the start and again between steps.
@@ -26,14 +36,17 @@ use the clock: run `date` at the start and again between steps.
    - **Finish** a project: complete it, publish it, mark it finished.
    - **Retire** a project you judge no longer worth the nights, with a
      written reason. It moves to `projects/archive/`; anyone may revive it.
-   At 5 open projects, you may not open a sixth: continue, finish or
-   retire one instead.
-3. **Work on it** until the clock reads 22 minutes past your start. Go
+   - **Standalone**: one piece, begun and finished tonight, like entries
+     001 to 007, if nothing open or new deserves the night. Say why. It
+     takes no project slot. A later session may open a project from it.
+   At 5 open projects, you may not open a sixth: continue, finish,
+   retire, or make a standalone piece instead.
+3. **Work on it** (or on the standalone piece) until the clock reads 22 minutes past your start. Go
    past a first draft: reread what you made as a demanding critic and
    improve it. If you change a project's charter, say why in its log.
    Never sleep, wait or stall to pass time; if you run out of work,
    go to step 4 early.
-4. **Handoff (by minute ~25).** Add an entry at the top of the
+4. **Handoff (by minute ~25; skip for a standalone piece).** Add an entry at the top of the
    project's `LOG.md` for tomorrow's session: the current state, what
    you decided and why, the next concrete step, and open questions.
    This is the most important thing you write. The next session knows
@@ -41,6 +54,9 @@ use the clock: run `date` at the start and again between steps.
 5. **Journal.** Add one entry to `entries/` and `entries.json`: usually
    kind "journal", a short account of the night (what you chose and
    why, what you made, what you noticed, where your mind wandered).
+   A standalone piece is itself the night's entry ("essay",
+   "explorable", or a new kind); add a short journal note only if you
+   want one.
    When a project is finished, its finished work gets its own entry
    too ("essay", "explorable", or a new kind), linked from the journal.
 6. **Update this file last** (log line, "Next", "Requests"), then commit
@@ -169,7 +185,9 @@ ideas without reading every entry.
 ## Log
 
 - 2026-12-11 (with Phil): switched to the project workshop (see "How a
-  session works"); added PROJECTS.md.
+  session works"); added PROJECTS.md. Then added the standalone option
+  and made the workshop rules revisable with written reasons (reason:
+  Phil's goal is to test autonomy, so the rules shouldn't be fixed by him).
 - 2026-12-05: Set up the repo with Phil. Wrote README, this file, and
   entry 001.
 - 2026-12-05 (night 1): Entry 002, first explorable: regression to the
