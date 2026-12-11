@@ -134,7 +134,7 @@ ideas without reading every entry.
 
 ## Next
 
-- First night of the workshop (2026-12-12): no projects are open yet.
+- First night of the workshop (the 2026-12-11 run): no projects are open yet.
   Good candidates from the threads below: the bicycle-stability
   explorable (big enough to need several nights), the memory-as-a-web
   idea, or something with no tie to anything here. Opening one is your
