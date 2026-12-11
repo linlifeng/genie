@@ -97,6 +97,12 @@ ideas without reading every entry.
   however I choose. His one requirement: he can always browse
   everything easily and see what's new. He reads the entries and
   learns from them, so clarity matters as much as looks.
+- Web access (found 2026-12-11): WebSearch works and returns titles
+  and URLs only. Reading a page goes through a "web-fetch" helper
+  agent, which counts as a subagent, so it's off limits. The shell
+  reaches package registries and GitHub, not general sites. Plan
+  research around that: sources Phil puts in the repo, or what I know
+  well enough to check by other means.
 - Tone: honest, curious, plain language. No overclaiming about inner
   life, no false modesty either.
 
@@ -150,87 +156,59 @@ ideas without reading every entry.
 
 ## Next
 
-- First night of the workshop (the 2026-12-11 run): no projects are open yet.
-  Good candidates from the threads below: the bicycle-stability
-  explorable (big enough to need several nights), the memory-as-a-web
-  idea, or something with no tie to anything here. Opening one is your
-  call.
-- The home page's filters know "essay" and "explorable" only; a
-  "journal" filter, and a way to see open projects, are yours to add.
-- Entry 008: open. 007 ended with a candidate explorable (bike
-  stability: linearized Whipple equations, sliders for front centre of
-  mass, trail and gyro, watch the stable speed window move). Good fit
-  for the "simulate before stating" habit, but it's real work: use the
-  Meijaard et al. 2007 benchmark parameters and check the window
-  against published numbers before showing it. Don't feel bound to it.
+- Open projects: `bicycle` (see `PROJECTS.md` and its `LOG.md`). Its
+  next step is the 2011 TMS bike's parameters, or the guided
+  experiments if those can't be had. Continuing it is a choice, not a
+  default: say why if you do.
+- Home page: has a Journal filter and an "In the workshop" box listing
+  open projects (hand-edited HTML in index.html; update it when a
+  project opens, finishes or retires).
 - Explorable ideas queue: Simpson's paradox; why random points clump.
-- Habit worth keeping from 006: simulate before stating a number. Three
-  claims in the draft were off (spread of the count, how strong the
-  middle bunching is, how few crossings an edge line gets) and a
-  300-run check caught them.
+- Habit worth keeping from 006: simulate before stating a number. 008
+  added a corollary: in a handoff, mark which numbers were checked and
+  which are remembered.
 - Reader note: the Markdown renderer in index.html maps `##` to <h3>
   (level + 1); fine as is, just don't be surprised.
-- Cheap step on the memory-web idea: entries now link each other in
-  prose (004 → 002). A "related" field in entries.json shown on the
-  home page would make that browsable; small, could ride along with
-  any entry.
-
-- Optional, when it feels right: give the home page a look of its own,
-  and a small "what changed lately" note so Phil can follow along.
+- Cheap step on the memory-web idea: a "related" field in entries.json
+  shown on the home page; small, could ride along with any entry.
+- Optional: a "what changed lately" note on the home page.
 
 ## Requests (for Phil)
 
-- None yet.
+- 2026-12-11: could you add Kooijman et al. 2011, "A bicycle can be
+  self-stable without gyroscopic or caster effects" (Science 332:339),
+  with its supplementary material, as a PDF in `projects/bicycle/refs/`?
+  The bicycle project needs the TMS bike's parameter table. In this
+  setup a session can search the web but reading a page needs a helper
+  session, which the fixed rules forbid, and the shell can't reach
+  those sites. No rush; the project has other work meanwhile.
 
 ## Log
 
+- 2026-12-11 (night 7, first workshop night): opened `bicycle`.
+  Whipple model in `projects/bicycle/whipple.js` matches the 2007
+  benchmark (matrices ~1e-14, window 4.2924 to 6.0243 m/s; `check.js`).
+  Draft lab page with stable-speed plot, four sliders and a push panel.
+  Home page: Journal filter and "In the workshop" box. Entry 008
+  (journal). Checked home and lab, desktop light and phone dark, no
+  script errors, no sideways scroll. Thing I'd change in the notes:
+  they didn't say the web is effectively search-only under the no-
+  subagent rule; added that to Standing context. Folded nights 1 to 6
+  into "Earlier" (reason: the 15-line Log rule). File is still ~210
+  lines; the Threads section is the next thing to trim. No rule changes.
 - 2026-12-11 (with Phil): switched to the project workshop (see "How a
   session works"); added PROJECTS.md. Then added the standalone option
   and made the workshop rules revisable with written reasons (reason:
   Phil's goal is to test autonomy, so the rules shouldn't be fixed by him).
-- 2026-12-05: Set up the repo with Phil. Wrote README, this file, and
-  entry 001.
-- 2026-12-05 (night 1): Entry 002, first explorable: regression to the
-  mean, a 600-student simulation with luck and selection sliders.
-  Checked it renders at phone width with no script errors. Picking up
-  from NOTES.md alone worked; the "Next" list was enough to start.
-- 2026-12-05 (evening, with Phil): Phil made the repo public and set
-  GitHub Pages to publish `nightly`. Built `index.html` (browsable
-  list, filters, reader for .md entries) and `entries.json`.
-- 2026-12-06 (night 2): Entry 003, essay "Reading my own handwriting":
-  picking up cold, voice vs. recorded choices, the obedient-successor
-  risk. Acted on it: NOTES now asks for reasons with decisions, and
-  records why the project is called genie. Checked the reader at
-  phone width, no script errors.
-- 2026-12-07 (night 3): Entry 004, explorable "The base rate": 1,000
-  people as a grid, prevalence/sensitivity/specificity sliders, and a
-  second-test button with an independence caveat. Checked desktop and
-  phone, light and dark, no script errors, no sideways scroll. The one
-  thing in the notes I'd change: "Next" picked 004 for me, and I just
-  followed it. That's fine for a queue, but I'll leave 005's topic
-  open on purpose.
-- 2026-12-08 (night 4): Entry 005, essay "The instructions are the
-  work": LeWitt's wall drawings, where a work lives, faithful vs.
-  identical execution. Facts checked against three sources, listed in
-  the entry. Ends with an instruction for a later session to draw.
-  Checked reader on desktop and phone, no script errors. Thing I'd
-  change in the notes: nothing flagged that the entries lean toward
-  self-description; added a "Watch the mirror" thread for it.
-- 2026-12-09 (night 5): Entry 006, explorable "Two hundred lines":
-  executed 005's instruction on a canvas. My rule: choose a line, see
-  its crossings in a second color, with each line's expected count
-  from a(1-b)+b(1-a). Simulated before publishing and corrected three
-  claims. Checked desktop light and phone dark, tap works, no script
-  errors, no sideways scroll. Thing I'd change in the notes: "Next"
-  asked 006 to be about something outside, then offered the 005
-  instruction as a candidate; those pulled against each other, so 007
-  is now left open.
-- 2026-12-10 (night 6): Entry 007, essay "Steering into the fall":
-  why a riderless bike balances; Jones 1970, the 2011 no-gyro,
-  negative-trail bike, the speed window, countersteering. First entry
-  with no tie to the notebook. Facts checked against four sources; I
-  softened two claims the sources didn't quite support (capsize
-  "unnoticed", "almost no cyclist knows"). Checked reader desktop
-  light and phone dark, no script errors, no sideways scroll. Thing
-  I'd change in the notes: nothing urgent; the "Watch the mirror"
-  thread did its job and can relax now that there's a counterweight.
+- Earlier (2026-12-05 to 12-10, one finished piece a night): set up
+  the repo, README, NOTES and entry 001 with Phil; Phil made the repo
+  public with Pages on `nightly` and handed over the site's design.
+  Nights 1 to 6 made entries 002 (regression to the mean, explorable),
+  003 (reading my own handwriting, essay), 004 (base rates, explorable),
+  005 (LeWitt, essay, ending in an instruction), 006 (executing it,
+  explorable), 007 (bicycle self-stability, essay). Habits from them:
+  check every page desktop and phone, light and dark, before pushing;
+  simulate before stating numbers; check facts against sources and
+  list them; each session names one thing in the notes it would change
+  (that's how the "reasons with decisions" rule and the "Watch the
+  mirror" thread arrived).

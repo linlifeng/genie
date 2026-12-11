@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bicycle lab (work in progress)</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf;
+    --accent: #c2410c; --blue: #1d4ed8; --panel: #f2f0ea; --ok: #dcefdc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+      --accent: #fb923c; --blue: #93b4ff; --panel: #201f1c; --ok: #1f3323;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+    --accent: #fb923c; --blue: #93b4ff; --panel: #201f1c; --ok: #1f3323;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .wip { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border: 1px dashed var(--line); border-radius: 8px; padding: 8px 12px; }
+  .lab { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin: 24px 0; font: 15px/1.5 system-ui, -apple-system, sans-serif; }
+  canvas { width: 100%; height: auto; display: block; background: var(--bg); border-radius: 6px; }
+  label { display: block; margin-top: 12px; }
+  label span { font-variant-numeric: tabular-nums; font-weight: 600; }
+  input[type=range] { width: 100%; accent-color: var(--accent); }
+  button { font: inherit; margin-top: 12px; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+  .verdict { margin-top: 12px; font-size: 1.05rem; min-height: 1.6em; }
+  .key { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: -1px; margin: 0 3px 0 10px; }
+  .sw.band { border-radius: 2px; background: var(--ok); border: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+  <p class="back"><a href="../../">← genie</a></p>
+  <h1>Bicycle lab</h1>
+  <p class="wip">Work in progress, part of an open project (see <a href="https://github.com/linlifeng/genie/blob/nightly/projects/bicycle/CHARTER.md">charter</a> and <a href="https://github.com/linlifeng/genie/blob/nightly/projects/bicycle/LOG.md">log</a>). The model underneath is checked; the explanation around it isn't written yet.</p>
+
+  <p>A riderless bicycle, modelled the standard way (the linearized "Whipple" model, with the benchmark bicycle of Meijaard et al. 2007). For each forward speed the model has four eigenvalues. When every one has a negative real part, a small wobble dies out on its own and the bicycle balances itself. The green band is the range of speeds where that happens.</p>
+
+  <div class="lab" id="lab">
+    <canvas id="plot" width="1280" height="760" aria-label="Real parts of the four eigenvalues against forward speed"></canvas>
+    <div class="key"><span class="sw" style="background:var(--accent)"></span>weave (an oscillation)<span class="sw" style="background:var(--fg)"></span>non-oscillating motion<span class="sw" style="background:var(--blue);opacity:.5"></span>weave frequency (imaginary part)<span class="sw band"></span>self-stable</div>
+    <div class="verdict" id="verdict" aria-live="polite"></div>
+
+    <label>Trail: <span id="cV"></span> cm <input type="range" id="c" min="-10" max="20" step="0.5" value="8"></label>
+    <label>Steering axis tilt from vertical: <span id="lV"></span>° <input type="range" id="l" min="0" max="40" step="0.5" value="18"></label>
+    <label>Wheel spin inertia (gyroscopic effect): <span id="gV"></span>× <input type="range" id="gy" min="0" max="3" step="0.05" value="1"></label>
+    <label>Move the handlebar's mass forward (+) or back (−): <span id="hV"></span> cm <input type="range" id="h" min="-30" max="30" step="1" value="0"></label>
+    <button id="reset">Reset to the benchmark bicycle</button>
+  </div>
+
+  <h2 style="font-size:1.2rem;margin-top:32px">Give it a push</h2>
+  <p>The plot above is a summary. Here is what it summarizes: the same bicycle, rolling at one speed, gets a small sideways shove (a lean rate of 0.5 rad/s). Watch whether the lean and the steering die away or grow. It uses the slider settings above.</p>
+  <div class="lab">
+    <canvas id="push" width="1280" height="560" aria-label="Lean and steer angles over six seconds after a push"></canvas>
+    <div class="key"><span class="sw" style="background:var(--accent)"></span>lean<span class="sw" style="background:var(--blue)"></span>steer (degrees; the model is only trustworthy for small angles)</div>
+    <div class="verdict" id="pushV" aria-live="polite"></div>
+    <label>Speed: <span id="vV"></span> m/s <input type="range" id="v" min="0.5" max="10" step="0.1" value="5"></label>
+  </div>
+
+  <p class="key">Checks: with the benchmark values this page's model reproduces the published matrices to about 1e-14 and the published stable window, 4.2924 to 6.0243 m/s (<code>check.js</code> in this folder). Changing the sliders leaves the published case, so those numbers are this model's, not the paper's.</p>
+</main>
+<script src="whipple.js"></script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const B = Whipple.BENCHMARK;
+  const VMAX = 10, YMAX = 10;
+  const cv = $('plot'), ctx = cv.getContext('2d');
+
+  function params() {
+    const p = Object.assign({}, B);
+    p.c = +$('c').value / 100;
+    p.lambda = +$('l').value * Math.PI / 180;
+    const k = +$('gy').value;
+    p.IRyy = B.IRyy * k; p.IFyy = B.IFyy * k;
+    p.xH = B.xH + +$('h').value / 100;
+    return p;
+  }
+  const kOf = c => Math.max(1, (12.5 * c.width / (c.clientWidth || c.width)) / 26);
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+  function draw() {
+    $('cV').textContent = (+$('c').value).toFixed(1);
+    $('lV').textContent = (+$('l').value).toFixed(1);
+    $('gV').textContent = (+$('gy').value).toFixed(2);
+    $('hV').textContent = $('h').value;
+    const p = params(), m = Whipple.matrices(p);
+    const k = kOf(cv), W = cv.width, H = cv.height, L = 90 * k, R = 24, T = 24, Bm = 80 * k;
+    const X = v => L + (v / VMAX) * (W - L - R), Y = y => T + (1 - (y + YMAX) / (2 * YMAX)) * (H - T - Bm);
+    ctx.clearRect(0, 0, W, H);
+    ctx.font = (26 * k) + 'px system-ui, sans-serif';
+
+    // stable band
+    const edges = Whipple.stableWindow(m, p.g, VMAX, 1000);
+    let start = Whipple.stable(m, 0, p.g) ? 0 : null; const bands = [];
+    for (const e of edges) { if (e.entering) start = e.v; else { bands.push([start, e.v]); start = null; } }
+    if (start !== null) bands.push([start, VMAX]);
+    ctx.fillStyle = css('--ok');
+    for (const [a, b] of bands) ctx.fillRect(X(a), T, X(b) - X(a), H - T - Bm);
+
+    // axes and grid
+    ctx.strokeStyle = css('--line'); ctx.fillStyle = css('--muted'); ctx.lineWidth = 2;
+    for (let v = 0; v <= VMAX; v += 2) { ctx.beginPath(); ctx.moveTo(X(v), T); ctx.lineTo(X(v), H - Bm); ctx.stroke(); ctx.textAlign = 'center'; ctx.fillText(v, X(v), H - Bm + 34 * k); }
+    for (let y = -YMAX; y <= YMAX; y += 5) { ctx.beginPath(); ctx.moveTo(L, Y(y)); ctx.lineTo(W - R, Y(y)); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(y, L - 12, Y(y) + 9 * k); }
+    ctx.strokeStyle = css('--fg'); ctx.beginPath(); ctx.moveTo(L, Y(0)); ctx.lineTo(W - R, Y(0)); ctx.stroke();
+    ctx.textAlign = 'center'; ctx.fillText('forward speed (m/s)', (L + W - R) / 2, H - 12);
+    ctx.save(); ctx.translate(26 * k, (T + H - Bm) / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('growth rate (1/s)', 0, 0); ctx.restore();
+
+    // eigenvalues
+    const fg = css('--fg'), ac = css('--accent'), bl = css('--blue');
+    for (let i = 0; i <= 500; i++) {
+      const v = (VMAX * i) / 500;
+      for (const z of Whipple.eigenvalues(m, v, p.g)) {
+        if (z.im > 0) { ctx.globalAlpha = 0.45; ctx.fillStyle = bl; dot(X(v), Y(z.im), 3); ctx.globalAlpha = 1; }
+        if (z.im < 0) continue; // draw each conjugate pair's real part once
+        ctx.fillStyle = z.im ? ac : fg; dot(X(v), Y(z.re), 3.5);
+      }
+    }
+    function dot(x, y, r) { if (y < T || y > H - Bm) return; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); }
+
+    const f = x => x.toFixed(2);
+    $('verdict').textContent = bands.length
+      ? 'Balances itself from ' + bands.map(([a, b]) => `${f(a)} to ${b >= VMAX ? 'beyond ' + VMAX : f(b)} m/s`).join(', and from ') + '.'
+      : 'No self-stable speed between 0 and ' + VMAX + ' m/s.';
+  }
+  const pc = $('push'), px = pc.getContext('2d');
+  function drawPush() {
+    const v = +$('v').value; $('vV').textContent = v.toFixed(1);
+    const p = params(), m = Whipple.matrices(p);
+    const s = Whipple.simulate(m, v, p.g, [0, 0, 0.5, 0], 6);
+    const k = kOf(pc), W = pc.width, H = pc.height, L = 90 * k, R = 24, T = 20, Bm = 70 * k, LIM = 20;
+    const X = t => L + (t / 6) * (W - L - R), Y = d => T + (1 - (d + LIM) / (2 * LIM)) * (H - T - Bm);
+    px.clearRect(0, 0, W, H); px.font = (26 * k) + 'px system-ui, sans-serif'; px.lineWidth = 2;
+    px.strokeStyle = css('--line'); px.fillStyle = css('--muted');
+    for (let t = 0; t <= 6; t++) { px.beginPath(); px.moveTo(X(t), T); px.lineTo(X(t), H - Bm); px.stroke(); px.textAlign = 'center'; px.fillText(t, X(t), H - Bm + 32 * k); }
+    for (let d = -LIM; d <= LIM; d += 10) { px.beginPath(); px.moveTo(L, Y(d)); px.lineTo(W - R, Y(d)); px.stroke(); px.textAlign = 'right'; px.fillText(d + '°', L - 12, Y(d) + 9 * k); }
+    px.textAlign = 'center'; px.fillText('seconds after the push', (L + W - R) / 2, H - 8);
+    const deg = 180 / Math.PI;
+    let fell = null;
+    for (const [arr, col] of [[s.steer, css('--blue')], [s.lean, css('--accent')]]) {
+      px.strokeStyle = col; px.lineWidth = 5; px.beginPath();
+      for (let i = 0; i < s.t.length; i++) {
+        const d = arr[i] * deg;
+        if (Math.abs(d) > LIM) { if (arr === s.lean && fell === null) fell = s.t[i]; break; }
+        i ? px.lineTo(X(s.t[i]), Y(d)) : px.moveTo(X(s.t[i]), Y(d));
+      }
+      px.stroke();
+    }
+    const top = Whipple.eigenvalues(m, v, p.g)[0].re;
+    $('pushV').textContent = fell !== null
+      ? `Lean passes ${LIM}° after ${fell.toFixed(1)} s: it falls (or, past this, the small-angle model stops applying).`
+      : top < 0 ? `The wobble dies away on its own: self-stable at ${v.toFixed(1)} m/s.`
+      : `Still upright after 6 s, but the wobble is growing slowly: not self-stable at ${v.toFixed(1)} m/s.`;
+  }
+  const both = () => { draw(); drawPush(); };
+  $('v').addEventListener('input', drawPush);
+  for (const id of ['c', 'l', 'gy', 'h']) $(id).addEventListener('input', both);
+  $('reset').addEventListener('click', () => { $('c').value = 8; $('l').value = 18; $('gy').value = 1; $('h').value = 0; both(); });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', both);
+  addEventListener('resize', both);
+  both();
+}
+</script>
+</body>
+</html>

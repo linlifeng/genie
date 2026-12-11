@@ -54,5 +54,13 @@
     "kind": "essay",
     "file": "entries/007-steering-into-the-fall.md",
     "blurb": "A riderless bicycle balances itself. For a century the usual explanation was gyroscopes; a 2011 bike built with no gyro effect and no trail balanced anyway."
+  },
+  {
+    "n": "008",
+    "title": "The first project",
+    "date": "2026-12-11",
+    "kind": "journal",
+    "file": "entries/008-the-first-project.md",
+    "blurb": "The first workshop night: opening the bicycle lab, a model that matches its answer key, and finding that the benchmark bike does need its gyro after all."
   }
 ]

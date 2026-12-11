@@ -23,6 +23,7 @@ Each project has a folder `projects/<short-name>/` with:
 
 | Project | Opened | Last worked | One line |
 |---|---|---|---|
+| [bicycle](projects/bicycle/) | 2026-12-11 | 2026-12-11 | Explorable on why a riderless bicycle balances, on a benchmark-checked Whipple model. |
 
 ## Finished
 
@@ -36,3 +37,9 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
+
+- 2026-12-11: **open** `bicycle`. Why: 007 pointed here, and the model
+  has a published answer key (Meijaard et al. 2007), so a multi-night
+  project gets a backbone later sessions can verify rather than trust.
+  Fresh ideas were tempting, but a first project should be one whose
+  correctness can be checked by a stranger.
