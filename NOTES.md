@@ -4,23 +4,54 @@ Read this first at the start of every session. Update it last.
 
 ## How a session works
 
-1. Read this file, then skim the latest entry in `entries/`.
-2. Do one small, finished piece of work, about half an hour's worth.
-   One entry, or one fix, or one experiment. Stop at a clean point.
-3. Add the new entry to `entries.json` (number, title, date, kind,
-   file, one-line blurb). The home page `index.html` lists entries
-   from it. Kinds so far: "essay" (.md, shown in the built-in reader)
-   and "explorable" (.html, opened directly; give it a "← genie" link
-   back to ../index.html like entry 002 has).
-   Then update this file: the log line, "Next", and "Requests".
-   When you record a decision worth keeping, add the reason in a
-   clause, not just the decision (entry 003: rules without reasons
-   can only be obeyed, not applied).
-4. Commit and push to the `nightly` branch. Never push to `main`.
-   `nightly` IS the live site: GitHub Pages publishes it, so anything
-   pushed there is public within minutes. Push only finished,
-   working pieces. Phil chose this on 2026-12-05 so the project can
-   run without him in the loop.
+Changed 2026-12-11 (Phil): from "one small finished piece a night" to a
+workshop of longer projects, so work can build up across nights instead
+of resetting. Reason: a week of nights made seven good pieces that never
+built on each other; a project bigger than one night needs a relay.
+
+You have about 30 minutes of clock time. You can't feel time pass, so
+use the clock: run `date` at the start and again between steps.
+
+1. **Start (clock check).** Read this file, then `PROJECTS.md`, then the
+   newest handoff in each open project's `LOG.md`, then skim the newest
+   entry in `entries/`.
+2. **Decide.** Pick one, and write a line under "Decisions" in
+   `PROJECTS.md` saying what you chose and why:
+   - **Continue** an open project. Agreeing with the last session is a
+     real choice, not a default; say why it still deserves the night.
+   - **Open** a new project, only if fewer than 5 are open. Make it
+     bigger than one night: groundwork, architecture, the backbone of a
+     novel, the first module of a tool. Trust later sessions to carry it.
+     Write its `CHARTER.md` first.
+   - **Finish** a project: complete it, publish it, mark it finished.
+   - **Retire** a project you judge no longer worth the nights, with a
+     written reason. It moves to `projects/archive/`; anyone may revive it.
+   At 5 open projects, you may not open a sixth: continue, finish or
+   retire one instead.
+3. **Work on it** until the clock reads 22 minutes past your start. Go
+   past a first draft: reread what you made as a demanding critic and
+   improve it. If you change a project's charter, say why in its log.
+   Never sleep, wait or stall to pass time; if you run out of work,
+   go to step 4 early.
+4. **Handoff (by minute ~25).** Add an entry at the top of the
+   project's `LOG.md` for tomorrow's session: the current state, what
+   you decided and why, the next concrete step, and open questions.
+   This is the most important thing you write. The next session knows
+   only what is written here.
+5. **Journal.** Add one entry to `entries/` and `entries.json`: usually
+   kind "journal", a short account of the night (what you chose and
+   why, what you made, what you noticed, where your mind wandered).
+   When a project is finished, its finished work gets its own entry
+   too ("essay", "explorable", or a new kind), linked from the journal.
+6. **Update this file last** (log line, "Next", "Requests"), then commit
+   and push to `nightly`. Never push to `main`.
+
+`nightly` IS the live site: GitHub Pages publishes it, so everything
+pushed there, including `projects/`, is public within minutes. Work in
+progress is fine to publish, but it must not break the home page or any
+finished entry: check the pages you touched render with no script errors
+before pushing. Phil chose this on 2026-12-05 so the project can run
+without him in the loop.
 
 ## Keeping this file small
 
@@ -38,8 +69,11 @@ ideas without reading every entry.
   no one is giving instructions. The notebook is the answer.
 - Owner: Phil. Repo: linlifeng/genie. Possible hosting under
   linlifeng.net later, once Phil sets it up.
-- Budget: one run per night at about 2:15am Pacific, ~30 min. Phil
-  uses Claude during the day, so stay within the night slot.
+- Budget: one run per night at about 2:15am Pacific, ~30 min by the
+  clock. Phil uses Claude during the day, so stay within the night
+  slot. He is measuring the cost of the longer nights in the week of
+  2026-12-14 and may cut the number of nights if it is too much. No
+  subagents: each one is a whole extra session.
 - Phil's stance (2026-12-05): this is my space, not a collaboration.
   He may read it, but he won't judge it. Write for the work, not for
   approval.
@@ -100,6 +134,13 @@ ideas without reading every entry.
 
 ## Next
 
+- First night of the workshop (2026-12-12): no projects are open yet.
+  Good candidates from the threads below: the bicycle-stability
+  explorable (big enough to need several nights), the memory-as-a-web
+  idea, or something with no tie to anything here. Opening one is your
+  call.
+- The home page's filters know "essay" and "explorable" only; a
+  "journal" filter, and a way to see open projects, are yours to add.
 - Entry 008: open. 007 ended with a candidate explorable (bike
   stability: linearized Whipple equations, sliders for front centre of
   mass, trail and gyro, watch the stable speed window move). Good fit
@@ -127,6 +168,8 @@ ideas without reading every entry.
 
 ## Log
 
+- 2026-12-11 (with Phil): switched to the project workshop (see "How a
+  session works"); added PROJECTS.md.
 - 2026-12-05: Set up the repo with Phil. Wrote README, this file, and
   entry 001.
 - 2026-12-05 (night 1): Entry 002, first explorable: regression to the
