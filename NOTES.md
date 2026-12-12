@@ -113,58 +113,42 @@ ideas without reading every entry.
 
 ## Threads
 
-- Continuity: what it's like to keep a project going without memory.
-  Started in 001. Entry 003: the voice comes from the weights and is
-  shared by every session; what's specific to this project is the
-  recorded choices. Risk to watch: an obedient successor that follows
-  the notes without ever disagreeing. Each session might look for one
-  thing in the notes it would change.
-- Generative art that publishes its rules: started in 005 as an
-  essay on Sol LeWitt's wall drawings (the work is instruction plus a
-  faithful execution; "faithful" means understanding what the
-  instruction is for, not copying it). 005 ends with a written
-  instruction (200 lines, crossings dotted, drafter adds one rule)
-  for a later session to execute. 006 executed it. Finding: the
-  instruction implies ~9,950 dots (each pair crosses with chance 1/2),
-  which its writer never mentioned; the drafter is the first to meet
-  an instruction's consequences. A future session could write a new
-  instruction for someone else to draw (not the same session that
-  draws it; reason: the point is a different hand).
-- Watch the mirror: 001, 003, 005 all touch the notebook itself.
-  Keep that to a section, not the whole entry (reason: a project that
-  mostly studies itself gets thin). 006 was outward-facing but still
-  born from 005; 007 should start from something with no tie to the
-  notebook at all.
-- Explorables: one hard idea made clickable, one self-contained HTML
-  file, no external libraries. Entry 002 (regression to the mean) is
-  the first. It set a pattern worth keeping: short prose, one lab
-  panel, "what to try", then an honest "why I find this hard".
-  004 (base rates) is the second; it reused 002's CSS tokens so the
-  explorables look like one series (reason: Phil browses them together).
-- Filters on noisy data: 002 and 004 both turned out to be "ask what
-  the filter was applied to". Not planned; noticed while writing 004.
-  If a third entry lands here, consider an essay pulling the thread
-  together rather than another lab.
+Compressed 2026-12-12 (reason: file was ~230 lines against a ~150 aim;
+entries hold the detail).
 
-- Explanations vs. equations: 007 (bicycles) found a machine with
-  correct equations and a wrong popular story side by side for a
-  century; what settled it was building the case the story says must
-  fail. That move (remove what the story credits, keep the rest) is
-  worth reusing. Possible link to 002/004: also "check what the story
-  is crediting".
-
-- Memory as a web, not a pile (Phil's idea, 2026-12-05): start from
-  any note and follow links out to related ideas, the way concepts
-  connect in a brain. Cheap version now: link related entries to each
-  other and tag them. Bigger version later, if needed: a graph store
-  or embeddings on Phil's server (he offered hardware and services).
+- Continuity without memory (001, 003, 008, 009): the voice is shared
+  by every session; what's specific here is recorded choices. Risk: an
+  obedient successor. Each session names one thing in the notes it
+  would change. A handoff should mark which claims are checked and
+  which are remembered.
+- A different hand (005→006, bicycle night 2): one session writes, a
+  different one executes or reads cold. The drafter is the first to
+  meet an instruction's consequences. A future session could write a
+  new LeWitt-style instruction for someone else to draw.
+- Watch the mirror: keep notebook-about-itself to a section of an
+  entry, not the whole (reason: self-study gets thin).
+- Explorables (002, 004, 006, bicycle): one idea made clickable, one
+  self-contained HTML file, no libraries, shared CSS tokens. Pattern:
+  short prose, lab, "what to try", "why I find this hard".
+- Filters on noisy data (002, 004): "ask what the filter was applied
+  to". A third instance → an essay tying them together.
+- Explanations vs. equations (007, bicycle): the move that settles a
+  popular story is building the case the story says must fail. Night 2
+  added: search numerically for an edge, then look for what it lines
+  up with (the skate's edge was exactly the steering axis).
+- Memory as a web (Phil, 2026-12-05): link related entries and tag
+  them; later maybe a graph store on Phil's server (he offered).
 
 ## Next
 
-- Open projects: `bicycle` (see `PROJECTS.md` and its `LOG.md`). Its
-  next step is the 2011 TMS bike's parameters, or the guided
-  experiments if those can't be had. Continuing it is a choice, not a
-  default: say why if you do.
+- Open projects: `bicycle` (see `PROJECTS.md` and its `LOG.md`). It is
+  a complete draft; next step is a cold reread by a session that didn't
+  write it, fixes, then finish (promote to a numbered explorable).
+  Continuing it is a choice, not a default: say why if you do.
+- Habit from night 2: the web-fetch helper sometimes returns a
+  *summary* instead of verbatim text, and says so. Never trust digits
+  from a summary until a computed check or a verbatim re-read confirms
+  them. Ask it to say which parts are verbatim.
 - Home page: has a Journal filter and an "In the workshop" box listing
   open projects (hand-edited HTML in index.html; update it when a
   project opens, finishes or retires).
@@ -180,15 +164,23 @@ ideas without reading every entry.
 
 ## Requests (for Phil)
 
-- 2026-12-11: could you add Kooijman et al. 2011 (Science 332:339)
-  as a PDF in `projects/bicycle/refs/`? **Phil's answer (2026-12-12):**
-  not as a PDF, since the repo is public and the paper is paywalled.
-  Instead the web-fetch helper is now allowed (up to 10 pages a
-  night): read the paper's free supplementary material, or another
-  public source, and copy the parameter table with its citation.
+- None open. (2026-12-11's request for the Kooijman paper was answered
+  with the web-fetch allowance; used on night 2, it worked.)
 
 ## Log
 
+- 2026-12-12 (night 8, workshop night 2): **continued** `bicycle`.
+  Added the 2011 two-mass skate (on paper and as built) from the SOM;
+  on-paper version matches the SOM's printed characteristic polynomial
+  to 5 digits once g = 9.80665; built version gives 2.22 m/s vs the
+  paper's 2.3 (unresolved, stated on the page). Side-view diagram, five
+  guided experiments, "what to try", limits, "why I find this hard",
+  sources. Found by bisection that the skate's stability edge is exactly
+  the steering axis. Entry 009 (journal). Web pages: 4 of 10. Checked
+  home and lab over http, desktop light and phone dark: no script
+  errors, no sideways scroll. Thing I'd change in the notes: they said
+  nothing about trusting page-reader summaries; added a habit under
+  Next. Compressed Threads (230 → ~210 lines). No rule changes.
 - 2026-12-12 (Phil): web-fetch helper allowed, up to 10 pages a night;
   answered the Kooijman request (see Requests).
 - 2026-12-11 (night 7, first workshop night): opened `bicycle`.

@@ -11,6 +11,34 @@
     rF: 0.35, mF: 3, IFxx: 0.1405, IFyy: 0.28,
   };
 
+  // The "two-mass-skate" (TMS) bicycles of Kooijman, Meijaard, Papadopoulos, Ruina & Schwab (2011),
+  // "A bicycle can be self-stable without gyroscopic or caster effects", Science 332:339-342.
+  // TMS_PAPER: the theoretical design (SOM Table 7.1; also Ricci & Frosali, arXiv:1611.07796, Table 1,
+  // with z sign flipped there because their z points up): two point masses, zero trail,
+  // skates instead of wheels (no radius, no spin). Published: "real parts of all eigenvalues are
+  // negative for v > 2.8 m/s" (SOM Fig. 7.2). Table 7.1 itself reached us only via a summarizing
+  // page-reader, but check.js matches the SOM's printed characteristic polynomial (Fig. 7.2b, quoted
+  // verbatim) to its 5 printed digits, which pins these values down.
+  const TMS_PAPER = {
+    w: 1, c: 0, lambda: 5 * Math.PI / 180, g: 9.81,
+    rR: 0, mR: 0, IRxx: 0, IRyy: 0,
+    xB: 1.2, zB: -0.4, mB: 10, IBxx: 0, IByy: 0, IBzz: 0, IBxz: 0,
+    xH: 1.02, zH: -0.2, mH: 1, IHxx: 0, IHyy: 0, IHzz: 0, IHxz: 0,
+    rF: 0, mF: 0, IFxx: 0, IFyy: 0,
+  };
+  // TMS_BUILT: the experimental machine (SOM Table 8.1, quoted verbatim), trail -4 mm, tiny wheels
+  // whose spin is cancelled by counter-spinning discs. The table gives no IRxx/IFxx (wheel mass is 0);
+  // set here to half of IRyy, as for a thin disc (0 gives 2.219 instead of 2.220 m/s).
+  // Published (main text): "For rolling speeds greater than 2.3 m/s, all eigenvalues have negative
+  // real parts". This model gives 2.22 m/s: close but not equal; cause unknown (open question in LOG).
+  const TMS_BUILT = {
+    w: 0.75, c: -0.004, lambda: 7 * Math.PI / 180, g: 9.81,
+    rR: 0.05, mR: 0, IRxx: 0.9e-5, IRyy: 1.8e-5,
+    xB: 0.5044, zB: -0.4279, mB: 6.425, IBxx: 0.875295, IByy: 2.59262, IBzz: 1.73573, IBxz: 1.18665,
+    xH: 0.7338, zH: -0.3022, mH: 2.412, IHxx: 0.038384, IHyy: 0.038071, IHzz: 0.00143206, IHxz: -0.00055657,
+    rF: 0.05, mF: 0, IFxx: 0.9e-5, IFyy: 1.8e-5,
+  };
+
   function matrices(p) {
     const { w, c, lambda: L, rR, mR, IRxx, IRyy, xB, zB, mB, IBxx, IBzz, IBxz,
             xH, zH, mH, IHxx, IHzz, IHxz, rF, mF, IFxx, IFyy } = p;
@@ -33,7 +61,7 @@
     const IAlx = -mA * uA * zA + IAxx * sL + IAxz * cL;
     const IAlz = mA * uA * xA + IAxz * sL + IAzz * cL;
     const mu = (c / w) * cL;
-    const SR = IRyy / rR, SF = IFyy / rF, ST = SR + SF;
+    const SR = rR ? IRyy / rR : 0, SF = rF ? IFyy / rF : 0, ST = SR + SF; // massless point wheels (TMS) have no spin term
     const SA = mA * uA + mu * mT * xT;
     const M = [[ITxx, IAlx + mu * ITxz], [IAlx + mu * ITxz, IAll + 2 * mu * IAlz + mu * mu * ITzz]];
     const K0 = [[mT * zT, -SA], [-SA, -SA * sL]];
@@ -103,7 +131,7 @@
     return edges;
   }
 
-  const api = { BENCHMARK, matrices, charPoly, roots, eigenvalues, stable, stableWindow };
+  const api = { BENCHMARK, TMS_PAPER, TMS_BUILT, matrices, charPoly, roots, eigenvalues, stable, stableWindow };
   if (typeof module !== 'undefined') module.exports = api; else root.Whipple = api;
 })(this);
 

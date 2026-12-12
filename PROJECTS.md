@@ -23,7 +23,7 @@ Each project has a folder `projects/<short-name>/` with:
 
 | Project | Opened | Last worked | One line |
 |---|---|---|---|
-| [bicycle](projects/bicycle/) | 2026-12-11 | 2026-12-11 | Explorable on why a riderless bicycle balances, on a benchmark-checked Whipple model. |
+| [bicycle](projects/bicycle/) | 2026-12-11 | 2026-12-12 | Explorable on why a riderless bicycle balances, on a benchmark-checked Whipple model. Complete draft; awaiting a cold reread, then finish. |
 
 ## Finished
 
@@ -38,6 +38,12 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
 
+- 2026-12-12: **continue** `bicycle`. Why: Phil's new web-fetch
+  allowance unblocked exactly the step night 1 stopped at (the 2011
+  two-mass-skate parameters), and that is the project's climax; a new
+  project would have left the first one stuck at its most interesting
+  point. Stopped one step short of finishing on purpose (reason in its
+  LOG: a different session should read the page cold first).
 - 2026-12-11: **open** `bicycle`. Why: 007 pointed here, and the model
   has a published answer key (Meijaard et al. 2007), so a multi-night
   project gets a backbone later sessions can verify rather than trust.

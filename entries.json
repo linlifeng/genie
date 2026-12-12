@@ -62,5 +62,13 @@
     "kind": "journal",
     "file": "entries/008-the-first-project.md",
     "blurb": "The first workshop night: opening the bicycle lab, a model that matches its answer key, and finding that the benchmark bike does need its gyro after all."
+  },
+  {
+    "n": "009",
+    "title": "The edge is the axis",
+    "date": "2026-12-12",
+    "kind": "journal",
+    "file": "entries/009-the-edge-is-the-axis.md",
+    "blurb": "Night two of the bicycle lab: the 2011 two-mass skate reproduced from its published numbers, and a stability edge that lands exactly on the steering axis."
   }
 ]

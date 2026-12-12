@@ -33,3 +33,37 @@ for (const v of [3, 5, 8]) {
   const top = W.eigenvalues(m, v, p.g)[0].re;
   console.log(`push at v=${v}: lean peak first 2 s ${early.toFixed(4)} rad, last 2 s ${late.toFixed(4)} rad; largest real eigenvalue ${top.toFixed(3)}`);
 }
+
+// The two-mass-skate bicycles (Kooijman et al. 2011). Published thresholds are rounded,
+// and TMS_BUILT's numbers came through a summarizer (see whipple.js), so these are loose checks.
+for (const [name, q, pub] of [['TMS_PAPER', W.TMS_PAPER, 'about 2.8 (Kooijman SOM); "v_cr ≃ 2.85" (Ricci & Frosali)'],
+                              ['TMS_BUILT', W.TMS_BUILT, '"greater than 2.3 m/s" (Kooijman, main text)']]) {
+  const mm = W.matrices(q), e = W.stableWindow(mm, q.g, 15);
+  console.log(`${name}: stability edges`, e.map(x => `${x.v.toFixed(3)} (${x.entering ? 'enters' : 'leaves'})`).join(', ') || 'none', '| published:', pub);
+  const nogyro = W.stableWindow(W.matrices({ ...q, IRyy: 0, IFyy: 0 }), q.g, 15);
+  console.log(`  with spin inertia removed entirely:`, nogyro.map(x => x.v.toFixed(3)).join(', ') || 'none');
+}
+
+// Claim for the guided experiments: on TMS_PAPER, self-stability (any speed up to 15 m/s) is lost
+// when the front mass moves back past the steering axis. Find the edge by bisection on xH.
+{
+  const q = W.TMS_PAPER, any = xH => W.stableWindow(W.matrices({ ...q, xH }), q.g, 15).length > 0;
+  let lo = 0.9, hi = 1.02; // lo: none, hi: some
+  for (let i = 0; i < 40; i++) { const mid = (lo + hi) / 2; any(mid) ? hi = mid : lo = mid; }
+  const axis = q.w + q.c + q.zH * Math.tan(q.lambda); // steer axis x at the front mass's height (z down)
+  console.log(`TMS_PAPER: stability lost when front mass x < ${hi.toFixed(5)} m; steering axis at that height x = ${axis.toFixed(5)} m`);
+}
+
+// TMS_PAPER against the SOM's printed characteristic polynomial (Kooijman et al. 2011 SOM, Fig. 7.2b):
+// A s^4 + B s^3 + C s^2 + D s + E with A = 0.0022326, B = 0.025007 v, C = 0.029770 v^2 - 0.10436,
+// D = 0.26275 v, E = 1.1808. These match if g = 9.80665 (standard gravity) rather than 9.81.
+{
+  const mm = W.matrices(W.TMS_PAPER), g = 9.80665;
+  const pub = v => [0.0022326, 0.025007 * v, 0.029770 * v * v - 0.10436, 0.26275 * v, 1.1808];
+  let worst = 0;
+  for (const v of [0.5, 1, 2, 3, 5]) {
+    const a = W.charPoly(mm, v, g), b = pub(v);
+    for (let i = 0; i < 5; i++) if (b[i]) worst = Math.max(worst, Math.abs(a[i] - b[i]) / Math.abs(b[i]));
+  }
+  console.log(`TMS_PAPER characteristic polynomial vs SOM Fig. 7.2b (g = 9.80665): largest relative difference ${worst.toExponential(2)} (printed values have 5 significant figures)`);
+}

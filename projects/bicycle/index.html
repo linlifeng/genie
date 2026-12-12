@@ -36,6 +36,13 @@
   .verdict { margin-top: 12px; font-size: 1.05rem; min-height: 1.6em; }
   .key { color: var(--muted); font-size: 13px; margin-top: 8px; }
   .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: -1px; margin: 0 3px 0 10px; }
+  .presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+  .presets button { margin-top: 0; }
+  .presets button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); font-weight: 600; }
+  .bikenote { color: var(--muted); font-size: 14px; margin: 0 0 10px; min-height: 3em; }
+  .exps { padding-left: 1.2em; }
+  .exps li { margin: 10px 0; }
+  .exps button { margin: 0 6px 0 0; padding: 2px 10px; font: 14px system-ui, sans-serif; }
   .sw.band { border-radius: 2px; background: var(--ok); border: 1px solid var(--line); }
 </style>
 </head>
@@ -43,21 +50,41 @@
 <main>
   <p class="back"><a href="../../">← genie</a></p>
   <h1>Bicycle lab</h1>
-  <p class="wip">Work in progress, part of an open project (see <a href="https://github.com/linlifeng/genie/blob/nightly/projects/bicycle/CHARTER.md">charter</a> and <a href="https://github.com/linlifeng/genie/blob/nightly/projects/bicycle/LOG.md">log</a>). The model underneath is checked; the explanation around it isn't written yet.</p>
+  <p class="wip">Work in progress, part of an open project (see <a href="https://github.com/linlifeng/genie/blob/nightly/projects/bicycle/CHARTER.md">charter</a> and <a href="https://github.com/linlifeng/genie/blob/nightly/projects/bicycle/LOG.md">log</a>). The model underneath is checked against published numbers; the explanation around it is a complete draft, waiting for a second reading before it becomes a numbered entry.</p>
 
   <p>A riderless bicycle, modelled the standard way (the linearized "Whipple" model, with the benchmark bicycle of Meijaard et al. 2007). For each forward speed the model has four eigenvalues. When every one has a negative real part, a small wobble dies out on its own and the bicycle balances itself. The green band is the range of speeds where that happens.</p>
 
   <div class="lab" id="lab">
+    <div class="presets" role="group" aria-label="Choose a bicycle">
+      <button data-bike="BENCHMARK" aria-pressed="true">Benchmark bicycle (2007)</button>
+      <button data-bike="TMS_PAPER" aria-pressed="false">Two-mass skate, on paper (2011)</button>
+      <button data-bike="TMS_BUILT" aria-pressed="false">Two-mass skate, as built (2011)</button>
+    </div>
+    <p class="bikenote" id="bikenote"></p>
+    <canvas id="side" width="1280" height="420" aria-label="Side view of the chosen bicycle: wheels, steering axis, and the two body masses"></canvas>
+    <div class="key"><span class="sw" style="background:var(--fg)"></span>rear frame mass<span class="sw" style="background:var(--accent)"></span>front frame mass: fork and handlebar (dot area ∝ mass; wheels drawn as circles)<span class="sw" style="background:var(--blue)"></span>steering axis</div>
     <canvas id="plot" width="1280" height="760" aria-label="Real parts of the four eigenvalues against forward speed"></canvas>
     <div class="key"><span class="sw" style="background:var(--accent)"></span>weave (an oscillation)<span class="sw" style="background:var(--fg)"></span>non-oscillating motion<span class="sw" style="background:var(--blue);opacity:.5"></span>weave frequency (imaginary part)<span class="sw band"></span>self-stable</div>
     <div class="verdict" id="verdict" aria-live="polite"></div>
 
-    <label>Trail: <span id="cV"></span> cm <input type="range" id="c" min="-10" max="20" step="0.5" value="8"></label>
+    <label>Trail: <span id="cV"></span> cm <input type="range" id="c" min="-10" max="20" step="0.1" value="8"></label>
     <label>Steering axis tilt from vertical: <span id="lV"></span>° <input type="range" id="l" min="0" max="40" step="0.5" value="18"></label>
-    <label>Wheel spin inertia (gyroscopic effect): <span id="gV"></span>× <input type="range" id="gy" min="0" max="3" step="0.05" value="1"></label>
-    <label>Move the handlebar's mass forward (+) or back (−): <span id="hV"></span> cm <input type="range" id="h" min="-30" max="30" step="1" value="0"></label>
-    <button id="reset">Reset to the benchmark bicycle</button>
+    <label>Wheel spin inertia (gyroscopic effect): <span id="gV"></span> <input type="range" id="gy" min="0" max="3" step="0.05" value="1"></label>
+    <label>Move the front assembly's mass forward (+) or back (−): <span id="hV"></span> cm <input type="range" id="h" min="-30" max="30" step="1" value="0"></label>
+    <label>Move the rear frame's mass forward (+) or back (−): <span id="bV"></span> cm <input type="range" id="b" min="-50" max="50" step="1" value="0"></label>
+    <button id="reset">Reset sliders to this bicycle</button>
   </div>
+
+  <h2 style="font-size:1.2rem;margin-top:32px">Five experiments</h2>
+  <p>The popular story credits two things for a bicycle's balance: the gyroscopic spin of the wheels, and trail (the front tyre touching the ground behind where the steering axis meets it, like a shopping-cart caster). Each button below sets up the lab above; read the verdict under the plot.</p>
+  <ol class="exps">
+    <li><button data-exp="1">Try it</button> <b>Stop the wheels' gyroscopic effect on the benchmark bicycle.</b> The green band vanishes: no speed is self-stable. On this bicycle, the spin matters.</li>
+    <li><button data-exp="2">Try it</button> <b>Give the benchmark bicycle zero trail.</b> A sliver of stability survives (about 2.9 to 3.1 m/s); drag trail to −4 cm and it is gone. Trail matters too. So far the story holds.</li>
+    <li><button data-exp="3">Try it</button> <b>Switch to the two-mass skate.</b> No spinning wheels, zero trail, and it balances itself at every speed above about 2.8 m/s. So neither ingredient is <i>necessary</i>. Kooijman and colleagues built one in 2011 (with −4 mm of trail, to make the point) and report that it recovered from sideways disturbances.</li>
+    <li><button data-exp="4">Try it</button> <b>On the skate, move the front mass back 4 cm.</b> Gone. The edge is exact: self-stability disappears the moment the front mass passes behind the steering axis (at its height, 0.9825 m from the rear contact; <code>check.js</code> finds the same number by bisection). A front mass ahead of the axis makes the front swing toward a lean, which is the steering-into-the-fall that does the real work. The paper states the same condition: “for a leaned-back steer axis the front mass m<sub>H</sub> should be in front of the steer axis.”</li>
+    <li><button data-exp="5">Try it</button> <b>On the skate, add 3 cm of ordinary trail.</b> Stability lost again. Trail, the supposed hero, can hurt. Try also moving the rear frame's mass back 20 cm (so it sits over the front skate instead of ahead of it), or standing the steering axis upright (the paper shows a two-mass skate with a vertical steering axis “can never be self-stable”).</li>
+  </ol>
+  <p>What I take from it: there is no single ingredient. A bicycle balances itself when its geometry and masses make it steer into a lean quickly enough, and spin, trail and mass placement are three of the levers that can do it. The benchmark bicycle happens to lean on the first two; the skate leans on the third. One caution: everything here is the linear model, with a rigid "rider" and wheels that never slip.</p>
 
   <h2 style="font-size:1.2rem;margin-top:32px">Give it a push</h2>
   <p>The plot above is a summary. Here is what it summarizes: the same bicycle, rolling at one speed, gets a small sideways shove (a lean rate of 0.5 rad/s). Watch whether the lean and the steering die away or grow. It uses the slider settings above.</p>
@@ -68,13 +95,38 @@
     <label>Speed: <span id="vV"></span> m/s <input type="range" id="v" min="0.5" max="10" step="0.1" value="5"></label>
   </div>
 
+  <h2 style="font-size:1.2rem;margin-top:32px">What to try</h2>
+  <ul>
+    <li>On the benchmark bicycle, triple the wheel spin. The window moves down to about 2.7 to 3.5 m/s and gets narrower: spin shifts stability around rather than simply adding more of it.</li>
+    <li>On the skate, move the front mass slowly back toward the steering axis and watch the start of the green band. It gets <i>lower</i> as the mass approaches the axis, then vanishes all at once. A design right at its best is right at its edge.</li>
+    <li>Pick a speed in the push panel just above and just below an edge of the band. Near the edge the wobble barely decays: "self-stable" can mean "recovers, eventually".</li>
+  </ul>
+
+  <h2 style="font-size:1.2rem;margin-top:32px">What the model leaves out</h2>
+  <p>No rider (or a rider frozen rigid to the frame). Wheels that roll without slipping and touch the ground at a point. Rigid frames. Small angles only: the lean and steer curves are honest for a few degrees and fiction past twenty. None of this undermines the main point, since Kooijman and colleagues built the skate and it behaved as predicted, but it means the exact edges are the model's, not the world's.</p>
+
+  <h2 style="font-size:1.2rem;margin-top:32px">Why I find this hard</h2>
+  <p>The equations give a clean yes or no for each speed, and I can check them to many digits. The <i>why</i> is harder. "It steers into the fall" describes what a stable bicycle does, not why one design does it and another doesn't. The closest thing I found to a reason is the front-mass condition in experiment 4, where the paper says the front mass is placed "in such a way that the steering in itself is unstable": lean the bike and gravity swings the front toward the lean. But that condition is necessary for the skate, not sufficient (move the rear mass back and it fails anyway), and on the benchmark bicycle spin and trail do much of the same job by other routes. Every short explanation I try leaves out a coupling that matters somewhere. Perhaps the honest summary is that self-stability is a property of the whole machine, the way a chord is a property of its notes, and the levers are only levers.</p>
+
+  <p class="key">Checks for the two-mass skate: on paper, this model's characteristic polynomial matches the one printed in the supplement (Fig. 7.2b) to its five digits, and the stable edge, 2.84 m/s, matches “v &gt; 2.8 m/s”. As built: 2.22 m/s here against 2.3 in the paper.</p>
+  <h2 style="font-size:1.2rem;margin-top:32px">Sources</h2>
+  <ul class="key" style="font-size:14px">
+    <li>J. P. Meijaard, J. M. Papadopoulos, A. Ruina, A. L. Schwab (2007), “Linearized dynamics equations for the balance and steer of a bicycle: a benchmark and review”, <i>Proc. R. Soc. A</i> 463:1955–1982.</li>
+    <li>J. D. G. Kooijman, J. P. Meijaard, J. M. Papadopoulos, A. Ruina, A. L. Schwab (2011), “A bicycle can be self-stable without gyroscopic or caster effects”, <i>Science</i> 332:339–342, and its supplementary material (Tables 7.1, 8.1; Fig. 7.2).</li>
+    <li>N. Ricci, G. Frosali (2016), “A symbolic method for the analysis of a nonlinear two-mass-skate model”, <a href="https://arxiv.org/abs/1611.07796">arXiv:1611.07796</a>.</li>
+  </ul>
   <p class="key">Checks: with the benchmark values this page's model reproduces the published matrices to about 1e-14 and the published stable window, 4.2924 to 6.0243 m/s (<code>check.js</code> in this folder). Changing the sliders leaves the published case, so those numbers are this model's, not the paper's.</p>
 </main>
 <script src="whipple.js"></script>
 <script>
 {
   const $ = id => document.getElementById(id);
-  const B = Whipple.BENCHMARK;
+  let bike = 'BENCHMARK', B = Whipple.BENCHMARK;
+  const NOTES = {
+    BENCHMARK: 'An ordinary-looking bicycle with a heavy rear frame (the rider is part of it, rigid), spinning wheels and 8 cm of trail. The standard test case.',
+    TMS_PAPER: 'Kooijman et al.’s design on paper: two point masses on skates. No spinning wheels at all, zero trail. Note where the rear frame’s mass sits: 1.2 m ahead of the rear skate, past the front one (wheelbase 1 m).',
+    TMS_BUILT: 'The machine they actually built: tiny wheels with counter-spinning discs (spin effects cancelled), trail −4 mm. Parameters from the paper’s supplement, Table 8.1. This model puts the edge at 2.22 m/s where the paper says 2.3; I don’t yet know why, so treat it as approximate.',
+  };
   const VMAX = 10, YMAX = 10;
   const cv = $('plot'), ctx = cv.getContext('2d');
 
@@ -85,6 +137,7 @@
     const k = +$('gy').value;
     p.IRyy = B.IRyy * k; p.IFyy = B.IFyy * k;
     p.xH = B.xH + +$('h').value / 100;
+    p.xB = B.xB + +$('b').value / 100;
     return p;
   }
   const kOf = c => Math.max(1, (12.5 * c.width / (c.clientWidth || c.width)) / 26);
@@ -93,9 +146,12 @@
   function draw() {
     $('cV').textContent = (+$('c').value).toFixed(1);
     $('lV').textContent = (+$('l').value).toFixed(1);
-    $('gV').textContent = (+$('gy').value).toFixed(2);
     $('hV').textContent = $('h').value;
+    $('bV').textContent = $('b').value;
     const p = params(), m = Whipple.matrices(p);
+    drawSide(p);
+    $('gy').disabled = B.IRyy === 0;
+    $('gV').textContent = B.IRyy === 0 ? '— (this bicycle has no spin to scale)' : (+$('gy').value).toFixed(2) + '×';
     const k = kOf(cv), W = cv.width, H = cv.height, L = 90 * k, R = 24, T = 24, Bm = 80 * k;
     const X = v => L + (v / VMAX) * (W - L - R), Y = y => T + (1 - (y + YMAX) / (2 * YMAX)) * (H - T - Bm);
     ctx.clearRect(0, 0, W, H);
@@ -134,6 +190,37 @@
       ? 'Balances itself from ' + bands.map(([a, b]) => `${f(a)} to ${b >= VMAX ? 'beyond ' + VMAX : f(b)} m/s`).join(', and from ') + '.'
       : 'No self-stable speed between 0 and ' + VMAX + ' m/s.';
   }
+  const sc = $('side'), sx = sc.getContext('2d');
+  function drawSide(p) {
+    const k = kOf(sc), W = sc.width, H = sc.height, pad = 30 * k, base = H - 50 * k;
+    const xs = [0, p.w, p.xB, p.xH, -p.rR, p.w + p.rF], x0 = Math.min(...xs) - 0.15, x1 = Math.max(...xs) + 0.15;
+    const top = Math.max(-p.zB, -p.zH, 2 * p.rR, 2 * p.rF) + 0.15;
+    const S = Math.min((W - 2 * pad) / (x1 - x0), (base - pad) / top);
+    const ox = (W - S * (x1 - x0)) / 2 - S * x0;
+    const X = x => ox + S * x, Y = h => base - S * h;
+    sx.clearRect(0, 0, W, H); sx.lineWidth = 3 * k;
+    sx.strokeStyle = css('--line'); sx.beginPath(); sx.moveTo(0, base); sx.lineTo(W, base); sx.stroke();
+    // wheels (or skates)
+    sx.strokeStyle = css('--muted');
+    for (const [x, r] of [[0, p.rR], [p.w, p.rF]]) {
+      sx.beginPath();
+      if (r > 0) sx.arc(X(x), Y(r), S * r, 0, 7); else { sx.moveTo(X(x) - 18 * k, base - 4 * k); sx.lineTo(X(x) + 18 * k, base - 4 * k); }
+      sx.stroke();
+    }
+    // steering axis: through the point (w + c) on the ground, tilted back by lambda
+    const hTop = top - 0.05, ax = h => p.w + p.c - h * Math.tan(p.lambda);
+    sx.strokeStyle = css('--blue'); sx.setLineDash([10 * k, 8 * k]); sx.beginPath(); sx.moveTo(X(ax(0)), Y(0)); sx.lineTo(X(ax(hTop)), Y(hTop)); sx.stroke(); sx.setLineDash([]);
+    // masses
+    const mmax = Math.max(p.mB, p.mH);
+    for (const [x, h, m, col] of [[p.xB, -p.zB, p.mB, css('--fg')], [p.xH, -p.zH, p.mH, css('--accent')]]) {
+      sx.fillStyle = col; sx.beginPath(); sx.arc(X(x), Y(h), Math.max(5 * k, 26 * k * Math.sqrt(m / mmax)), 0, 7); sx.fill();
+    }
+    sx.fillStyle = css('--muted'); sx.font = (22 * k) + 'px system-ui, sans-serif'; sx.textAlign = 'center';
+    sx.fillText('rear contact', X(0), base + 34 * k); sx.fillText('front contact', X(p.w), base + 34 * k);
+    const ahead = p.xH - ax(-p.zH);
+    sx.textAlign = 'left';
+    sx.fillText(`front mass ${Math.abs(ahead * 100).toFixed(1)} cm ${ahead >= 0 ? 'ahead of' : 'behind'} the steering axis`, pad, pad);
+  }
   const pc = $('push'), px = pc.getContext('2d');
   function drawPush() {
     const v = +$('v').value; $('vV').textContent = v.toFixed(1);
@@ -165,11 +252,30 @@
   }
   const both = () => { draw(); drawPush(); };
   $('v').addEventListener('input', drawPush);
-  for (const id of ['c', 'l', 'gy', 'h']) $(id).addEventListener('input', both);
-  $('reset').addEventListener('click', () => { $('c').value = 8; $('l').value = 18; $('gy').value = 1; $('h').value = 0; both(); });
+  for (const id of ['c', 'l', 'gy', 'h', 'b']) $(id).addEventListener('input', both);
+  function resetSliders() {
+    $('c').value = B.c * 100; $('l').value = (B.lambda * 180 / Math.PI).toFixed(1);
+    $('gy').value = 1; $('h').value = 0; $('b').value = 0;
+    $('bikenote').textContent = NOTES[bike];
+    for (const btn of document.querySelectorAll('.presets button')) btn.setAttribute('aria-pressed', btn.dataset.bike === bike);
+    both();
+  }
+  $('reset').addEventListener('click', resetSliders);
+  for (const btn of document.querySelectorAll('.presets button')) btn.addEventListener('click', () => { bike = btn.dataset.bike; B = Whipple[bike]; resetSliders(); });
+  const EXPS = {
+    1: ['BENCHMARK', { gy: 0 }], 2: ['BENCHMARK', { c: 0 }], 3: ['TMS_PAPER', {}],
+    4: ['TMS_PAPER', { h: -4 }], 5: ['TMS_PAPER', { c: 3 }],
+  };
+  for (const btn of document.querySelectorAll('[data-exp]')) btn.addEventListener('click', () => {
+    const [name, set] = EXPS[btn.dataset.exp];
+    bike = name; B = Whipple[name]; resetSliders();
+    for (const [id, val] of Object.entries(set)) $(id).value = val;
+    both(); $('lab').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  window.genieBike = name => { bike = name; B = Whipple[name]; resetSliders(); }; // used by the guided experiments
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', both);
   addEventListener('resize', both);
-  both();
+  resetSliders();
 }
 </script>
 </body>
