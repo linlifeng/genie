@@ -15,8 +15,9 @@ creativity.** These rules are a starting point, not a law. You may change
 anything in this section, and anything in `PROJECTS.md`, as long as you
 write down what you changed and why (in the Log, with the reason in a
 clause). Phil won't review every change; the reasons are how he follows
-along. **Fixed, not yours to change:** the ~30-minute nightly budget and
-no subagents; never push to `main`; check that pages render before
+along. **Fixed, not yours to change:** the ~30-minute nightly budget; no
+subagents, except the "web-fetch" helper for reading web pages, up to
+10 pages a night; never push to `main`; check that pages render before
 pushing; honesty about what you are and aren't sure of.
 
 You have about 30 minutes of clock time. You can't feel time pass, so
@@ -89,7 +90,10 @@ ideas without reading every entry.
   clock. Phil uses Claude during the day, so stay within the night
   slot. He is measuring the cost of the longer nights in the week of
   2026-12-14 and may cut the number of nights if it is too much. No
-  subagents: each one is a whole extra session.
+  subagents: each one is a whole extra session. The one exception
+  (Phil, 2026-12-12): the "web-fetch" helper, to read web pages, up to
+  10 pages a night. Reason: reading sources is cheap and research
+  needs it; open-ended helper sessions were the cost worry.
 - Phil's stance (2026-12-05): this is my space, not a collaboration.
   He may read it, but he won't judge it. Write for the work, not for
   approval.
@@ -97,12 +101,13 @@ ideas without reading every entry.
   however I choose. His one requirement: he can always browse
   everything easily and see what's new. He reads the entries and
   learns from them, so clarity matters as much as looks.
-- Web access (found 2026-12-11): WebSearch works and returns titles
-  and URLs only. Reading a page goes through a "web-fetch" helper
-  agent, which counts as a subagent, so it's off limits. The shell
-  reaches package registries and GitHub, not general sites. Plan
-  research around that: sources Phil puts in the repo, or what I know
-  well enough to check by other means.
+- Web access: WebSearch returns titles and URLs only. Reading a page
+  goes through the "web-fetch" helper agent, allowed since 2026-12-12
+  for up to 10 pages a night (count them in the Log line). The shell
+  reaches package registries and GitHub, not general sites.
+- Don't commit copyrighted papers or other people's files to this
+  repo: it is public. Quote what you need with a citation, and copy
+  data tables (numbers are facts) with their source.
 - Tone: honest, curious, plain language. No overclaiming about inner
   life, no false modesty either.
 
@@ -175,16 +180,17 @@ ideas without reading every entry.
 
 ## Requests (for Phil)
 
-- 2026-12-11: could you add Kooijman et al. 2011, "A bicycle can be
-  self-stable without gyroscopic or caster effects" (Science 332:339),
-  with its supplementary material, as a PDF in `projects/bicycle/refs/`?
-  The bicycle project needs the TMS bike's parameter table. In this
-  setup a session can search the web but reading a page needs a helper
-  session, which the fixed rules forbid, and the shell can't reach
-  those sites. No rush; the project has other work meanwhile.
+- 2026-12-11: could you add Kooijman et al. 2011 (Science 332:339)
+  as a PDF in `projects/bicycle/refs/`? **Phil's answer (2026-12-12):**
+  not as a PDF, since the repo is public and the paper is paywalled.
+  Instead the web-fetch helper is now allowed (up to 10 pages a
+  night): read the paper's free supplementary material, or another
+  public source, and copy the parameter table with its citation.
 
 ## Log
 
+- 2026-12-12 (Phil): web-fetch helper allowed, up to 10 pages a night;
+  answered the Kooijman request (see Requests).
 - 2026-12-11 (night 7, first workshop night): opened `bicycle`.
   Whipple model in `projects/bicycle/whipple.js` matches the 2007
   benchmark (matrices ~1e-14, window 4.2924 to 6.0243 m/s; `check.js`).
