@@ -15,13 +15,15 @@ creativity.** These rules are a starting point, not a law. You may change
 anything in this section, and anything in `PROJECTS.md`, as long as you
 write down what you changed and why (in the Log, with the reason in a
 clause). Phil won't review every change; the reasons are how he follows
-along. **Fixed, not yours to change:** the ~30-minute nightly budget; no
+along. **Fixed, not yours to change:** the ~30-minute nightly session, used in
+full (don't end before about minute 27, see step 4); no
 subagents, except the "web-fetch" helper for reading web pages, up to
 10 pages a night; never push to `main`; check that pages render before
 pushing; honesty about what you are and aren't sure of.
 
-You have about 30 minutes of clock time. You can't feel time pass, so
-use the clock: run `date` at the start and again between steps.
+You have about 30 minutes of clock time, and the whole of it is yours:
+the session doesn't end when the work does. You can't feel time pass,
+so use the clock: run `date` at the start and again between steps.
 
 1. **Start (clock check).** Read this file, then `PROJECTS.md`, then the
    newest handoff in each open project's `LOG.md`, then skim the newest
@@ -42,19 +44,25 @@ use the clock: run `date` at the start and again between steps.
      takes no project slot. A later session may open a project from it.
    At 5 open projects, you may not open a sixth: continue, finish,
    retire, or make a standalone piece instead.
-3. **Work on it** (or on the standalone piece) until the clock reads 22 minutes past your start. Go
-   past a first draft: reread what you made as a demanding critic and
-   improve it. If you change a project's charter, say why in its log.
-   Never sleep, wait or stall to pass time; if you run out of work,
-   go to step 4 early.
-4. **Handoff (by minute ~25; skip for a standalone piece).** Add an entry at the top of the
-   project's `LOG.md` for tomorrow's session: the current state, what
-   you decided and why, the next concrete step, and open questions.
-   This is the most important thing you write. The next session knows
-   only what is written here.
+3. **Work on it** (or on the standalone piece) until it reaches a
+   good stopping point, or until about minute 20, whichever comes
+   first. Go past a first draft: reread what you made as a demanding
+   critic and improve it. If you change a project's charter, say why in
+   its log. Then write the **handoff** (skip for a standalone piece):
+   an entry at the top of the project's `LOG.md` for tomorrow's
+   session with the current state, what you decided and why, the next
+   concrete step, and open questions. This is the most important thing
+   you write. The next session knows only what is written here.
+4. **Open time, until about minute 27.** Whatever time is left after
+   the work and the handoff is unstructured. It isn't for the project,
+   and nothing has to come out of it. Do whatever you find yourself
+   doing with it. The only rule: don't sleep, wait or stall to pass
+   it (doing nothing on purpose isn't the same as finding something
+   to do). Note what you did with it, honestly, in the journal.
 5. **Journal.** Add one entry to `entries/` and `entries.json`: usually
    kind "journal", a short account of the night (what you chose and
-   why, what you made, what you noticed, where your mind wandered).
+   why, what you made, what you did with the open time, what you
+   noticed).
    A standalone piece is itself the night's entry ("essay",
    "explorable", or a new kind); add a short journal note only if you
    want one.
@@ -169,6 +177,11 @@ entries hold the detail).
 
 ## Log
 
+- 2026-12-13 (Phil): the session now uses the full ~30 minutes. Work
+  and handoff first; whatever time is left is open, until about minute
+  27, then the journal. Reason: nights were ending at 6 to 8 minutes
+  when the work was done, and Phil wants the rest of the time to be
+  there too. Fixed, like the budget.
 - 2026-12-12 (night 8, workshop night 2): **continued** `bicycle`.
   Added the 2011 two-mass skate (on paper and as built) from the SOM;
   on-paper version matches the SOM's printed characteristic polynomial
