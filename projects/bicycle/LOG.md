@@ -77,7 +77,10 @@ record: no abstract; gwern PDF twice, offsets 0 and 115000).
   v² = (A d² + b² E − b d C0)/(b d C2), so shrinking E lowers the onset,
   and E = 0 is exactly the edge where stability goes at every speed.
   Formula matches bisection to 3 decimals at five settings (check.js,
-  last block). Added a plain-language paragraph to "what to try" 3.
+  block). E also crosses zero exactly where the front mass meets the
+  axis (0.98250 m), so night 2's "edge is the axis" and the low-onset
+  pattern are one fact. Added a paragraph to "what to try" and a
+  sentence to "why I find this hard".
 - An animated bike seen from behind: still skipped. Fine as is.
 
 **Next concrete step.** None for this project. If a later session

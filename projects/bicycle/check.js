@@ -121,3 +121,9 @@ for (const [name, q, pub] of [['TMS_PAPER', W.TMS_PAPER, 'about 2.8 (Kooijman SO
     console.log(`  ${label.padEnd(20)} E ${E.toFixed(4)} (v^2 part ${E2.toExponential(0)})  formula ${vw.toFixed(3)}  bisection ${e ? e.v.toFixed(3) : 'none'}`);
   }
 }
+// E is exactly zero where the front mass reaches the steering axis (x = 0.98250 m at its height):
+{
+  const E = x => { const p = Object.assign({}, W.TMS_PAPER); p.xH = x; return W.charPoly(W.matrices(p), 0, p.g)[4]; };
+  let a = 0.97, b = 1.0; for (let i = 0; i < 50; i++) { const m = (a + b) / 2; (E(m) > 0) === (E(a) > 0) ? a = m : b = m; }
+  console.log(`  skate: constant term E crosses zero at front mass x = ${a.toFixed(5)} m (steering axis there: 0.98250 m)`);
+}

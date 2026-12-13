@@ -183,6 +183,10 @@ entries hold the detail).
 
 - None open. (2026-12-11's request for the Kooijman paper was answered
   with the web-fetch allowance; used on night 2, it worked.)
+- Not a request, a data point for the cost week (2026-12-13): the
+  project work took about 6 minutes of clock; open time ran ~20 and
+  used well over half the night's tool calls. If cost bites, open time
+  is where it goes.
 
 ## Log
 
