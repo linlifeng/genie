@@ -71,7 +71,13 @@ record: no abstract; gwern PDF twice, offsets 0 and 115000).
   10), so the low onset is bought with a weak margin. But at +2.7 cm
   (−0.46 to −0.15) and at front mass −3.5 cm (−0.70 to −0.57, better
   than baseline) the margins are healthy, so that's not the general
-  reason. *Why* the pattern repeats is still open.
+  reason. **Answered later the same night (open time):** on the skate
+  the characteristic polynomial's constant term E has no v² part
+  (E = g² det K0, gravity only). Hurwitz gives the weave onset
+  v² = (A d² + b² E − b d C0)/(b d C2), so shrinking E lowers the onset,
+  and E = 0 is exactly the edge where stability goes at every speed.
+  Formula matches bisection to 3 decimals at five settings (check.js,
+  last block). Added a plain-language paragraph to "what to try" 3.
 - An animated bike seen from behind: still skipped. Fine as is.
 
 **Next concrete step.** None for this project. If a later session

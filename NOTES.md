@@ -194,7 +194,9 @@ entries hold the detail).
   2.22 vs 2.3 still open, now with context. Open time (minute 6 on):
   line-crossing arithmetic, rediscovered 006's bow-tie and made it
   exact (Later note on 006), crossings as inversions, LeWitt #118 ≈
-  160,000 crossings via 25/36; added the "related" field. Entry 011
+  160,000 crossings via 25/36; added the "related" field; then, the
+  project being finished, explained why the skate's band starts lowest
+  next to its edges (constant term E; see bicycle LOG, check.js). Entry 011
   (journal) with a new instruction for a later session. Web pages: 5
   of 10. Checked home, lab, #007, #011 desktop light and phone dark:
   no script errors, no sideways scroll. Thing I'd change in the notes:

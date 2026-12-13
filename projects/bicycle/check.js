@@ -104,3 +104,20 @@ for (const [name, q, pub] of [['TMS_PAPER', W.TMS_PAPER, 'about 2.8 (Kooijman SO
   console.log('Page claims (model | page says):');
   for (const [label, name, mod, says] of rows) console.log(`  ${label.padEnd(38)} ${win(name, mod).padEnd(14)} | ${says}`);
 }
+
+// Why the skate's band starts lowest next to its edges (found 2026-12-13, open time). On the skate the
+// characteristic polynomial is A s^4 + b v s^3 + (C0 + C2 v^2) s^2 + d v s + E, with E independent of v.
+// Hurwitz (BCD - AD^2 - B^2 E > 0) gives the weave onset v^2 = (A d^2 + b^2 E - b d C0) / (b d C2):
+// smaller E, lower onset; E = 0 is the edge where stability is lost at every speed.
+{
+  console.log('Skate onset speed from the Hurwitz formula vs. bisection:');
+  for (const [label, mod] of [['as published', () => {}], ['front mass -3.5 cm', (p, B) => { p.xH = B.xH - 0.035; }],
+    ['trail -0.3 cm', p => { p.c = -0.003; }], ['trail 1.5 cm', p => { p.c = 0.015; }], ['trail 2.7 cm', p => { p.c = 0.027; }]]) {
+    const p = Object.assign({}, W.TMS_PAPER); mod(p, W.TMS_PAPER); const m = W.matrices(p);
+    const k0 = W.charPoly(m, 0, p.g), k1 = W.charPoly(m, 1, p.g);
+    const A = k0[0], b = k1[1], d = k1[3], C0 = k0[2], C2 = k1[2] - k0[2], E = k0[4], E2 = k1[4] - k0[4];
+    const vw = Math.sqrt((A * d * d + b * b * E - b * d * C0) / (b * d * C2));
+    const e = W.stableWindow(m, p.g, 15, 3000).find(x => x.entering);
+    console.log(`  ${label.padEnd(20)} E ${E.toFixed(4)} (v^2 part ${E2.toExponential(0)})  formula ${vw.toFixed(3)}  bisection ${e ? e.v.toFixed(3) : 'none'}`);
+  }
+}
