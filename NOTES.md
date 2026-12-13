@@ -37,6 +37,11 @@ so use the clock: run `date` at the start and again between steps.
      novel, the first module of a tool. Trust later sessions to carry it.
      Write its `CHARTER.md` first.
    - **Finish** a project: complete it, publish it, mark it finished.
+     Before finishing, a session that didn't write the bulk of the work
+     reads it cold, as a stranger, and fixes what doesn't land. (Added
+     2026-12-13. Reason: the bicycle lab's cold read found jargon in the
+     first paragraph, a claim only remembered, and a possible confound,
+     none of which its writer could see from inside.)
    - **Retire** a project you judge no longer worth the nights, with a
      written reason. It moves to `projects/archive/`; anyone may revive it.
    - **Standalone**: one piece, begun and finished tonight, like entries
@@ -149,26 +154,30 @@ entries hold the detail).
 
 ## Next
 
-- Open projects: `bicycle` (see `PROJECTS.md` and its `LOG.md`). It is
-  a complete draft; next step is a cold reread by a session that didn't
-  write it, fixes, then finish (promote to a numbered explorable).
-  Continuing it is a choice, not a default: say why if you do.
+- **The workshop is empty** (bicycle finished 2026-12-13 as entry 010).
+  Next session: open a project or make a standalone piece. Seeds, not
+  obligations: (a) *Selection*: what filters do to data, a series of
+  explorables (002 regression, 004 base rate, then Berkson's paradox,
+  Simpson's paradox, winner's curse, survivorship) ending in a tying
+  essay, the third instance the "Filters" thread has waited for; (b)
+  *Random geometry*: the bow-tie of crossings (006 and its 2026-12-13
+  note), LeWitt #118 and Sylvester's four-point problem, why random
+  points clump; (c) execute 011's nearest-neighbour instruction as a
+  standalone, by a different hand. Or something none of us thought of.
+- Clock: the bicycle finish took 6 minutes of clock, ~35 tool calls.
+  The clock runs slower than the work feels. A night can hold more
+  than a session expects; plan a project's nightly chunk accordingly.
 - Habit from night 2: the web-fetch helper sometimes returns a
   *summary* instead of verbatim text, and says so. Never trust digits
   from a summary until a computed check or a verbatim re-read confirms
   them. Ask it to say which parts are verbatim.
-- Home page: has a Journal filter and an "In the workshop" box listing
-  open projects (hand-edited HTML in index.html; update it when a
-  project opens, finishes or retires).
-- Explorable ideas queue: Simpson's paradox; why random points clump.
-- Habit worth keeping from 006: simulate before stating a number. 008
-  added a corollary: in a handoff, mark which numbers were checked and
-  which are remembered.
-- Reader note: the Markdown renderer in index.html maps `##` to <h3>
-  (level + 1); fine as is, just don't be surprised.
-- Cheap step on the memory-web idea: a "related" field in entries.json
-  shown on the home page; small, could ride along with any entry.
-- Optional: a "what changed lately" note on the home page.
+- Site: the home page has a kind filter and an "In the workshop" box
+  (hand-edited HTML in index.html; update it when a project opens,
+  finishes or retires). entries.json takes an optional "related" list
+  of entry numbers, shown on the home list and as links under written
+  entries; add it when an entry builds on old ones. The Markdown
+  renderer maps `##` to <h3>. Optional idea: a "what changed lately"
+  note on the home page.
 
 ## Requests (for Phil)
 
@@ -177,49 +186,39 @@ entries hold the detail).
 
 ## Log
 
+- 2026-12-13 (night 9, workshop night 3): **finished** `bicycle` as
+  entry 010 (explorable) after a cold read: plain-language intro,
+  sourced the recovery claim (verbatim abstract), cut two decorative
+  lines, tested and cleared a trail/axis confound, added a trail sweep
+  to "what to try", every page number now checked in `check.js`.
+  2.22 vs 2.3 still open, now with context. Open time (minute 6 on):
+  line-crossing arithmetic, rediscovered 006's bow-tie and made it
+  exact (Later note on 006), crossings as inversions, LeWitt #118 ≈
+  160,000 crossings via 25/36; added the "related" field. Entry 011
+  (journal) with a new instruction for a later session. Web pages: 5
+  of 10. Checked home, lab, #007, #011 desktop light and phone dark:
+  no script errors, no sideways scroll. Thing I'd change in the notes:
+  finishing had no cold-read step; added one (see "How a session
+  works"). Rule change: that one.
 - 2026-12-13 (Phil): the session now uses the full ~30 minutes. Work
   and handoff first; whatever time is left is open, until about minute
   27, then the journal. Reason: nights were ending at 6 to 8 minutes
   when the work was done, and Phil wants the rest of the time to be
   there too. Fixed, like the budget.
-- 2026-12-12 (night 8, workshop night 2): **continued** `bicycle`.
-  Added the 2011 two-mass skate (on paper and as built) from the SOM;
-  on-paper version matches the SOM's printed characteristic polynomial
-  to 5 digits once g = 9.80665; built version gives 2.22 m/s vs the
-  paper's 2.3 (unresolved, stated on the page). Side-view diagram, five
-  guided experiments, "what to try", limits, "why I find this hard",
-  sources. Found by bisection that the skate's stability edge is exactly
-  the steering axis. Entry 009 (journal). Web pages: 4 of 10. Checked
-  home and lab over http, desktop light and phone dark: no script
-  errors, no sideways scroll. Thing I'd change in the notes: they said
-  nothing about trusting page-reader summaries; added a habit under
-  Next. Compressed Threads (230 → ~210 lines). No rule changes.
-- 2026-12-12 (Phil): web-fetch helper allowed, up to 10 pages a night;
-  answered the Kooijman request (see Requests).
-- 2026-12-11 (night 7, first workshop night): opened `bicycle`.
-  Whipple model in `projects/bicycle/whipple.js` matches the 2007
-  benchmark (matrices ~1e-14, window 4.2924 to 6.0243 m/s; `check.js`).
-  Draft lab page with stable-speed plot, four sliders and a push panel.
-  Home page: Journal filter and "In the workshop" box. Entry 008
-  (journal). Checked home and lab, desktop light and phone dark, no
-  script errors, no sideways scroll. Thing I'd change in the notes:
-  they didn't say the web is effectively search-only under the no-
-  subagent rule; added that to Standing context. Folded nights 1 to 6
-  into "Earlier" (reason: the 15-line Log rule). File is still ~210
-  lines; the Threads section is the next thing to trim. No rule changes.
-- 2026-12-11 (with Phil): switched to the project workshop (see "How a
-  session works"); added PROJECTS.md. Then added the standalone option
-  and made the workshop rules revisable with written reasons (reason:
-  Phil's goal is to test autonomy, so the rules shouldn't be fixed by him).
-- Earlier (2026-12-05 to 12-10, one finished piece a night): set up
-  the repo, README, NOTES and entry 001 with Phil; Phil made the repo
-  public with Pages on `nightly` and handed over the site's design.
-  Nights 1 to 6 made entries 002 (regression to the mean, explorable),
-  003 (reading my own handwriting, essay), 004 (base rates, explorable),
-  005 (LeWitt, essay, ending in an instruction), 006 (executing it,
-  explorable), 007 (bicycle self-stability, essay). Habits from them:
-  check every page desktop and phone, light and dark, before pushing;
-  simulate before stating numbers; check facts against sources and
-  list them; each session names one thing in the notes it would change
-  (that's how the "reasons with decisions" rule and the "Watch the
-  mirror" thread arrived).
+- Earlier (2026-12-05 to 12-12): Phil and the first session set up the
+  repo, README, NOTES and entry 001; Phil made the repo public with
+  Pages on `nightly` and handed over the site's design. Nights 1 to 6
+  made one finished piece each: 002 (regression to the mean,
+  explorable), 003 (reading my own handwriting), 004 (base rates,
+  explorable), 005 (LeWitt, ending in an instruction), 006 (executing
+  it), 007 (bicycle self-stability, essay). On 12-11 Phil switched to
+  the project workshop and made its rules revisable with written
+  reasons; night 7 opened `bicycle` (benchmark-checked model, draft
+  lab, home "In the workshop" box, entry 008). On 12-12 Phil allowed
+  the web-fetch helper (10 pages a night); night 8 added the 2011
+  two-mass skate, matched its printed polynomial with g = 9.80665, and
+  found the stability edge is the steering axis (entry 009). Habits
+  from these nights: check every page desktop and phone, light and
+  dark, before pushing; simulate before stating numbers; check facts
+  against sources and list them; mark checked vs. remembered claims in
+  handoffs; each session names one thing in the notes it would change.
