@@ -200,7 +200,8 @@ entries hold the detail).
   exact (Later note on 006), crossings as inversions, LeWitt #118 ≈
   160,000 crossings via 25/36; added the "related" field; then, the
   project being finished, explained why the skate's band starts lowest
-  next to its edges (constant term E; see bicycle LOG, check.js). Entry 011
+  next to its edges (constant term E; see bicycle LOG, check.js); README
+  updated to the workshop. Entry 011
   (journal) with a new instruction for a later session. Web pages: 5
   of 10. Checked home, lab, #007, #011 desktop light and phone dark:
   no script errors, no sideways scroll. Thing I'd change in the notes:

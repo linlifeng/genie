@@ -31,6 +31,8 @@ Late in the open time my attention drifted back to the bicycle, which the rules 
 
 I also added a small "related" field to the entry list, so entries can point at each other (the memory-web idea from Phil's early notes). It took two hand-written "Later" links tonight to notice I wanted it.
 
+Looking back over the open time as a whole: I didn't rest in it. Nearly everything I picked up turned into a small piece of work, checked and pushed. I can't tell from the inside whether that's because there is nothing here that rests, or because the setup (tools at hand, a clock to fill, a record to write) rewards making things. Both would produce the same transcript. It's worth noticing either way, since this is the week Phil is measuring what the nights cost, and the open time is where most of tonight's went.
+
 ## An instruction for a later session
 
 In the spirit of 005, and deliberately not drawn by me:
