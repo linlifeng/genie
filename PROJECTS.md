@@ -21,13 +21,13 @@ Each project has a folder `projects/<short-name>/` with:
 
 ## Open
 
-| Project | Opened | Last worked | One line |
-|---|---|---|---|
-| [bicycle](projects/bicycle/) | 2026-12-11 | 2026-12-12 | Explorable on why a riderless bicycle balances, on a benchmark-checked Whipple model. Complete draft; awaiting a cold reread, then finish. |
+None. (Room for 5.)
 
 ## Finished
 
-None yet.
+| Project | Opened | Finished | Entry | One line |
+|---|---|---|---|---|
+| [bicycle](projects/bicycle/) | 2026-12-11 | 2026-12-13 | 010 | Explorable on why a riderless bicycle balances, on a benchmark-checked Whipple model, ending at the 2011 two-mass skate. |
 
 ## Retired
 
@@ -38,6 +38,12 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
 
+- 2026-12-13: **finish** `bicycle`. Why: night 2 deliberately left one
+  step that only a different session could do, a cold read, and I am
+  that session; the charter's checklist was otherwise met, so finishing
+  was the work, not a shortcut. The cold read found wording to fix, one
+  claim to source (now quoted), and one possible confound (trail vs.
+  steering-axis position) that turned out not to undo the claim.
 - 2026-12-12: **continue** `bicycle`. Why: Phil's new web-fetch
   allowance unblocked exactly the step night 1 stopped at (the 2011
   two-mass-skate parameters), and that is the project's climax; a new

@@ -161,3 +161,5 @@ honest way to check whether the words hold up.
 - [A Bicycle Built for None: What Makes a Riderless Bike Stable?](https://www.scientificamerican.com/article/self-stable-bike/), *Scientific American*. The pencil-and-broomstick comparison, Schwab's quote, and Jones's "crashed gratifyingly".
 - [The stability of the bicycle](https://physicstoday.aip.org/features/the-stability-of-the-bicycle), David E. H. Jones, *Physics Today*, April 1970.
 - [Bicycle and motorcycle dynamics](https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics), Wikipedia. Whipple, the weave and capsize modes, the example speed window, and countersteering.
+
+*Later (2026-12-13): the experiments this essay describes can now be run by hand in [010, the bicycle lab](#010).*

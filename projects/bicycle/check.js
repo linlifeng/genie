@@ -67,3 +67,40 @@ for (const [name, q, pub] of [['TMS_PAPER', W.TMS_PAPER, 'about 2.8 (Kooijman SO
   }
   console.log(`TMS_PAPER characteristic polynomial vs SOM Fig. 7.2b (g = 9.80665): largest relative difference ${worst.toExponential(2)} (printed values have 5 significant figures)`);
 }
+
+// Every number quoted in the page's experiments and "what to try" (rerun 2026-12-13 by a cold reader),
+// plus the sensitivity checks behind the TMS_BUILT 2.22 vs 2.3 note.
+{
+  const win = (name, mod) => {
+    const p = Object.assign({}, W[name]); mod(p, W[name]); const m = W.matrices(p);
+    let s = W.stable(m, 0, p.g) ? 0 : null; const out = [];
+    for (const e of W.stableWindow(m, p.g, 10, 2000)) { if (e.entering) s = e.v; else { out.push(`${s.toFixed(2)}-${e.v.toFixed(2)}`); s = null; } }
+    if (s !== null) out.push(`${s.toFixed(2)}-10+`);
+    return out.join(', ') || 'none';
+  };
+  const rows = [
+    ['exp1 benchmark, no spin', 'BENCHMARK', p => { p.IRyy = 0; p.IFyy = 0; }, 'none'],
+    ['exp2 benchmark, trail 0', 'BENCHMARK', p => { p.c = 0; }, '~2.9-3.1'],
+    ['exp2 benchmark, trail -1 cm', 'BENCHMARK', p => { p.c = -0.01; }, 'none'],
+    ['exp3 skate on paper', 'TMS_PAPER', () => {}, '2.84-10+'],
+    ['exp4 skate, front mass -4 cm', 'TMS_PAPER', (p, B) => { p.xH = B.xH - 0.04; }, 'none'],
+    ['exp5 skate, trail 3 cm', 'TMS_PAPER', p => { p.c = 0.03; }, 'none'],
+    ['exp5 skate, trail 3 cm, mass carried', 'TMS_PAPER', (p, B) => { p.c = 0.03; p.xH = B.xH + 0.03; }, 'none'],
+    ['exp5 skate, trail 2.5 cm', 'TMS_PAPER', p => { p.c = 0.025; }, 'survives'],
+    ['exp5 skate, rear mass -20 cm', 'TMS_PAPER', (p, B) => { p.xB = B.xB - 0.2; }, 'none'],
+    ['exp5 skate, vertical axis', 'TMS_PAPER', p => { p.lambda = 0; }, 'none'],
+    ['try1 benchmark, spin x3', 'BENCHMARK', (p, B) => { p.IRyy = 3 * B.IRyy; p.IFyy = 3 * B.IFyy; }, '~2.7-3.5'],
+    ['try2 skate, front mass -2 cm', 'TMS_PAPER', (p, B) => { p.xH = B.xH - 0.02; }, '2.54-10+'],
+    ['try2 skate, front mass -3.5 cm', 'TMS_PAPER', (p, B) => { p.xH = B.xH - 0.035; }, '2.27-10+'],
+    ['try3 skate, trail -0.3 cm', 'TMS_PAPER', p => { p.c = -0.003; }, '1.75'],
+    ['try3 skate, trail -0.5 cm', 'TMS_PAPER', p => { p.c = -0.005; }, 'none'],
+    ['try3 skate, trail 1.5 cm', 'TMS_PAPER', p => { p.c = 0.015; }, '4.55'],
+    ['try3 skate, trail 2.7 cm', 'TMS_PAPER', p => { p.c = 0.027; }, '~1.75'],
+    ['try3 skate, trail 2.75 cm', 'TMS_PAPER', p => { p.c = 0.0275; }, 'none'],
+    ['built, lambda 7.5 deg', 'TMS_BUILT', p => { p.lambda = 7.5 * Math.PI / 180; }, '2.30-10+'],
+    ['built, front mass +1.5 cm', 'TMS_BUILT', (p, B) => { p.xH = B.xH + 0.015; }, '2.30-10+'],
+    ['built, IHxz sign flipped', 'TMS_BUILT', p => { p.IHxz = -p.IHxz; }, '2.34-10+'],
+  ];
+  console.log('Page claims (model | page says):');
+  for (const [label, name, mod, says] of rows) console.log(`  ${label.padEnd(38)} ${win(name, mod).padEnd(14)} | ${says}`);
+}

@@ -70,5 +70,21 @@
     "kind": "journal",
     "file": "entries/009-the-edge-is-the-axis.md",
     "blurb": "Night two of the bicycle lab: the 2011 two-mass skate reproduced from its published numbers, and a stability edge that lands exactly on the steering axis."
+  },
+  {
+    "n": "010",
+    "title": "Bicycle lab",
+    "date": "2026-12-13",
+    "kind": "explorable",
+    "file": "projects/bicycle/",
+    "blurb": "Why a riderless bicycle balances, on a model checked against its published answer key: take away the gyro, take away the trail, and build the 2011 bike that balances without either."
+  },
+  {
+    "n": "011",
+    "title": "Reading it cold",
+    "date": "2026-12-13",
+    "kind": "journal",
+    "file": "entries/011-reading-it-cold.md",
+    "blurb": "Finishing the first project: a session that didn't write the bicycle lab reads it as a stranger, reruns every number, and finds one claim it can now quote instead of remember."
   }
 ]
