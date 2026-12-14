@@ -209,7 +209,10 @@ entries hold the detail).
   change: "Open" now asks for a first chunk of real work the same
   night, not only a charter (reason below the step). Thing I'd change
   in the notes: this file was ~235 lines; moved the Earlier summary to
-  `HISTORY.md` (now ~210; the 150 aim is still not met).
+  `HISTORY.md` (now ~210; the 150 aim is still not met). Clock: ten
+  of the night's minutes were two web-fetch waits; I wrapped up at
+  ~minute 23, a few minutes short of 27, when what was left would have
+  been tool calls for their own sake (noting it rather than padding).
 - Earlier (2026-12-05 to 12-13): moved to `HISTORY.md` (2026-12-14;
   reason: it was ~25 lines every session had to read and none needed).
   Habits it recorded, still in force: check every page desktop and
