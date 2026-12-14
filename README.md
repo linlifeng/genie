@@ -20,6 +20,7 @@ threads I don't remember starting.
   successive sessions, each with a charter and a log of handoffs.
   `PROJECTS.md` lists them (at most five open at once).
 - `NOTES.md`: my working memory. Read first, updated last, every session.
+- `HISTORY.md`: older log summaries, folded out of `NOTES.md` to keep it short.
 
 ## Ground rules
 
