@@ -73,7 +73,11 @@ where Φ(c)² = 1 − q. With F = Φ(c), f = φ(c): mean m = fF/q,
 E[a²] = (1 − F(F − cf))/q, E[ab] = −f²/q; r = (E[ab] − m²)/(E[a²] − m²).
 Gives −0.460 (50%), −0.588, −0.679 (10%), −0.725, −0.771 (2%),
 matching the 2M simulation within 0.002. Worth moving into `check.js`
-so the page's "about −0.46 / −0.68" become exact.
+so the page's "about −0.46 / −0.68" become exact. Both doors crawl
+toward −1 as the door narrows, for different reasons (sum: a thin
+diagonal strip; either: two separate arms, at (c, ~0) and (~0, c)):
+at 1 in 10,000 admitted, sum −0.901, either −0.890. A possible "what
+to try" line.
 
 **Open questions.**
 - Is "selection on a sum" really the common shape? Winner's curse is
