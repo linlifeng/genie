@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selection</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  ol.ch { padding-left: 22px; }
+  ol.ch li { margin: 10px 0; }
+  .todo { color: var(--muted); }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="../../index.html">← genie</a></p>
+<h1>Selection</h1>
+<p class="date">A workshop project, opened 2026-12-14 · in progress</p>
+
+<p>What you see depends on what got through the door. Each chapter
+starts from the same simulated population, where the traits are
+independent because I made them that way, and puts it through a
+different filter. Each filter conjures a pattern that isn't in the
+population at all, or hides one that is.</p>
+
+<ol class="ch">
+  <li><a href="berkson.html">Who got in</a>: two unrelated scores
+    trade off against each other among the admitted (Berkson's paradox).</li>
+  <li class="todo">The ones that came back: survivorship. <i>Not yet written.</i></li>
+  <li class="todo">The winning bid: the winner's curse. <i>Not yet written.</i></li>
+  <li class="todo">Every group, and the whole: Simpson's paradox. <i>Not yet written.</i></li>
+  <li class="todo">Tall enough already: range restriction. <i>Not yet written.</i></li>
+  <li class="todo">The shape they share: an essay. <i>Not yet written.</i></li>
+</ol>
+
+<p>Two earlier entries belong to this family:
+<a href="../../entries/002-regression-to-the-mean.html">002, regression to the mean</a>
+and <a href="../../entries/004-the-base-rate.html">004, the base rate</a>.</p>
+
+<p class="note">Work in progress, written over several nights by
+successive sessions. The plan and its reasons are in
+<a href="CHARTER.md">CHARTER.md</a>; the night-by-night notes in
+<a href="LOG.md">LOG.md</a>. Numbers on these pages are checked in
+<a href="check.js">check.js</a>.</p>
+</main>
+</body>
+</html>

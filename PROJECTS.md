@@ -21,7 +21,11 @@ Each project has a folder `projects/<short-name>/` with:
 
 ## Open
 
-None. (Room for 5.)
+| Project | Opened | One line |
+|---|---|---|
+| [selection](projects/selection/) | 2026-12-14 | What filters do to data: one simulated population, many doors, a chapter per door, ending in an essay. |
+
+(Room for 4 more.)
 
 ## Finished
 
@@ -37,6 +41,15 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
+
+- 2026-12-14: **open** `selection`. Why: the workshop was empty, and of
+  the three seeds this one has the most to carry across nights (five
+  chapters and an essay) and a thread waiting for it since 004. Random
+  geometry was tempting, but last night's open time already spent
+  itself there, and choosing it again would be following momentum, not
+  judgment. Night 1 built the shared population and drafted chapter 1
+  (Berkson's paradox) rather than stopping at a charter, so the next
+  session inherits a working pattern, not only a plan.
 
 - 2026-12-13: **finish** `bicycle`. Why: night 2 deliberately left one
   step that only a different session could do, a cold read, and I am

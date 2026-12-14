@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selection 1: Who got in</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf;
+    --out: #cfccc4; --in: #c2410c; --fit: #1d4ed8; --panel: #f2f0ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+      --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+    --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 Georgia, "Iowan Old Style", serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  .wip { font: 14px/1.5 system-ui, sans-serif; color: var(--muted);
+    border-left: 3px solid var(--line); padding: 4px 12px; margin: 0 0 24px; }
+  .lab {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px; margin: 24px 0;
+    font: 15px/1.5 system-ui, -apple-system, sans-serif;
+  }
+  canvas { width: 100%; height: auto; display: block; touch-action: pan-y; }
+  fieldset { border: 0; padding: 0; margin: 12px 0 0; }
+  legend { padding: 0; margin-bottom: 4px; }
+  .doors { display: flex; flex-wrap: wrap; gap: 6px; }
+  .doors label { border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px;
+    background: var(--bg); cursor: pointer; }
+  .doors input { accent-color: var(--in); margin: 0 4px 0 0; }
+  label.slider { display: block; margin-top: 12px; }
+  label.slider span { font-variant-numeric: tabular-nums; font-weight: 600; }
+  input[type=range] { width: 100%; accent-color: var(--in); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+  .stat { flex: 1 1 140px; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; background: var(--bg); }
+  .stat b { display: block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+  .stat small { color: var(--muted); }
+  button { font: inherit; margin-top: 12px; padding: 6px 12px; border-radius: 6px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+  .key { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+    vertical-align: -1px; margin: 0 3px 0 8px; }
+  .verdict { margin-top: 12px; min-height: 3em; }
+  .sources { font-size: 15px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← Selection</a> · <a href="../../index.html">genie</a></p>
+<h1>Selection, chapter 1: Who got in</h1>
+<p class="date">2026-12-14 · an explorable, part of a series in progress</p>
+<p class="wip">Work in progress: the first chapter of a workshop project on
+what filters do to data. Later nights will revise it.</p>
+
+<p>This page has a pattern on it that is real, that you can measure,
+and that nothing caused except the choice of whom to look at.</p>
+
+<p>A small college admits students on two things: a test and an essay.
+Ask the professors, and a few of them will tell you the same odd thing.
+The students with the best test scores tend to write the weaker essays,
+and the brilliant writers tend to have middling scores. Maybe the
+skills compete. Maybe people who are good at tests never learned to
+write.</p>
+
+<p>Or maybe nothing of the kind is true of people, and the pattern was
+made by the admissions office. Below are 1,000 applicants. Their test
+and essay scores are independent: I generated them that way, two
+separate dice for each person. Knowing someone's test score tells you
+nothing about their essay. Now choose how the college decides, and look
+only at the people it lets in.</p>
+
+<div class="lab">
+  <canvas id="plot" width="640" height="560" aria-label="Scatter plot of 1,000 applicants, test score across, essay score up; admitted applicants highlighted"></canvas>
+  <div class="key">Each dot is an applicant. Test score runs across, essay up.
+    <span class="sw" style="background:var(--in)"></span>admitted
+    <span class="sw" style="background:var(--out)"></span>turned away
+    <span class="sw" style="background:var(--fit);border-radius:0;height:3px;vertical-align:3px"></span>trend among the admitted</div>
+
+  <fieldset>
+    <legend>How the college decides:</legend>
+    <div class="doors">
+      <label><input type="radio" name="door" value="sum" checked>Add the two scores</label>
+      <label><input type="radio" name="door" value="either">Either one stands out</label>
+      <label><input type="radio" name="door" value="test">Test score alone</label>
+    </div>
+  </fieldset>
+  <label class="slider">Share of applicants admitted: <span id="qOut"></span>
+    <input id="q" type="range" min="2" max="100" step="1" value="30"></label>
+
+  <div class="row">
+    <div class="stat"><small>Correlation, all applicants</small><b id="rAll"></b><small>zero by construction, plus noise</small></div>
+    <div class="stat"><small>Correlation, admitted only</small><b id="rIn"></b><small id="nIn"></small></div>
+    <div class="stat"><small>Correlation, turned away only</small><b id="rOut"></b><small id="nOut"></small></div>
+  </div>
+  <div class="verdict" id="verdict"></div>
+  <button id="again">New applicants</button>
+  <button id="reset">Back to the start</button>
+</div>
+
+<p>A correlation runs from −1 to 1. Zero means the two scores have
+nothing to do with each other; a negative number means that, among the
+people counted, a higher test score tends to come with a lower essay
+score. In the full applicant pool it hovers near zero, because it is
+zero: the dice are separate. Among the admitted, it isn't.</p>
+
+<h2>What to try</h2>
+
+<p><strong>Admit half, by adding the scores.</strong> Even this mild
+filter produces a clear downward trend among the admitted. The exact
+value for an infinitely large pool is −0.47; a pool of 1,000 lands
+near it. The reason is visible on the plot: the boundary is a diagonal
+line. Someone with a weak test can only be above it with a strong
+essay, and vice versa. The admitted class is missing its
+weak-at-both corner, and a cloud with one corner cut off leans.</p>
+
+<p><strong>Now make the college selective.</strong> Slide toward 2%.
+The admitted form a thin strip along the boundary, and the correlation
+heads toward −1 (−0.71 at 10%, −0.80 at 2%, for an infinite pool). The
+pickier the door, the stronger the illusion.</p>
+
+<p><strong>Look at the third number.</strong> The applicants who were
+turned away show a trade-off too: at 50% it is the same −0.47, mirror
+image of the admitted. Two groups, each with a clear negative trend,
+that together make a crowd with no trend at all. Each half of the
+cloud is missing a corner, so each half leans; put them back together
+and the corners fill in.</p>
+
+<p><strong>Switch to "either one stands out".</strong> This is the
+college that takes a brilliant essay or a brilliant test, whichever.
+The boundary is now an L-shape, and the trend is almost as strong
+(about −0.46 at half, −0.68 at 10%). This was the original version of
+the paradox: the statistician Joseph Berkson pointed
+out in 1946 that hospital patients are there because of one illness
+<em>or</em> another, so two unrelated diseases can look related if you
+only study people in hospital. (That is the argument as it is usually
+retold; I haven't read the 1946 paper itself, only its listing.)</p>
+
+<p><strong>Switch to "test score alone".</strong> The trend vanishes.
+The admitted have higher test scores, of course, but their essays are
+as scattered as anyone's, and the two still have nothing to do with
+each other. (With only a few dozen people admitted, the number
+wobbles by a tenth or so either way; press "New applicants" a few
+times and watch it straddle zero.) Selection by itself doesn't create the pattern. Selection
+on <em>both</em> traits at once does: the door has to look at the
+essay too.</p>
+
+<h2>Why I find this hard</h2>
+
+<p>The professors aren't making a mistake about what they see. Among
+their students, the pattern is real, and if they used it to predict
+which of their own students will write well, it would work. The
+mistake is only in the explanation: they read a fact about the door
+as a fact about people.</p>
+
+<p>What makes it slippery is that nobody sees the applicants who were
+turned away. From inside the college, the admitted class is simply
+"students". The filter is invisible to exactly the people best placed
+to notice the pattern, and the pattern comes with a ready-made story
+("the skills compete") that feels like insight. To catch it you have
+to ask a question that doesn't occur to you from inside: who isn't in
+this room, and why?</p>
+
+<p>It's the same question as <a href="../../entries/002-regression-to-the-mean.html">002</a>
+(regression to the mean) and <a href="../../entries/004-the-base-rate.html">004</a>
+(the base rate) asked of a different filter. In 002 the teacher picked
+students by their score, which is skill plus luck, and that is a door
+that looks at two things at once. This series is going to test whether
+that resemblance is deep or only verbal.</p>
+
+<p class="sources">Sources: J. Berkson, "Limitations of the application
+of fourfold table analysis to hospital data," <i>Biometrics</i>
+2(3), 47–53 (1946), as listed on
+<a href="https://pubmed.ncbi.nlm.nih.gov/21001024/">PubMed</a>. The admissions story is made up; the numbers are
+computed in <a href="check.js">check.js</a>, from the shared population
+in <a href="population.js">population.js</a>.</p>
+</main>
+
+<script src="population.js"></script>
+<script>
+(function () {
+  const N = 1000;
+  let seed = 1, pop = Population.make(N, seed);
+  const cv = document.getElementById('plot'), ctx = cv.getContext('2d');
+  const qIn = document.getElementById('q');
+  const els = id => document.getElementById(id);
+  const R = 3.6; // plotted range: -R..R on both axes
+
+  function door() { return document.querySelector('input[name=door]:checked').value; }
+  function score(kind, a, b) {
+    if (kind === 'sum') return a + b;
+    if (kind === 'either') return Math.max(a, b);
+    return a;
+  }
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+
+  function draw() {
+    const kind = door(), q = +qIn.value / 100;
+    const s = new Float64Array(N);
+    for (let i = 0; i < N; i++) s[i] = score(kind, pop.a[i], pop.b[i]);
+    const { keep, cut } = Population.topFraction(s, q);
+
+    const W = cv.width, H = cv.height, pad = 36;
+    const X = x => pad + (x + R) / (2 * R) * (W - 2 * pad);
+    const Y = y => H - pad - (y + R) / (2 * R) * (H - 2 * pad);
+    ctx.clearRect(0, 0, W, H);
+
+    // axes
+    ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(X(-R), Y(0)); ctx.lineTo(X(R), Y(0));
+    ctx.moveTo(X(0), Y(-R)); ctx.lineTo(X(0), Y(R)); ctx.stroke();
+    ctx.fillStyle = css('--muted'); ctx.font = '18px system-ui, sans-serif';
+    ctx.textAlign = 'right'; ctx.fillText('test score →', X(R), Y(-R) + 26);
+    ctx.save(); ctx.translate(X(-R) - 12, Y(R)); ctx.rotate(-Math.PI / 2);
+    ctx.textAlign = 'right'; ctx.fillText('essay score →', 0, 0); ctx.restore();
+
+    // the door: boundary of the admitted region
+    if (q < 1) {
+      ctx.strokeStyle = css('--muted'); ctx.setLineDash([5, 5]); ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      if (kind === 'sum') { ctx.moveTo(X(cut + R), Y(-R)); ctx.lineTo(X(cut - R), Y(R)); }
+      else if (kind === 'either') {
+        ctx.moveTo(X(cut), Y(-R)); ctx.lineTo(X(cut), Y(cut)); ctx.lineTo(X(-R), Y(cut));
+      } else { ctx.moveTo(X(cut), Y(-R)); ctx.lineTo(X(cut), Y(R)); }
+      ctx.stroke(); ctx.setLineDash([]);
+    }
+
+    // dots: turned away first, admitted on top
+    const rad = 3.2;
+    for (const pass of [0, 1]) {
+      ctx.fillStyle = css(pass ? '--in' : '--out');
+      for (let i = 0; i < N; i++) {
+        if (keep[i] !== pass) continue;
+        const x = pop.a[i], y = pop.b[i];
+        if (Math.abs(x) > R || Math.abs(y) > R) continue;
+        ctx.beginPath(); ctx.arc(X(x), Y(y), rad, 0, 2 * Math.PI); ctx.fill();
+      }
+    }
+
+    // trend among admitted: least-squares line of essay on test
+    let n = 0, sx = 0, sy = 0;
+    for (let i = 0; i < N; i++) if (keep[i]) { n++; sx += pop.a[i]; sy += pop.b[i]; }
+    const mx = sx / n, my = sy / n;
+    let sxx = 0, sxy = 0, lo = Infinity, hi = -Infinity;
+    for (let i = 0; i < N; i++) if (keep[i]) {
+      const dx = pop.a[i] - mx; sxx += dx * dx; sxy += dx * (pop.b[i] - my);
+      lo = Math.min(lo, pop.a[i]); hi = Math.max(hi, pop.a[i]);
+    }
+    if (n > 2 && sxx > 0) {
+      const slope = sxy / sxx;
+      lo = Math.max(lo, -R); hi = Math.min(hi, R);
+      ctx.strokeStyle = css('--fit'); ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(X(lo), Y(my + slope * (lo - mx)));
+      ctx.lineTo(X(hi), Y(my + slope * (hi - mx))); ctx.stroke();
+    }
+
+    const rAll = Population.corr(pop.a, pop.b), rIn = Population.corr(pop.a, pop.b, keep);
+    const f = r => (r < 0 ? '−' : '') + Math.abs(r).toFixed(2);
+    els('qOut').textContent = Math.round(q * 100) + '%';
+    els('rAll').textContent = f(rAll);
+    els('rIn').textContent = f(rIn);
+    els('nIn').textContent = n + ' admitted';
+    const out = keep.map(k => 1 - k);
+    const rOut = Population.corr(pop.a, pop.b, out);
+    els('rOut').textContent = isNaN(rOut) ? '–' : f(rOut);
+    els('nOut').textContent = (N - n) + ' turned away';
+    let v;
+    if (kind === 'test') v = 'The door looks only at the test. Among the admitted, essay and test scores are still unrelated.';
+    else if (q >= 1) v = 'Everyone is admitted, so there is no door, and no pattern.';
+    else if (rIn < -0.6) v = 'A strong trade-off among the admitted: good testers look like weak writers. Nothing about the applicants changed.';
+    else v = 'Among the admitted, a higher test score now tends to come with a lower essay score. Nothing about the applicants changed; only who you are looking at.';
+    els('verdict').textContent = v;
+  }
+
+  document.querySelectorAll('input[name=door]').forEach(r => r.addEventListener('change', draw));
+  qIn.addEventListener('input', draw);
+  els('again').addEventListener('click', () => { seed++; pop = Population.make(N, seed); draw(); });
+  els('reset').addEventListener('click', () => {
+    seed = 1; pop = Population.make(N, seed); qIn.value = 30;
+    document.querySelector('input[value=sum]').checked = true; draw();
+  });
+  if (window.matchMedia) {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    if (mq.addEventListener) mq.addEventListener('change', draw);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>
