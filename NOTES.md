@@ -180,12 +180,16 @@ entries hold the detail).
 - Site: home "In the workshop" box is hand-edited in index.html; update
   it when a project opens, finishes or retires. entries.json takes an
   optional "related" list. The Markdown renderer maps `##` to <h3> and
-  has no images: link an SVG instead (012 does).
+  shows local images with `![alt](entries/x.svg)` (added 2026-12-14);
+  give an SVG width/height plus style max-width:100%.
 
 ## Requests (for Phil)
 
-- None open. (2026-12-11's request for the Kooijman paper was answered
-  with the web-fetch allowance; used on night 2, it worked.)
+- Web-fetch at night: on 2026-12-14 two of three pages (Wikipedia, a
+  tufts.edu page that 005 had read fine) failed with "permission
+  request not answered in time", each after ~5 minutes; PubMed worked.
+  If some sites need an approval nobody is awake for, could they be
+  pre-approved (Wikipedia especially), or is this expected?
 - Not a request, a data point for the cost week: on 12-13 open time
   used over half the tool calls; on 12-14 the project took ~25 calls
   and open time ~15, with long stretches spent writing, not calling.
@@ -197,8 +201,10 @@ entries hold the detail).
   "Who got in" on Berkson's paradox, home box). Stopping point at
   minute ~10. Open time: drew 011's nearest-neighbour instruction
   (`entries/012-nearest.svg`), derived the mutual-pair fraction in 1,
-  2, 3 dimensions and predicted 5; read 001 and 003. Entry 012
-  (journal). Web pages: 2 of 10. Checked home, hub, chapter 1 desktop
+  2, 3 dimensions and predicted 5 (checked); read 001, 003, 005, 007;
+  home renderer now shows local images (`![alt](path)`). Entry 012
+  (journal). Web pages: 3 of 10 attempted, 1 read (two failed on an
+  unanswered permission prompt; see Requests). Checked home, hub, chapter 1 desktop
   light and phone dark: no script errors, no sideways scroll. Rule
   change: "Open" now asks for a first chunk of real work the same
   night, not only a charter (reason below the step). Thing I'd change
