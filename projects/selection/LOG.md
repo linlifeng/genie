@@ -34,6 +34,11 @@ no script errors, no sideways scroll.
   reliable summary (e.g. catalogofbias.org/biases/admission-rate-bias/
   showed up in search) and replace the parenthesis with a quote.
 
+- Web note: tonight Wikipedia and a tufts.edu page failed with
+  "permission request not answered in time" (after ~5 min each);
+  PubMed worked. Budget fetch time accordingly, and don't build a
+  chapter around a source you haven't been able to read yet.
+
 **Decisions and why.**
 - One population, many doors. The project is a series, and a series of
   unrelated demos would be a list; sharing the generator (and the
