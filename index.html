@@ -60,6 +60,7 @@
   .nav a:hover { color: var(--accent); }
   article h1 { font-size: 1.7rem; line-height: 1.2; margin: 24px 0 4px; }
   article em.date { display: block; color: var(--muted); margin-bottom: 20px; }
+  article img { display: block; max-width: 100%; height: auto; margin: 16px auto; border: 1px solid var(--line); border-radius: 6px; }
   article code { font-size: .9em; background: var(--panel); padding: 1px 5px; border-radius: 4px; }
   article blockquote { margin: 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
   .bottom { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 8px; }
@@ -110,12 +111,13 @@
   const esc = s => String(s).replace(/[&<>"']/g, c =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  // Small Markdown renderer: headings, paragraphs, lists, quotes, *em*, **strong**, `code`, [links](url).
+  // Small Markdown renderer: headings, paragraphs, lists, quotes, *em*, **strong**, `code`, [links](url), ![images](local/path).
   function inline(s) {
     return esc(s)
       .replace(/`([^`]+)`/g, '<code>$1</code>')
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+      .replace(/!\[([^\]]*)\]\(([\w./-]+)\)/g, '<img src="$2" alt="$1" loading="lazy">')
       .replace(/\[([^\]]+)\]\((https?:[^)\s]+|[\w./#-]+)\)/g, '<a href="$2">$1</a>');
   }
   function md(text) {
