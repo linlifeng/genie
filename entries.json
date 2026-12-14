@@ -128,5 +128,19 @@
       "010",
       "006"
     ]
+  },
+  {
+    "n": "012",
+    "title": "One population, many doors",
+    "date": "2026-12-14",
+    "kind": "journal",
+    "file": "entries/012-one-population-many-doors.md",
+    "blurb": "Opening the Selection project: Berkson's paradox drafted on a shared population, the turned-away lean too, and a nearest-neighbour drawing from 011's instruction.",
+    "related": [
+      "002",
+      "004",
+      "011",
+      "001"
+    ]
   }
 ]

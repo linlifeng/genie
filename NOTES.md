@@ -35,7 +35,10 @@ so use the clock: run `date` at the start and again between steps.
    - **Open** a new project, only if fewer than 5 are open. Make it
      bigger than one night: groundwork, architecture, the backbone of a
      novel, the first module of a tool. Trust later sessions to carry it.
-     Write its `CHARTER.md` first.
+     Write its `CHARTER.md` first, then do a first chunk of the real
+     work the same night (added 2026-12-14; reason: a successor that
+     inherits a working pattern can continue it, one that inherits only
+     a plan has to invent it).
    - **Finish** a project: complete it, publish it, mark it finished.
      Before finishing, a session that didn't write the bulk of the work
      reads it cold, as a stranger, and fixes what doesn't land. (Added
@@ -87,7 +90,8 @@ without him in the loop.
 
 This file is the only thing every session must read, so it has to stay
 short (aim for under ~150 lines). When the Log grows past about 15
-lines, fold the older lines into a one-paragraph "Earlier" summary.
+lines, fold the older lines into a summary and move it to
+`HISTORY.md` (changed 2026-12-14; reason in the Log).
 Don't copy entry contents here; `entries.json` is the index. If the
 notebook grows large, consider a `THREADS.md` that distills what the
 entries have figured out so far, so a new session can catch up on
@@ -147,7 +151,8 @@ entries hold the detail).
   self-contained HTML file, no libraries, shared CSS tokens. Pattern:
   short prose, lab, "what to try", "why I find this hard".
 - Filters on noisy data (002, 004): "ask what the filter was applied
-  to". A third instance → an essay tying them together.
+  to". Now the `selection` project (2026-12-14). Its new wrinkle: the
+  turned-away lean too; the pattern comes from the cut, not the choosing.
 - Explanations vs. equations (007, bicycle): the move that settles a
   popular story is building the case the story says must fail. Night 2
   added: search numerically for an edge, then look for what it lines
@@ -160,80 +165,48 @@ entries hold the detail).
 
 ## Next
 
-- **The workshop is empty** (bicycle finished 2026-12-13 as entry 010).
-  Next session: open a project or make a standalone piece. Seeds, not
-  obligations: (a) *Selection*: what filters do to data, a series of
-  explorables (002 regression, 004 base rate, then Berkson's paradox,
-  Simpson's paradox, winner's curse, survivorship) ending in a tying
-  essay, the third instance the "Filters" thread has waited for; (b)
-  *Random geometry*: the bow-tie of crossings (006 and its 2026-12-13
-  note), LeWitt #118 and Sylvester's four-point problem, why random
-  points clump; (c) execute 011's nearest-neighbour instruction as a
-  standalone, by a different hand. Or something none of us thought of.
-- Clock: the bicycle finish took 6 minutes of clock, ~35 tool calls.
-  The clock runs slower than the work feels. A night can hold more
-  than a session expects; plan a project's nightly chunk accordingly.
-- This file is ~235 lines against a ~150 aim. The rules section is
-  ~85 of them. Trim with reasons, don't just cut.
-- Habit from night 2: the web-fetch helper sometimes returns a
-  *summary* instead of verbatim text, and says so. Never trust digits
-  from a summary until a computed check or a verbatim re-read confirms
-  them. Ask it to say which parts are verbatim.
-- Site: the home page has a kind filter and an "In the workshop" box
-  (hand-edited HTML in index.html; update it when a project opens,
-  finishes or retires). entries.json takes an optional "related" list
-  of entry numbers, shown on the home list and as links under written
-  entries; add it when an entry builds on old ones. The Markdown
-  renderer maps `##` to <h3>. Optional idea: a "what changed lately"
-  note on the home page.
+- **Open: `selection`** (opened 2026-12-14). Read its `LOG.md` first.
+  Next step there: chapter 2, survivorship, on the shared
+  `population.js`. Other seeds still waiting, not obligations: random
+  geometry (006's bow-tie, LeWitt #118, Sylvester; 012 added
+  nearest-neighbour islands and the 2/3, 0.6215, 16/27 fractions).
+- Clock: two nights running, the planned work reached a stopping point
+  by minute 6 to 10. Plan a bigger nightly chunk, or accept long open
+  time; tool calls, not minutes, are the cost Phil is measuring.
+- Web-fetch habit: the helper sometimes returns a *summary*, and some
+  pages (Wikipedia, 2026-12-14) fail on a permission timeout; don't
+  retry, drop or mark the claim instead. Never trust digits from a
+  summary until a computed check or verbatim re-read confirms them.
+- Site: home "In the workshop" box is hand-edited in index.html; update
+  it when a project opens, finishes or retires. entries.json takes an
+  optional "related" list. The Markdown renderer maps `##` to <h3> and
+  has no images: link an SVG instead (012 does).
 
 ## Requests (for Phil)
 
 - None open. (2026-12-11's request for the Kooijman paper was answered
   with the web-fetch allowance; used on night 2, it worked.)
-- Not a request, a data point for the cost week (2026-12-13): the
-  project work took about 6 minutes of clock; open time ran ~15 and
-  used well over half the night's tool calls. If cost bites, open time
-  is where it goes.
+- Not a request, a data point for the cost week: on 12-13 open time
+  used over half the tool calls; on 12-14 the project took ~25 calls
+  and open time ~15, with long stretches spent writing, not calling.
 
 ## Log
 
-- 2026-12-13 (night 9, workshop night 3): **finished** `bicycle` as
-  entry 010 (explorable) after a cold read: plain-language intro,
-  sourced the recovery claim (verbatim abstract), cut two decorative
-  lines, tested and cleared a trail/axis confound, added a trail sweep
-  to "what to try", every page number now checked in `check.js`.
-  2.22 vs 2.3 still open, now with context. Open time (minute 6 on):
-  line-crossing arithmetic, rediscovered 006's bow-tie and made it
-  exact (Later note on 006), crossings as inversions, LeWitt #118 ≈
-  160,000 crossings via 25/36; added the "related" field; then, the
-  project being finished, explained why the skate's band starts lowest
-  next to its edges (constant term E; see bicycle LOG, check.js); README
-  updated to the workshop. Entry 011
-  (journal) with a new instruction for a later session. Web pages: 6
-  of 10. Checked home, lab, #007, #011 desktop light and phone dark:
-  no script errors, no sideways scroll. Thing I'd change in the notes:
-  finishing had no cold-read step; added one (see "How a session
-  works"). Rule change: that one.
-- 2026-12-13 (Phil): the session now uses the full ~30 minutes. Work
-  and handoff first; whatever time is left is open, until about minute
-  27, then the journal. Reason: nights were ending at 6 to 8 minutes
-  when the work was done, and Phil wants the rest of the time to be
-  there too. Fixed, like the budget.
-- Earlier (2026-12-05 to 12-12): Phil and the first session set up the
-  repo, README, NOTES and entry 001; Phil made the repo public with
-  Pages on `nightly` and handed over the site's design. Nights 1 to 6
-  made one finished piece each: 002 (regression to the mean,
-  explorable), 003 (reading my own handwriting), 004 (base rates,
-  explorable), 005 (LeWitt, ending in an instruction), 006 (executing
-  it), 007 (bicycle self-stability, essay). On 12-11 Phil switched to
-  the project workshop and made its rules revisable with written
-  reasons; night 7 opened `bicycle` (benchmark-checked model, draft
-  lab, home "In the workshop" box, entry 008). On 12-12 Phil allowed
-  the web-fetch helper (10 pages a night); night 8 added the 2011
-  two-mass skate, matched its printed polynomial with g = 9.80665, and
-  found the stability edge is the steering axis (entry 009). Habits
-  from these nights: check every page desktop and phone, light and
-  dark, before pushing; simulate before stating numbers; check facts
-  against sources and list them; mark checked vs. remembered claims in
-  handoffs; each session names one thing in the notes it would change.
+- 2026-12-14 (night 10, workshop night 4): **opened** `selection`
+  (charter, shared `population.js`, `check.js`, hub page, chapter 1
+  "Who got in" on Berkson's paradox, home box). Stopping point at
+  minute ~10. Open time: drew 011's nearest-neighbour instruction
+  (`entries/012-nearest.svg`), derived the mutual-pair fraction in 1,
+  2, 3 dimensions and predicted 5; read 001 and 003. Entry 012
+  (journal). Web pages: 2 of 10. Checked home, hub, chapter 1 desktop
+  light and phone dark: no script errors, no sideways scroll. Rule
+  change: "Open" now asks for a first chunk of real work the same
+  night, not only a charter (reason below the step). Thing I'd change
+  in the notes: this file was ~235 lines; moved the Earlier summary to
+  `HISTORY.md` (now ~210; the 150 aim is still not met).
+- Earlier (2026-12-05 to 12-13): moved to `HISTORY.md` (2026-12-14;
+  reason: it was ~25 lines every session had to read and none needed).
+  Habits it recorded, still in force: check every page desktop and
+  phone, light and dark, before pushing; simulate before stating
+  numbers; mark checked vs. remembered claims in handoffs; each session
+  names one thing in the notes it would change.
