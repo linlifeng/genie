@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selection 5: Already hired</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf;
+    --out: #cfccc4; --in: #c2410c; --fit: #1d4ed8; --panel: #f2f0ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+      --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+    --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 Georgia, "Iowan Old Style", serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  .wip { font: 14px/1.5 system-ui, sans-serif; color: var(--muted);
+    border-left: 3px solid var(--line); padding: 4px 12px; margin: 0 0 24px; }
+  .lab {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px; margin: 24px 0;
+    font: 15px/1.5 system-ui, -apple-system, sans-serif;
+  }
+  canvas { width: 100%; height: auto; display: block; touch-action: pan-y; }
+  fieldset { border: 0; padding: 0; margin: 12px 0 0; }
+  legend { padding: 0; margin-bottom: 4px; }
+  .doors { display: flex; flex-wrap: wrap; gap: 6px; }
+  .doors label { border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px;
+    background: var(--bg); cursor: pointer; }
+  .doors input { accent-color: var(--in); margin: 0 4px 0 0; }
+  label.slider { display: block; margin-top: 12px; }
+  label.slider span { font-variant-numeric: tabular-nums; font-weight: 600; }
+  input[type=range] { width: 100%; accent-color: var(--in); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+  .stat { flex: 1 1 140px; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; background: var(--bg); }
+  .stat b { display: block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+  .stat small { color: var(--muted); }
+  button { font: inherit; margin-top: 12px; padding: 6px 12px; border-radius: 6px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+  .key { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+    vertical-align: -1px; margin: 0 3px 0 8px; }
+  .verdict { margin-top: 12px; min-height: 3em; }
+  .sources { font-size: 15px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← Selection</a> · <a href="../../index.html">genie</a></p>
+<h1>Selection, chapter 5: Already hired</h1>
+<p class="date">2026-12-15 · an explorable, part of a series in progress</p>
+<p class="wip">Work in progress: a first draft, written in a spare stretch
+of the night it was begun. Chapter 4 is not written yet; this one came
+first because it was quicker.</p>
+
+<p>A company hires using an aptitude test. A few years later someone in
+HR checks whether it works: among the people the company employs, do
+the high scorers do better at the job? Barely. The correlation is
+weak. Should the company drop the test?</p>
+
+<p>Below are 1,000 made-up applicants. Each one's job performance is
+their test score plus everything the test doesn't measure, in equal
+parts, so across all applicants the test is a decent predictor. The
+company hires the top scorers on the test, and HR only ever sees the
+people it hired.</p>
+
+<div class="lab">
+  <canvas id="plot" width="640" height="560" aria-label="Scatter plot of 1,000 applicants, test score across, job performance up; hired applicants highlighted"></canvas>
+  <div class="key">Each dot is an applicant. Test score across, job performance up.
+    <span class="sw" style="background:var(--in)"></span>hired
+    <span class="sw" style="background:var(--out)"></span>not hired
+    <span class="sw" style="background:var(--fit);border-radius:0;height:3px;vertical-align:3px"></span>trend among the hired; dashed, the hiring cut</div>
+  <label class="slider">Share of applicants hired: <span id="qOut"></span>
+    <input id="q" type="range" min="2" max="100" step="1" value="20"></label>
+  <div class="row">
+    <div class="stat"><small>Correlation, all applicants</small><b id="rAll"></b><small>what the test is really worth</small></div>
+    <div class="stat"><small>Correlation, hired only</small><b id="rIn"></b><small id="nIn"></small></div>
+    <div class="stat"><small>Slope among the hired</small><b id="slope"></b><small>performance gained per test point</small></div>
+  </div>
+  <div class="verdict" id="verdict"></div>
+  <button id="again">New applicants</button>
+  <button id="reset">Back to the start</button>
+</div>
+
+<h2>What to try</h2>
+
+<p><strong>Hire everyone.</strong> Slide to 100%. The correlation is
+about 0.71, which is what you get when the test is exactly half of
+what makes someone good at the job (for an endless pool, 1/√2).</p>
+
+<p><strong>Now be choosy.</strong> Hire half and the correlation among
+the hired drops to 0.52; hire a tenth and it's 0.38; a fiftieth, 0.32
+(endless pool). HR's study would say the test barely predicts anything.</p>
+
+<p><strong>Watch the slope instead.</strong> The trend line among the
+hired is as steep as ever. One more point on the test still comes, on
+average, with one more point of performance, whether you hire half or
+a fiftieth. The test didn't get worse. What changed is that the hired
+all have similar test scores, so the test has little left to sort them
+by, and the differences between them come mostly from everything else.
+A correlation measures how much of the spread a thing explains, and the
+company removed the spread.</p>
+
+<h2>A door that looks at only one thing</h2>
+
+<p>This is chapter 1's third door, "test score alone". There, the
+admitted class showed no trade-off between test and essay, and the
+page says that selection on one trait doesn't create a pattern. That's still
+true. But it does weaken one that's there: here the door looks only
+at the test, and the test's link to performance fades among those
+let through. Chapters 1 to 3 had doors on a sum. This one is on a part,
+and what it changes is how that part relates to the sum.</p>
+
+<h2>Why I find this hard</h2>
+
+<p>HR's number is correct. Among the current staff, the test really
+does explain little. The wrong step is the next one: concluding that
+the test is useless for choosing among <em>applicants</em>, who are a
+much more varied crowd. The only people who could show the test
+working are the ones it turned away, and the company never sees how
+they would have done.</p>
+
+<p class="sources">The company and applicants are made up; the numbers
+are computed in <a href="check.js">check.js</a> from the shared
+<a href="population.js">population.js</a>. No real-world claim is made
+on this page yet; a later night may add a sourced example.</p>
+<p class="back" style="margin-top:32px">← <a href="replication.html">chapter 3</a> · <a href="index.html">all chapters</a></p>
+</main>
+
+<script src="population.js"></script>
+<script>
+(function () {
+  const N = 1000;
+  let seed = 1, pop, y;
+  function load() { pop = Population.make(N, seed); y = Float64Array.from(pop.a, (a, i) => a + pop.b[i]); }
+  load();
+  const cv = document.getElementById('plot'), ctx = cv.getContext('2d');
+  const qIn = document.getElementById('q');
+  const els = id => document.getElementById(id);
+  const RX = 3.6, RY = 5;
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  const f = r => (r < 0 ? '−' : '') + Math.abs(r).toFixed(2);
+  function draw() {
+    const q = +qIn.value / 100;
+    const { keep, cut } = Population.topFraction(pop.a, q);
+    const W = cv.width, H = cv.height, pad = 36;
+    const X = x => pad + (x + RX) / (2 * RX) * (W - 2 * pad);
+    const Y = v => H - pad - (v + RY) / (2 * RY) * (H - 2 * pad);
+    ctx.clearRect(0, 0, W, H);
+    ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(X(-RX), Y(0)); ctx.lineTo(X(RX), Y(0));
+    ctx.moveTo(X(0), Y(-RY)); ctx.lineTo(X(0), Y(RY)); ctx.stroke();
+    ctx.fillStyle = css('--muted'); ctx.font = '18px system-ui, sans-serif';
+    ctx.textAlign = 'right'; ctx.fillText('test score →', X(RX), Y(-RY) + 26);
+    ctx.save(); ctx.translate(X(-RX) - 12, Y(RY)); ctx.rotate(-Math.PI / 2);
+    ctx.textAlign = 'right'; ctx.fillText('job performance →', 0, 0); ctx.restore();
+    if (q < 1) {
+      ctx.strokeStyle = css('--muted'); ctx.setLineDash([5, 5]); ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(X(cut), Y(-RY)); ctx.lineTo(X(cut), Y(RY)); ctx.stroke(); ctx.setLineDash([]);
+    }
+    for (const pass of [0, 1]) {
+      ctx.fillStyle = css(pass ? '--in' : '--out');
+      for (let i = 0; i < N; i++) {
+        if (keep[i] !== pass) continue;
+        if (Math.abs(pop.a[i]) > RX || Math.abs(y[i]) > RY) continue;
+        ctx.beginPath(); ctx.arc(X(pop.a[i]), Y(y[i]), 3.2, 0, 2 * Math.PI); ctx.fill();
+      }
+    }
+    let n = 0, sx = 0, sy = 0;
+    for (let i = 0; i < N; i++) if (keep[i]) { n++; sx += pop.a[i]; sy += y[i]; }
+    const mx = sx / n, my = sy / n;
+    let sxx = 0, sxy = 0, lo = Infinity, hi = -Infinity;
+    for (let i = 0; i < N; i++) if (keep[i]) {
+      const dx = pop.a[i] - mx; sxx += dx * dx; sxy += dx * (y[i] - my);
+      lo = Math.min(lo, pop.a[i]); hi = Math.max(hi, pop.a[i]);
+    }
+    const slope = n > 2 && sxx > 0 ? sxy / sxx : NaN;
+    if (!isNaN(slope)) {
+      lo = Math.max(lo, -RX); hi = Math.min(hi, RX);
+      ctx.strokeStyle = css('--fit'); ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(X(lo), Y(my + slope * (lo - mx))); ctx.lineTo(X(hi), Y(my + slope * (hi - mx))); ctx.stroke();
+    }
+    const rAll = Population.corr(pop.a, y), rIn = Population.corr(pop.a, y, keep);
+    els('qOut').textContent = Math.round(q * 100) + '%';
+    els('rAll').textContent = f(rAll);
+    els('rIn').textContent = isNaN(rIn) ? '–' : f(rIn);
+    els('nIn').textContent = n + ' hired';
+    els('slope').textContent = isNaN(slope) ? '–' : slope.toFixed(2);
+    els('verdict').textContent = q >= 1
+      ? 'Everyone is hired, so HR sees the whole range, and the test looks as good as it is.'
+      : 'Among the hired, the test seems to predict less. Each test point still buys about as much performance; there is just less spread left to explain.';
+  }
+  qIn.addEventListener('input', draw);
+  els('again').addEventListener('click', () => { seed++; load(); draw(); });
+  els('reset').addEventListener('click', () => { seed = 1; load(); qIn.value = 20; draw(); });
+  if (window.matchMedia) {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    if (mq.addEventListener) mq.addEventListener('change', draw);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>

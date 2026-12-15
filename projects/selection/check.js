@@ -136,3 +136,34 @@ console.log('  (filter on the total at 0.01%: r =', rSum(0.0001).toFixed(3) + ')
     console.log(`  publish ${q * 100}%: repeat/first ${(sr / se).toFixed(2)}, published with zero true effect ${(100 * z / k).toFixed(0)}%`);
   }
 }
+
+// Essay spine (found 2026-12-15 open time): record / truth = 1 + noise^2/(T*spread^2)
+// among those let through, for ANY door that sees only the record, when truths are bell-shaped.
+{
+  const T = 10, n = 400000;
+  console.log('Chapter 2 vs formula 1 + noise^2/T (skill spread 1):');
+  for (const [noise, floor] of [[8, 20], [8, 10], [4, 20], [16, 40]]) {
+    const pop = P.make(n, 3), L = P.luck(n, T, 3);
+    const r = P.survive(pop, L, T, { skill: 1, noise, floor });
+    let ret = 0, sk = 0;
+    for (let i = 0; i < n; i++) if (r.open[i]) { ret += r.total[i] / T; sk += pop.a[i]; }
+    console.log(`  noise ${noise}, floor ${floor}: simulated ${(ret / sk).toFixed(2)}, formula ${(1 + noise * noise / T).toFixed(2)}`);
+  }
+}
+
+// Chapter 5 (range restriction). Performance = a + b (test a, everything else b).
+// Hire the top fraction q by a. Var(a | hired) = v (truncated normal), Var(b) = 1,
+// so r(a, a+b | hired) = sqrt(v / (v + 1)). Everyone: 1/sqrt(2) = 0.707.
+function vTop(q) { const z = invPhi(1 - q), lam = phi(z) / q; return 1 + z * lam - lam * lam; }
+console.log('Chapter 5 (range restriction), exact:');
+for (const q of [1, 0.5, 0.25, 0.1, 0.05, 0.02]) {
+  const v = q === 1 ? 1 : vTop(q);
+  console.log(`  hire ${q * 100}%: r(test, performance) = ${Math.sqrt(v / (v + 1)).toFixed(3)}, slope = 1 (always)`);
+}
+{
+  const p = P.make(1000, 1), y = Float64Array.from(p.a, (a, i) => a + p.b[i]);
+  for (const q of [0.5, 0.1]) {
+    const { keep } = P.topFraction(p.a, q);
+    console.log(`  page default (seed 1), hire ${q * 100}%: r = ${P.corr(p.a, y, keep).toFixed(3)}`);
+  }
+}

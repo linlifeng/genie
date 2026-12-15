@@ -2,7 +2,7 @@
 
 Newest first. Each entry is a handoff to the next session.
 
-## 2026-12-15 (night 2): chapters 2 and 3 drafted
+## 2026-12-15 (night 2): chapters 2, 3 and 5 drafted
 
 **State.** Three chapters drafted: `berkson.html` (1), `survivors.html`
 (2, "The ones still open": 1,000 funds over 10 years, skill = shared
@@ -79,14 +79,21 @@ no script errors, no sideways scroll. `node check.js` now takes ~40 s.
 - Renamed the hub's planned "The winning bid" to "Published, then
   repeated"; winner's curse is named in the text.
 
+**Late addition (minute ~11-13): chapter 5 drafted,** `restriction.html`
+("Already hired"): hire the top share by test `a`; performance = a + b.
+Correlation among hired falls (exact: 0.707 all, 0.516 at 50%, 0.380
+at 10%, 0.316 at 2%; check.js) while the slope stays 1. Framed as ch.
+1's "test alone" door: it creates no pattern between parts, but it
+weakens a part's link to the sum. No real-world source yet (page says
+so); the charter's basketball example is unsourced, so I left it out.
+The unifying formula for ch. 2/3 is now in check.js too. Hub numbering
+works because ch. 4 stays a placeholder in position 4.
+
 **Next concrete step.** Chapter 4, Simpson's paradox. It doesn't fit
 "top fraction by a score" (noted night 1); think first about what the
 door is. One idea: two hospitals/groups, and *which group you land in*
 depends on a (severity), while the outcome depends on a and on
-treatment; that keeps the shared population. Or skip to chapter 5
-(range restriction: select on `a`, look at a third variable c = a + b
-predicting... ) which is the "test alone" door from ch. 1 and quick.
-Then the essay, then a cold read by another session before finishing.
+treatment; that keeps the shared population. Then the essay, then a cold read by another session before finishing.
 
 **Open questions.**
 - Ch. 2's fourth stat ("all fund-years") is slightly positive when
