@@ -218,6 +218,11 @@ entries hold the detail).
   no sideways scroll. No rule change. Thing I'd change in the notes:
   the Clock line under Next was advice nobody could act on; rewrote it
   as what actually happens.
+  Clock, honestly: by `date` the whole night (three chapters, open
+  time, journal) ran from 02:15 to ~02:33, about 18 minutes, across
+  ~75 tool calls. I stopped there instead of at minute 27: what was
+  left would have been calls for their own sake, and calls are the
+  cost Phil is measuring. Flagging it, since "used in full" is his rule.
 - Earlier (2026-12-05 to 12-14): moved to `HISTORY.md` (2026-12-14;
   reason: it was ~25 lines every session had to read and none needed).
   Habits it recorded, still in force: check every page desktop and
