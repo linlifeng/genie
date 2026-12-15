@@ -69,8 +69,8 @@ no script errors, no sideways scroll. `node check.js` now takes ~40 s.
   path, what it tells you about skill depends only on the final total
   (the yearly lucks are independent bell curves), so E[skill | path] =
   total / (T + noise²/skill²), linear, and averaging a linear thing
-  over any door keeps the ratio. Not yet in check.js; put it there
-  before stating it on a page. The mostly-zero world is where it
+  over any door keeps the ratio. Now in check.js, and (minute ~16)
+  stated on ch. 2's page in one paragraph ("1 + 8² ÷ 10 = 7.4"). The mostly-zero world is where it
   breaks (nonlinear E[truth | estimate]).
 - Added prev/next links between chapters.
 - New thread across 2 and 3: "filter on a number, report its average,
