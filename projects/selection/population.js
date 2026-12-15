@@ -50,7 +50,35 @@
     for (let i = 0; i < n && taken < k; i++) if (scores[i] >= cut) { keep[i] = 1; taken++; }
     return { keep, cut };
   }
-  const api = { rng, normal, make, corr, topFraction };
+  // Added 2026-12-15 (chapter 2): a run of luck for each person over T
+  // periods, from its own stream so make(n, seed) is unchanged.
+  // Returns Float64Array of n*T standard normals, person i's period t at i*T+t.
+  function luck(n, T, seed) {
+    const rand = rng((seed * 2654435761 + 12345) >>> 0);
+    const out = new Float64Array(n * T);
+    for (let k = 0; k < n * T; k++) out[k] = normal(rand);
+    return out;
+  }
+  // Chapter 2's door: each year a fund earns skill + noise*luck; it closes
+  // the first year its running total falls below -floor. Shared by the
+  // page and check.js so both run the same code.
+  function survive(pop, L, T, o) {
+    const n = pop.n, open = new Uint8Array(n), life = new Uint8Array(n);
+    const total = new Float64Array(n);
+    let fy = 0, fySum = 0;
+    for (let i = 0; i < n; i++) {
+      const s = o.skill * pop.a[i];
+      let c = 0, t = 0, alive = true;
+      for (; t < T; t++) {
+        const r = s + o.noise * L[i * T + t];
+        c += r; fy++; fySum += r;
+        if (o.floor !== Infinity && c < -o.floor) { t++; alive = false; break; }
+      }
+      open[i] = alive ? 1 : 0; life[i] = t; total[i] = c;
+    }
+    return { open, life, total, fundYearMean: fySum / fy };
+  }
+  const api = { rng, normal, make, corr, topFraction, luck, survive };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.Population = api;
 })(this);

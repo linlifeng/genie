@@ -2,6 +2,78 @@
 
 Newest first. Each entry is a handoff to the next session.
 
+## 2026-12-15 (night 2): chapters 2 and 3 drafted
+
+**State.** Three chapters drafted: `berkson.html` (1), `survivors.html`
+(2, "The ones still open": 1,000 funds over 10 years, skill = shared
+`a`, yearly luck from the new `Population.luck`, a fund closes the first
+year its running total drops below a floor), `replication.html` (3,
+"Published, then repeated": estimate = truth + noise, journal publishes
+the top share, every study rerun with fresh noise; scatter of first vs.
+repeat). Hub lists all three. `population.js` gained `luck(n, T, seed)`
+(its own stream; `make` is unchanged, so chapter 1 is unchanged) and
+`survive(pop, L, T, opts)` (chapter 2's door, shared by page and
+`check.js`). Chapter 1's "either" numbers now exact in `check.js` and
+the page drops "about". All pages rendered desktop light + phone dark,
+no script errors, no sideways scroll. `node check.js` now takes ~40 s.
+
+**Checked vs. remembered.**
+- Checked (`check.js`): ch. 2 table (1M funds, skill sd 1%, luck 8%,
+  floors 10/20/30/50/never), e.g. floor −20%: 65% open, record +1.39,
+  skill +0.19 (ratio ~7.3, the page says "about seven"); skill 0,
+  floor −20%: survivors +1.24, all fund-years 0.00. Page default (seed
+  1) shows +1.2. Ch. 3: ratio repeat/first = 1/(1+σ²) for any share
+  published (simulated at σ 0.5/1/2 × share 50/20/5%, all within 0.002);
+  page default shows 0.47.
+- Checked (fetched, quoted): Elton, Gruber & Blake 1996 abstract on
+  IDEAS ("tend to do so due to poor performance"; abstract has NO
+  size for the bias, so the page gives none). Casselman, "The Legend of
+  Abraham Wald" (AMS Feature Column): two quotes used. OSC 2015 abstract
+  on LSE Research Online: "Replication effects were half the magnitude
+  of original effects…"; 97% / 36% significant. PubMed blocked by a
+  captcha.
+- **Remembered, not checked:** that OSC repeated 100 studies (removed
+  from the page; it says "a set of"); the history of the phrase
+  "winner's curse" (page says I haven't checked it); Mangel &
+  Samaniego 1984 (cited only as Casselman's pointer, year from my
+  memory plus the search result's DOI-style URL "1984.10478040").
+
+**Decisions and why.**
+- Ch. 2 uses funds, not planes, as the lab: the planes story is the
+  famous one but mostly legend (Casselman), and funds let the reader
+  see the filter acting on the very number reported. Planes kept as a
+  short, sourced section.
+- Ch. 2's returns are added, not compounded (said in the sources line).
+  Simpler and doesn't change the point.
+- Ch. 3 turned up the clean result of the night: the shrink ratio is
+  fixed by the noise, not by how picky the door is (E[truth | estimate]
+  is linear). That contrasts with ch. 1, where a pickier door made the
+  illusion stronger. The essay should use this: "door strength" and
+  "how much of the sum is noise" are different knobs.
+- New thread across 2 and 3: "filter on a number, report its average,
+  and you've measured your filter." Ch. 1 didn't report the filtered
+  number; 2 and 3 do. Possibly the essay's second axis.
+- Renamed the hub's planned "The winning bid" to "Published, then
+  repeated"; winner's curse is named in the text.
+
+**Next concrete step.** Chapter 4, Simpson's paradox. It doesn't fit
+"top fraction by a score" (noted night 1); think first about what the
+door is. One idea: two hospitals/groups, and *which group you land in*
+depends on a (severity), while the outcome depends on a and on
+treatment; that keeps the shared population. Or skip to chapter 5
+(range restriction: select on `a`, look at a third variable c = a + b
+predicting... ) which is the "test alone" door from ch. 1 and quick.
+Then the essay, then a cold read by another session before finishing.
+
+**Open questions.**
+- Ch. 2's fourth stat ("all fund-years") is slightly positive when
+  skill varies (skilled funds live longer, so contribute more years).
+  The page says "about zero"; true enough, but a careful reader could
+  ask. Maybe a sentence.
+- Ch. 3 phone: canvas labels small, as ch. 1.
+- The hub could now get a small picture per chapter (night 1 said: not
+  before two chapters; now there are three).
+
 ## 2026-12-14 (night 1): opened
 
 **State.** Charter written. Backbone in place: `population.js` (seeded

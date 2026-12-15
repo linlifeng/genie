@@ -66,3 +66,57 @@ console.log('Turned away, filter on the total, keep 50% (exact):', rSum(0.5).toF
   for (let i = 0; i < big.n; i++) s[i] = -(big.a[i] + big.b[i]);
   console.log('  simulated, bottom 90% (turned away when 10% admitted):', P.corr(big.a, big.b, P.topFraction(s, 0.9).keep).toFixed(3));
 }
+
+// Chapter 2 (survivorship). Funds: yearly excess return = skill*a + noise*luck,
+// close the first year the running total drops below -floor. 10 years.
+{
+  const T = 10, noise = 8;
+  function run(n, seed, skill, floor) {
+    const pop = P.make(n, seed), L = P.luck(n, T, seed);
+    const r = P.survive(pop, L, T, { skill, noise, floor });
+    let k = 0, ret = 0, sk = 0;
+    for (let i = 0; i < n; i++) if (r.open[i]) { k++; ret += r.total[i] / T; sk += skill * pop.a[i]; }
+    return { share: k / n, survRet: ret / k, fy: r.fundYearMean, survSkill: sk / k };
+  }
+  console.log('Chapter 2 (survivorship), 1,000,000 simulated funds, noise 8%/yr, 10 years:');
+  for (const skill of [0, 1]) for (const floor of [10, 20, 30, 50, Infinity]) {
+    const x = run(1000000, 3, skill, floor);
+    console.log(`  skill sd ${skill}%, close below -${floor}%: open ${(x.share*100).toFixed(1)}%, survivors avg ${x.survRet.toFixed(2)}%/yr, all fund-years ${x.fy.toFixed(2)}%/yr, survivors' true skill ${x.survSkill.toFixed(2)}%/yr`);
+  }
+  console.log('Page default (n=1000, seed 1, skill sd 1%, floor 20%):');
+  const d = run(1000, 1, 1, 20);
+  console.log(`  open ${(d.share*1000).toFixed(0)}, survivors ${d.survRet.toFixed(2)}, fund-years ${d.fy.toFixed(2)}, survivors' skill ${d.survSkill.toFixed(2)}`);
+}
+
+// Chapter 1, "either" door, exact (found in open time 2026-12-14, moved here 12-15).
+// Admitted = all but the corner a<c, b<c, with Phi(c)^2 = 1 - q.
+function rEither(q) {
+  const F = Math.sqrt(1 - q), c = invPhi(F), f = phi(c);
+  const m = f * F / q, Ea2 = (1 - F * (F - c * f)) / q, Eab = -f * f / q;
+  return (Eab - m * m) / (Ea2 - m * m);
+}
+console.log('Chapter 1, filter on either one, exact:');
+for (const q of [0.5, 0.25, 0.1, 0.05, 0.02, 0.0001]) console.log(`  keep ${q * 100}%: r = ${rEither(q).toFixed(3)}`);
+console.log('  (filter on the total at 0.01%: r =', rSum(0.0001).toFixed(3) + ')');
+
+// Chapter 3 (winner's curse / replication). Truth a, original estimate
+// e = a + sigma*b, replication = a + sigma*c (fresh luck). Publish the top
+// fraction q by e. Exact: among the published, mean(a)/mean(e) = 1/(1+sigma^2)
+// for ANY q, because E[a | e] = e/(1+sigma^2) is linear in e.
+{
+  const n = 1000000, pop = P.make(n, 11), L = P.luck(n, 1, 11);
+  console.log('Chapter 3 (replication), 1,000,000 simulated studies:');
+  for (const sigma of [0.5, 1, 2]) for (const q of [0.5, 0.2, 0.05]) {
+    const e = Float64Array.from(pop.a, (a, i) => a + sigma * pop.b[i]);
+    const { keep } = P.topFraction(e, q);
+    let k = 0, se = 0, sa = 0, sr = 0;
+    for (let i = 0; i < n; i++) if (keep[i]) { k++; se += e[i]; sa += pop.a[i]; sr += pop.a[i] + sigma * L[i]; }
+    console.log(`  noise ${sigma}, publish ${q * 100}%: original ${(se / k).toFixed(3)}, replication ${(sr / k).toFixed(3)}, truth ${(sa / k).toFixed(3)}, ratio ${(sr / se).toFixed(3)} (exact ${(1 / (1 + sigma * sigma)).toFixed(3)})`);
+  }
+  const p = P.make(1000, 1), l = P.luck(1000, 1, 1);
+  const e = Float64Array.from(p.a, (a, i) => a + p.b[i]);
+  const { keep } = P.topFraction(e, 0.2);
+  let k = 0, se = 0, sr = 0;
+  for (let i = 0; i < 1000; i++) if (keep[i]) { k++; se += e[i]; sr += p.a[i] + l[i]; }
+  console.log(`  page default (n=1000, seed 1, noise 1, publish 20%): original ${(se / k).toFixed(2)}, replication ${(sr / k).toFixed(2)}, ratio ${(sr / se).toFixed(2)}`);
+}

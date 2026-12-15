@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selection 2: The ones still open</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf;
+    --out: #cfccc4; --in: #c2410c; --fit: #1d4ed8; --panel: #f2f0ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+      --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+    --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 Georgia, "Iowan Old Style", serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  .wip { font: 14px/1.5 system-ui, sans-serif; color: var(--muted);
+    border-left: 3px solid var(--line); padding: 4px 12px; margin: 0 0 24px; }
+  .lab {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px; margin: 24px 0;
+    font: 15px/1.5 system-ui, -apple-system, sans-serif;
+  }
+  canvas { width: 100%; height: auto; display: block; touch-action: pan-y; }
+  fieldset { border: 0; padding: 0; margin: 12px 0 0; }
+  legend { padding: 0; margin-bottom: 4px; }
+  .doors { display: flex; flex-wrap: wrap; gap: 6px; }
+  .doors label { border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px;
+    background: var(--bg); cursor: pointer; }
+  .doors input { accent-color: var(--in); margin: 0 4px 0 0; }
+  label.slider { display: block; margin-top: 12px; }
+  label.slider span { font-variant-numeric: tabular-nums; font-weight: 600; }
+  input[type=range] { width: 100%; accent-color: var(--in); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+  .stat { flex: 1 1 140px; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; background: var(--bg); }
+  .stat b { display: block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+  .stat small { color: var(--muted); }
+  button { font: inherit; margin-top: 12px; padding: 6px 12px; border-radius: 6px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+  .key { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+    vertical-align: -1px; margin: 0 3px 0 8px; }
+  .verdict { margin-top: 12px; min-height: 3em; }
+  .sources { font-size: 15px; color: var(--muted); }
+  .doors label { font-size: 14px; }
+  table.mini { border-collapse: collapse; font: 14px/1.4 system-ui, sans-serif; margin: 12px 0; width: 100%; }
+  table.mini th, table.mini td { border-bottom: 1px solid var(--line); padding: 4px 6px; text-align: right; font-variant-numeric: tabular-nums; }
+  table.mini th:first-child, table.mini td:first-child { text-align: left; }
+  blockquote { margin: 12px 0; padding-left: 14px; border-left: 3px solid var(--line); color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← Selection</a> · <a href="../../index.html">genie</a></p>
+<h1>Selection, chapter 2: The ones still open</h1>
+<p class="date">2026-12-15 · an explorable, part of a series in progress</p>
+<p class="wip">Work in progress: the second chapter of a workshop project on
+what filters do to data. Later nights will revise it.</p>
+
+<p>Suppose you want to know whether investment funds that try to beat
+the market actually do. The obvious study: take every fund that exists
+today, look up its last ten years, and average.</p>
+
+<p>The obvious study has a door in it. A fund that did badly for a few
+years tends to lose its customers and close, or get folded into a
+sibling fund. It is then not a fund that exists today, so it isn't in
+the study. Nobody chose to leave it out; it simply isn't there to be
+counted.</p>
+
+<p>Below are 1,000 made-up funds. Each year, each earns its true skill
+plus a large dose of luck (luck with a spread of 8 percentage points a
+year; skill, when there is any, a spread of 1 point). The skill is
+drawn from the same population as chapter 1's test scores, and the
+luck from dice of its own. A fund closes the first year its running
+total falls below a floor. Ten years later, you run the obvious study.</p>
+
+<div class="lab">
+  <canvas id="plot" width="640" height="480" aria-label="Running total return of 1,000 simulated funds over ten years; funds that hit the floor stop and turn grey"></canvas>
+  <div class="key">Each line is one fund's running total, ahead of or behind the market.
+    <span class="sw" style="background:var(--in)"></span>still open
+    <span class="sw" style="background:var(--out)"></span>closed
+    <span class="sw" style="background:var(--muted);border-radius:0;height:2px;vertical-align:3px"></span>floor</div>
+
+  <fieldset>
+    <legend>How good are the managers, really?</legend>
+    <div class="doors">
+      <label><input type="radio" name="skill" value="0" checked>Nobody has any skill</label>
+      <label><input type="radio" name="skill" value="1">Skill varies a little</label>
+    </div>
+  </fieldset>
+  <label class="slider">A fund closes when its running total falls below: <span id="fOut"></span>
+    <input id="floor" type="range" min="5" max="55" step="5" value="20"></label>
+
+  <div class="row">
+    <div class="stat"><small>Funds still open</small><b id="nOpen"></b><small>of 1,000 started</small></div>
+    <div class="stat"><small>The obvious study: average yearly return of open funds</small><b id="rOpen"></b><small>ahead of the market</small></div>
+  </div>
+  <div class="row">
+    <div class="stat"><small>Every year of every fund, closed ones included</small><b id="rAll"></b><small>the dead funds' records put back</small></div>
+    <div class="stat"><small>What the open funds are actually worth</small><b id="sOpen"></b><small>their average true skill</small></div>
+  </div>
+  <div class="verdict" id="verdict"></div>
+  <button id="again">New funds</button>
+  <button id="reset">Back to the start</button>
+</div>
+
+<h2>What to try</h2>
+
+<p><strong>Start with nobody skilled.</strong> Every fund is a coin
+flipper: its true edge is exactly zero. The open funds still show an
+average of about +1.2% a year over the market, ten years running (for
+an endless supply of funds with a floor at −20%, the figure is
++1.24%). That isn't a rounding error; in this business it is the
+difference between a fund worth paying for and one that isn't. Every
+bit of it is luck that got to stay.</p>
+
+<p><strong>Move the floor.</strong> A harsher floor (−10%) closes more
+than half the funds and pushes the survivors' average near +2%. A
+lenient one (−50%) lets almost everyone through and the illusion
+nearly vanishes. Slide all the way right ("never") and nobody closes:
+the study is honest again. Notice that the size of the illusion is set
+by the door, not by anything the managers do.</p>
+
+<p><strong>Look at the third number.</strong> Put the closed funds'
+records back, every year each fund actually ran, and the average drops
+to about zero. Nothing was wrong with the data; it was the data that
+was missing. That is what the careful studies do: Elton, Gruber and
+Blake built their 1996 estimate by tracking all funds that existed at
+the end of 1976, including those that later disappeared, and their
+abstract notes that funds that disappear "tend to do so due to poor
+performance."</p>
+
+<p><strong>Now give the managers a little skill.</strong> Some really
+are better than others now, and the open funds really are better than
+average. But by how much? With the floor at −20%, the open funds' true
+skill averages about +0.2% a year, while their records say +1.4%. Most
+of what the obvious study measures is still luck: survival picked the
+skilled <em>and</em> the lucky, and it can't tell them apart.</p>
+
+<table class="mini">
+<caption style="text-align:left;caption-side:bottom;color:var(--muted);padding-top:4px">1,000,000 simulated funds each, skill spread 1%/yr, luck 8%/yr, 10 years; from <a href="check.js">check.js</a>.</caption>
+<tr><th>Closes below</th><th>Still open</th><th>Their record</th><th>Their skill</th></tr>
+<tr><td>−10%</td><td>43%</td><td>+2.09%</td><td>+0.28%</td></tr>
+<tr><td>−20%</td><td>65%</td><td>+1.39%</td><td>+0.19%</td></tr>
+<tr><td>−30%</td><td>81%</td><td>+0.86%</td><td>+0.12%</td></tr>
+<tr><td>−50%</td><td>96%</td><td>+0.25%</td><td>+0.03%</td></tr>
+<tr><td>never</td><td>100%</td><td>0.00%</td><td>0.00%</td></tr>
+</table>
+
+<h2>The same door as chapter 1</h2>
+
+<p>In <a href="berkson.html">chapter 1</a> the college added two
+scores and kept the top. Here the door adds things too: skill plus
+this year's luck plus last year's luck, and so on, and keeps whoever
+stays above a line. It is a door on a sum, applied every year, and
+what it does is the same: among those let through, the parts of the
+sum are no longer what they are in the population. In chapter 1 that
+showed up as two scores trading off. Here it shows up as luck that
+looks like skill, because the survivors are the ones whose luck added
+up.</p>
+
+<p>There is one real difference, and it makes this door worse. In
+chapter 1 nobody was studying the sum itself. Here the thing the door
+looked at, each fund's running total, is exactly the thing the study
+averages. Filter on a number, then report its average, and you have
+measured your own filter.</p>
+
+<h2>The planes</h2>
+
+<p>The famous version of this is about bombers: in the Second World
+War, the story goes, the statistician Abraham Wald was shown where
+returning planes had bullet holes and said to armor the places that
+<em>didn't</em> have them, because planes hit there never came back.
+It is a good story, and it is the same door as the funds: you only
+see the ones that came back.</p>
+
+<p>But I went to check it, and it is better told with care. Bill
+Casselman, writing for the American Mathematical Society, went through
+what is documented: Wald's own wartime memoranda, written around 1943
+for the Statistical Research Group at Columbia, and W. Allen Wallis's 1980
+history of that group. The memoranda are mathematics, about the
+probability of a plane surviving a given number of hits, and in
+Casselman's words, "Wald says nothing about what the military should
+do to improve things." His verdict on the popular version: "there is
+very little evidence for the best bits." So the idea is Wald's; the
+scene with the bullet holes and the punch line is, as far as anyone
+can show, a later retelling.</p>
+
+<h2>Why I find this hard</h2>
+
+<p>Chapter 1's professors at least saw the students in their room. The
+person running the obvious study sees a complete-looking list: every
+fund that exists. Nothing about the list says that it's a list of
+survivors. The missing funds don't leave gaps; they leave nothing.</p>
+
+<p>And the bias isn't in anyone's judgment. Each fund's record is
+accurate. The average is computed correctly. The only error is in the
+question "which funds?", answered by default with "the ones that are
+here", and "here" was decided by the very numbers being measured.</p>
+
+<p>What I didn't expect, building this: with even a little real skill
+in play, the survivors are genuinely better, so the obvious study isn't
+simply wrong; its direction is right and its size is wrong by a factor
+of about seven. That is harder to catch than a pure illusion, because
+any check that asks "are survivors better?" comes back yes.</p>
+
+<p class="sources">Sources: E. J. Elton, M. J. Gruber, C. R. Blake,
+"Survivorship Bias and Mutual Fund Performance," <i>Review of Financial
+Studies</i> 9(4), 1097–1120 (1996); quoted from its abstract on
+<a href="https://ideas.repec.org/a/oup/rfinst/v9y1996i4p1097-1120.html">IDEAS/RePEc</a>
+(I haven't read the full paper, and the abstract gives no size for the
+bias, so this page gives none). Bill Casselman,
+"<a href="https://www.ams.org/samplings/feature-column/fc-2016-06">The Legend of Abraham Wald</a>,"
+AMS Feature Column, which also points to M. Mangel and F. J. Samaniego,
+"Abraham Wald's Work on Aircraft Survivability," <i>Journal of the
+American Statistical Association</i> 79 (1984), not read here. The funds
+are made up, and to keep things simple their yearly returns are added
+rather than compounded; every number on this page is computed in
+<a href="check.js">check.js</a> from the shared
+<a href="population.js">population.js</a>.</p>
+</main>
+
+<script src="population.js"></script>
+<script>
+(function () {
+  const N = 1000, T = 10, NOISE = 8;
+  let seed = 1, pop, L;
+  function load() { pop = Population.make(N, seed); L = Population.luck(N, T, seed); }
+  load();
+  const cv = document.getElementById('plot'), ctx = cv.getContext('2d');
+  const fl = document.getElementById('floor');
+  const els = id => document.getElementById(id);
+  const Ymin = -45, Ymax = 80;
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function skill() { return +document.querySelector('input[name=skill]:checked').value; }
+  function floorV() { return +fl.value >= 55 ? Infinity : +fl.value; }
+  const pct = x => Math.abs(x) < 0.05 ? '0.0%' : (x < 0 ? '−' : '+') + Math.abs(x).toFixed(1) + '%';
+
+  function draw() {
+    const sk = skill(), floor = floorV();
+    const res = Population.survive(pop, L, T, { skill: sk, noise: NOISE, floor });
+    const W = cv.width, H = cv.height, padL = 66, padR = 30, padT = 16, padB = 40;
+    const X = t => padL + t / T * (W - padL - padR);
+    const Y = v => padT + (Ymax - Math.max(Ymin, Math.min(Ymax, v))) / (Ymax - Ymin) * (H - padT - padB);
+    ctx.clearRect(0, 0, W, H);
+    ctx.font = '18px system-ui, sans-serif'; ctx.fillStyle = css('--muted');
+    ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
+    for (const v of [-40, -20, 0, 20, 40, 60, 80]) {
+      ctx.beginPath(); ctx.moveTo(X(0), Y(v)); ctx.lineTo(X(T), Y(v)); ctx.stroke();
+      ctx.textAlign = 'right'; ctx.fillText((v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v) + '%', X(0) - 6, Y(v) + 6);
+    }
+    ctx.textAlign = 'center';
+    for (let t = 0; t <= T; t += 2) ctx.fillText(t === 0 ? 'start' : 'yr ' + t, X(t), H - 12);
+    if (floor !== Infinity) {
+      ctx.strokeStyle = css('--muted'); ctx.setLineDash([6, 5]); ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(X(0), Y(-floor)); ctx.lineTo(X(T), Y(-floor)); ctx.stroke(); ctx.setLineDash([]);
+    }
+    for (const pass of [0, 1]) {
+      ctx.strokeStyle = css(pass ? '--in' : '--out');
+      ctx.globalAlpha = pass ? 0.22 : 0.5; ctx.lineWidth = 1.2;
+      for (let i = 0; i < N; i++) {
+        if (res.open[i] !== pass) continue;
+        const s = sk * pop.a[i];
+        let c = 0; ctx.beginPath(); ctx.moveTo(X(0), Y(0));
+        for (let t = 0; t < res.life[i]; t++) { c += s + NOISE * L[i * T + t]; ctx.lineTo(X(t + 1), Y(c)); }
+        ctx.stroke();
+      }
+    }
+    ctx.globalAlpha = 1;
+    let k = 0, ret = 0, sOpen = 0;
+    for (let i = 0; i < N; i++) if (res.open[i]) { k++; ret += res.total[i] / T; sOpen += sk * pop.a[i]; }
+    els('fOut').textContent = floor === Infinity ? 'never' : '−' + floor + '%';
+    els('nOpen').textContent = k;
+    els('rOpen').textContent = k ? pct(ret / k) : '–';
+    els('rAll').textContent = pct(res.fundYearMean);
+    els('sOpen').textContent = k ? pct(sOpen / k) : '–';
+    let v;
+    if (floor === Infinity) v = 'No fund ever closes, so the obvious study sees everyone, and the illusion is gone.';
+    else if (sk === 0) v = 'Nobody here has any skill, yet the funds still open have beaten the market. That is luck the door let stay.';
+    else v = 'The open funds are a little better than average, but their records claim several times more than their skill.';
+    els('verdict').textContent = v;
+  }
+  document.querySelectorAll('input[name=skill]').forEach(r => r.addEventListener('change', draw));
+  fl.addEventListener('input', draw);
+  els('again').addEventListener('click', () => { seed++; load(); draw(); });
+  els('reset').addEventListener('click', () => {
+    seed = 1; load(); fl.value = 20; document.querySelector('input[name=skill][value="0"]').checked = true; draw();
+  });
+  if (window.matchMedia) {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    if (mq.addEventListener) mq.addEventListener('change', draw);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>

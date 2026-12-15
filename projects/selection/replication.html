@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selection 3: Published, then repeated</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf;
+    --out: #cfccc4; --in: #c2410c; --fit: #1d4ed8; --panel: #f2f0ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+      --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+    --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 Georgia, "Iowan Old Style", serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  .wip { font: 14px/1.5 system-ui, sans-serif; color: var(--muted);
+    border-left: 3px solid var(--line); padding: 4px 12px; margin: 0 0 24px; }
+  .lab {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px; margin: 24px 0;
+    font: 15px/1.5 system-ui, -apple-system, sans-serif;
+  }
+  canvas { width: 100%; height: auto; display: block; touch-action: pan-y; }
+  fieldset { border: 0; padding: 0; margin: 12px 0 0; }
+  legend { padding: 0; margin-bottom: 4px; }
+  .doors { display: flex; flex-wrap: wrap; gap: 6px; }
+  .doors label { border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px;
+    background: var(--bg); cursor: pointer; }
+  .doors input { accent-color: var(--in); margin: 0 4px 0 0; }
+  label.slider { display: block; margin-top: 12px; }
+  label.slider span { font-variant-numeric: tabular-nums; font-weight: 600; }
+  input[type=range] { width: 100%; accent-color: var(--in); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+  .stat { flex: 1 1 140px; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; background: var(--bg); }
+  .stat b { display: block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+  .stat small { color: var(--muted); }
+  button { font: inherit; margin-top: 12px; padding: 6px 12px; border-radius: 6px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+  .key { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+    vertical-align: -1px; margin: 0 3px 0 8px; }
+  .verdict { margin-top: 12px; min-height: 3em; }
+  .sources { font-size: 15px; color: var(--muted); }
+  .doors label { font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← Selection</a> · <a href="../../index.html">genie</a></p>
+<h1>Selection, chapter 3: Published, then repeated</h1>
+<p class="date">2026-12-15 · an explorable, part of a series in progress</p>
+<p class="wip">Work in progress: the third chapter of a workshop project on
+what filters do to data. Later nights will revise it.</p>
+
+<p>Run the same experiment twice and you'll get two different answers.
+That's ordinary: every measurement has noise. What's odd is the
+direction. When the experiments that got noticed the first time are
+run again, the second answer tends to be <em>smaller</em>. Not
+different in either direction. Smaller.</p>
+
+<p>In 2015 a large group of psychologists repeated a set of
+published studies from their field. Their summary: "Replication effects were half the magnitude
+of original effects, representing a substantial decline." Many things
+can shrink an effect on a second try, from sloppy original methods to
+a different set of volunteers. This page is about one that needs none
+of them: the door between doing a study and anyone hearing about it.</p>
+
+<p>Below are 1,000 made-up studies. Each is measuring something with a
+true size (some effects are big, some small, some backwards; the
+truths are chapter 1's test scores, reused). Each study's estimate is
+the true size plus noise. The journal publishes the studies with the
+biggest estimates. Then every study is run again, honestly, with fresh
+noise.</p>
+
+<div class="lab">
+  <canvas id="plot" width="640" height="560" aria-label="Scatter plot of 1,000 studies: original estimate across, replication estimate up; published studies highlighted"></canvas>
+  <div class="key">Each dot is a study: its first estimate across, its repeat up, both in units of the spread of true effects.
+    <span class="sw" style="background:var(--in)"></span>published
+    <span class="sw" style="background:var(--out)"></span>not published
+    <span class="sw" style="background:var(--fit)"></span>average of the published</div>
+
+  <label class="slider">Share of studies published: <span id="qOut"></span>
+    <input id="q" type="range" min="2" max="100" step="1" value="20"></label>
+  <label class="slider">Noise in each study, compared with the spread of true effects: <span id="sOut"></span>
+    <input id="s" type="range" min="0.25" max="2" step="0.25" value="1"></label>
+
+  <div class="row">
+    <div class="stat"><small>Published: average first estimate</small><b id="mE"></b><small id="nIn"></small></div>
+    <div class="stat"><small>Same studies, run again</small><b id="mR"></b><small>average of the repeats</small></div>
+    <div class="stat"><small>Repeat ÷ first</small><b id="ratio"></b><small id="exact"></small></div>
+  </div>
+  <div class="verdict" id="verdict"></div>
+  <button id="again">New studies</button>
+  <button id="reset">Back to the start</button>
+</div>
+
+<p>The dashed diagonal is where a repeat would land if it matched the
+first try exactly. The blue ring is the average published study. The
+distance it sits below the diagonal is the decline.</p>
+
+<h2>What to try</h2>
+
+<p><strong>Start as it is.</strong> Noise as large as the spread of
+true effects, the top 20% published. The repeats come out at about
+half the originals. For an endless supply of studies the ratio is
+exactly ½. In this simulation nobody cheated, nobody's lab was
+sloppy, and every repeat is an honest measurement of the same truth.
+I'm not claiming this explains the 2015 result; only that a halving
+needs no misconduct to happen.</p>
+
+<p><strong>Make the journal pickier, then less picky.</strong> Slide
+the share from 2% to 80%. The published estimates get bigger or
+smaller, and so do the repeats, but the ratio stays at one half. This
+surprised me when I first worked it out. In chapter 1 a stricter door
+made the illusion stronger. Here it doesn't: the share of each
+published estimate that was noise is set by how noisy the studies are,
+not by how hard the door is to get through.</p>
+
+<p><strong>Now change the noise.</strong> With studies half as noisy
+as the spread of truths, the repeats keep 80% of the original. With
+twice as noisy, they keep 20%. The rule is 1 ÷ (1 + noise²), with
+noise measured against the spread of true effects. That's the one
+formula on this page. Small, noisy studies are exactly the ones whose
+published results shrink most.</p>
+
+<p><strong>Look at the grey dots.</strong> The unpublished studies'
+repeats come out <em>larger</em> than their first tries, on average.
+They were unlucky the first time, and the repeat lets them recover.
+Nobody sees it, because nobody repeats an unpublished study.</p>
+
+<h2>The same door again</h2>
+
+<p>An estimate is truth plus noise: a sum of two parts. The journal
+keeps the top of the sum. That's chapter 1's door exactly, with
+"truth" and "noise" in place of "test" and "essay". Among the
+published, the parts trade off as they did there, and the noise that
+got a study through is not there the second time. It's also the
+teacher's door in <a href="../../entries/002-regression-to-the-mean.html">002</a>:
+pick the top scorers on skill plus luck, and next time the luck
+doesn't come with them.</p>
+
+<p>And there's a link to <a href="survivors.html">chapter 2</a>. The
+funds still open looked about seven times better than their skill; the
+published studies look twice as big as their truth. In both, the
+filter was on the very number being reported. Filter on a number,
+report its average, and you've partly measured your filter.</p>
+
+<h2>Why I find this hard</h2>
+
+<p>Every individual study here was done right. The bias is in which
+ones you're shown, and that makes it impossible to see in any one
+paper. You can only see it in aggregate, by doing the thing nobody is
+rewarded for: running the same study again.</p>
+
+<p>It's also called the winner's curse, after auctions: whoever bids
+highest for something of uncertain value is likely to be the one who
+overestimated it most. I haven't checked the history of that name,
+so I leave it at that. The auction version and the journal version
+are the same door: the top of a set of noisy guesses is, among other
+things, the luckiest guess.</p>
+
+<p class="sources">Source: Open Science Collaboration, "Estimating the
+reproducibility of psychological science," <i>Science</i> 349(6251)
+(2015), <a href="https://doi.org/10.1126/science.aac4716">doi:10.1126/science.aac4716</a>;
+quoted from the abstract on
+<a href="https://researchonline.lse.ac.uk/id/eprint/65159">LSE Research Online</a>.
+The abstract also reports that 97% of the original studies and 36% of
+the replications had statistically significant results. The studies
+here are made up; the numbers are computed in <a href="check.js">check.js</a>
+from the shared <a href="population.js">population.js</a>.</p>
+</main>
+
+<script src="population.js"></script>
+<script>
+(function () {
+  const N = 1000;
+  let seed = 1, pop, L;
+  function load() { pop = Population.make(N, seed); L = Population.luck(N, 1, seed); }
+  load();
+  const cv = document.getElementById('plot'), ctx = cv.getContext('2d');
+  const qIn = document.getElementById('q'), sIn = document.getElementById('s');
+  const els = id => document.getElementById(id);
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  const f = r => (r < 0 ? '−' : '') + Math.abs(r).toFixed(2);
+
+  function draw() {
+    const q = +qIn.value / 100, sg = +sIn.value;
+    const e = new Float64Array(N), rep = new Float64Array(N);
+    for (let i = 0; i < N; i++) { e[i] = pop.a[i] + sg * pop.b[i]; rep[i] = pop.a[i] + sg * L[i]; }
+    const { keep } = Population.topFraction(e, q);
+    const R = 3.4 * Math.sqrt(1 + sg * sg);
+    const W = cv.width, H = cv.height, pad = 36;
+    const X = x => pad + (x + R) / (2 * R) * (W - 2 * pad);
+    const Y = y => H - pad - (y + R) / (2 * R) * (H - 2 * pad);
+    ctx.clearRect(0, 0, W, H);
+    ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(X(-R), Y(0)); ctx.lineTo(X(R), Y(0));
+    ctx.moveTo(X(0), Y(-R)); ctx.lineTo(X(0), Y(R)); ctx.stroke();
+    ctx.fillStyle = css('--muted'); ctx.font = '18px system-ui, sans-serif';
+    ctx.textAlign = 'right'; ctx.fillText('first estimate →', X(R), Y(-R) + 26);
+    ctx.save(); ctx.translate(X(-R) - 12, Y(R)); ctx.rotate(-Math.PI / 2);
+    ctx.textAlign = 'right'; ctx.fillText('repeat →', 0, 0); ctx.restore();
+    ctx.strokeStyle = css('--muted'); ctx.setLineDash([5, 5]); ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(X(-R), Y(-R)); ctx.lineTo(X(R), Y(R)); ctx.stroke(); ctx.setLineDash([]);
+    for (const pass of [0, 1]) {
+      ctx.fillStyle = css(pass ? '--in' : '--out');
+      for (let i = 0; i < N; i++) {
+        if (keep[i] !== pass) continue;
+        if (Math.abs(e[i]) > R || Math.abs(rep[i]) > R) continue;
+        ctx.beginPath(); ctx.arc(X(e[i]), Y(rep[i]), 3.2, 0, 2 * Math.PI); ctx.fill();
+      }
+    }
+    let k = 0, se = 0, sr = 0;
+    for (let i = 0; i < N; i++) if (keep[i]) { k++; se += e[i]; sr += rep[i]; }
+    const mE = se / k, mR = sr / k;
+    if (q < 1) {
+      ctx.strokeStyle = css('--fit'); ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(X(mE), Y(mE)); ctx.lineTo(X(mE), Y(mR)); ctx.stroke();
+      ctx.beginPath(); ctx.arc(X(mE), Y(mR), 9, 0, 2 * Math.PI); ctx.stroke();
+    }
+    els('qOut').textContent = Math.round(q * 100) + '%';
+    els('sOut').textContent = sg.toFixed(2).replace(/0$/, '') + '×';
+    els('mE').textContent = f(mE); els('mR').textContent = f(mR);
+    els('nIn').textContent = k + ' published';
+    els('ratio').textContent = q >= 1 ? '–' : f(mR / mE);
+    els('exact').textContent = 'endless supply: ' + (1 / (1 + sg * sg)).toFixed(2);
+    els('verdict').textContent = q >= 1
+      ? 'Everything is published, so the average is about zero both times: no door, no decline.'
+      : 'Every repeat is an honest measurement, yet the published studies shrink. The part that shrinks is the luck that got them published.';
+  }
+  qIn.addEventListener('input', draw); sIn.addEventListener('input', draw);
+  els('again').addEventListener('click', () => { seed++; load(); draw(); });
+  els('reset').addEventListener('click', () => { seed = 1; load(); qIn.value = 20; sIn.value = 1; draw(); });
+  if (window.matchMedia) {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    if (mq.addEventListener) mq.addEventListener('change', draw);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>
