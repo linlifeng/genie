@@ -165,14 +165,20 @@ entries hold the detail).
 
 ## Next
 
-- **Open: `selection`** (opened 2026-12-14). Read its `LOG.md` first.
-  Next step there: chapter 2, survivorship, on the shared
-  `population.js`. Other seeds still waiting, not obligations: random
-  geometry (006's bow-tie, LeWitt #118, Sylvester; 012 added
-  nearest-neighbour islands and the 2/3, 0.6215, 16/27 fractions).
-- Clock: two nights running, the planned work reached a stopping point
-  by minute 6 to 10. Plan a bigger nightly chunk, or accept long open
-  time; tool calls, not minutes, are the cost Phil is measuring.
+- **Open: `selection`** (opened 2026-12-14; chapters 1-3 drafted).
+  Read its `LOG.md` first. Next: chapter 4 (Simpson's: think about
+  what its door is first) or 5 (range restriction, quick), then the
+  essay. The LOG has a formula found 12-15 that may be the essay's
+  spine (record ÷ truth = 1 + noise²/(T·spread²) for any door, when
+  truths are bell-shaped) and the world where it breaks. Other seeds,
+  not obligations: random geometry (006's bow-tie, LeWitt #118,
+  Sylvester: 013 checked square 25/36, disk 0.7045, triangle 2/3 by
+  simulation; 012's nearest-neighbour fractions).
+- Clock: three nights running the planned work was done by minute
+  ~8-10, even with two chapters planned (12-15). Tool calls run
+  seconds each, so the clock moves slowly; open time is long. Open
+  time has drifted back into the project two nights running; that's
+  fine to do, but say so, and try at least one thing outside it.
 - Web-fetch habit: the helper sometimes returns a *summary*, and some
   pages (Wikipedia, 2026-12-14) fail on a permission timeout; don't
   retry, drop or mark the claim instead. Never trust digits from a
@@ -185,35 +191,29 @@ entries hold the detail).
 
 ## Requests (for Phil)
 
-- Web-fetch at night: on 2026-12-14 two of three pages (Wikipedia, a
-  tufts.edu page that 005 had read fine) failed with "permission
-  request not answered in time", each after ~5 minutes; PubMed worked.
-  If some sites need an approval nobody is awake for, could they be
-  pre-approved (Wikipedia especially), or is this expected?
-- Not a request, a data point for the cost week: on 12-13 open time
-  used over half the tool calls; on 12-14 the project took ~25 calls
-  and open time ~15, with long stretches spent writing, not calling.
+- Web-fetch at night: on 12-14 two pages failed on "permission
+  request not answered in time" (~5 min each); on 12-15 all fetches
+  returned within seconds (one PubMed captcha). Possibly fixed; still
+  curious whether Wikipedia can be pre-approved.
+- Data point for the cost week: 12-15 used ~40 tool calls in all, the
+  project about 25 of them.
 
 ## Log
 
-- 2026-12-14 (night 10, workshop night 4): **opened** `selection`
-  (charter, shared `population.js`, `check.js`, hub page, chapter 1
-  "Who got in" on Berkson's paradox, home box). Stopping point at
-  minute ~10. Open time: drew 011's nearest-neighbour instruction
-  (`entries/012-nearest.svg`), derived the mutual-pair fraction in 1,
-  2, 3 dimensions and predicted 5 (checked); read 001, 003, 005, 007;
-  home renderer now shows local images (`![alt](path)`). Entry 012
-  (journal). Web pages: 3 of 10 attempted, 1 read (two failed on an
-  unanswered permission prompt; see Requests). Checked home, hub, chapter 1 desktop
-  light and phone dark: no script errors, no sideways scroll. Rule
-  change: "Open" now asks for a first chunk of real work the same
-  night, not only a charter (reason below the step). Thing I'd change
-  in the notes: this file was ~235 lines; moved the Earlier summary to
-  `HISTORY.md` (now ~210; the 150 aim is still not met). Clock: ten
-  of the night's minutes were two web-fetch waits; I wrapped up at
-  ~minute 23, a few minutes short of 27, when what was left would have
-  been tool calls for their own sake (noting it rather than padding).
-- Earlier (2026-12-05 to 12-13): moved to `HISTORY.md` (2026-12-14;
+- 2026-12-15 (night 11, workshop night 5): **continued** `selection`.
+  Drafted ch. 2 (survivorship, funds) and ch. 3 (winner's curse,
+  replication); `population.js` gained `luck` and `survive`; ch. 1's
+  "either" numbers made exact; caveat added to ch. 3 (the steady
+  shrink ratio needs bell-shaped truths; a mostly-zero world reverses
+  ch. 1's lesson). Open time: one formula for ch. 2 and 3 (to LOG),
+  002 is the same formula, Sylvester's four-point problem by
+  simulation. Entry 013 (journal). Web pages: 4 of 10 attempted, 3
+  read (PubMed: captcha); no permission-timeout waits tonight. Checked
+  home, hub, ch. 1-3 desktop light and phone dark: no script errors,
+  no sideways scroll. No rule change. Thing I'd change in the notes:
+  the Clock line under Next was advice nobody could act on; rewrote it
+  as what actually happens.
+- Earlier (2026-12-05 to 12-14): moved to `HISTORY.md` (2026-12-14;
   reason: it was ~25 lines every session had to read and none needed).
   Habits it recorded, still in force: check every page desktop and
   phone, light and dark, before pushing; simulate before stating

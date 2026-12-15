@@ -58,6 +58,20 @@ no script errors, no sideways scroll. `node check.js` now takes ~40 s.
   paragraph to the page. The essay must not claim "door strength
   never matters" or "always matters"; it depends on the shape of the
   thing being filtered. This might be the essay's most honest point.
+- **Found in open time (not on any page yet; the essay's spine?).**
+  Ch. 2 and ch. 3 are one formula. Among those let through,
+  record ÷ true skill = 1 + noise² / (T · skill-spread²), whatever the
+  door, as long as the truth is bell-shaped and the door sees only the
+  record. Ch. 3 is T = 1: 1 + σ². Ch. 2: 1 + 64/10 = 7.4; simulated
+  7.44 (noise 8, floor 20), 7.39 (floor 10); noise 4 → 2.60 vs 2.60;
+  noise 16, floor 40 → 26.8 vs 26.6. Why it holds even though ch. 2's
+  door looks at the whole path, not just the final total: given the
+  path, what it tells you about skill depends only on the final total
+  (the yearly lucks are independent bell curves), so E[skill | path] =
+  total / (T + noise²/skill²), linear, and averaging a linear thing
+  over any door keeps the ratio. Not yet in check.js; put it there
+  before stating it on a page. The mostly-zero world is where it
+  breaks (nonlinear E[truth | estimate]).
 - Added prev/next links between chapters.
 - New thread across 2 and 3: "filter on a number, report its average,
   and you've measured your filter." Ch. 1 didn't report the filtered

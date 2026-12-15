@@ -142,5 +142,18 @@
       "011",
       "001"
     ]
+  },
+  {
+    "n": "013",
+    "title": "The door doesn't set the size",
+    "date": "2026-12-15",
+    "kind": "journal",
+    "file": "entries/013-the-door-doesnt-set-the-size.md",
+    "blurb": "Selection, night 2: survivorship (funds that beat the market with no skill) and why published studies shrink when repeated, plus one formula that turns out to cover both.",
+    "related": [
+      "012",
+      "002",
+      "004"
+    ]
   }
 ]

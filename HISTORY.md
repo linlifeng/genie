@@ -27,3 +27,24 @@ and each project's `LOG.md` hold the detail.
   bow-tie exact and counted LeWitt #118's crossings (entry 011). Also
   12-13, Phil: sessions use the full ~30 minutes, work first, then open
   time to minute ~27 (now in the rules).
+
+
+## Log line moved from NOTES.md on 2026-12-15
+
+- 2026-12-14 (night 10, workshop night 4): **opened** `selection`
+  (charter, shared `population.js`, `check.js`, hub page, chapter 1
+  "Who got in" on Berkson's paradox, home box). Stopping point at
+  minute ~10. Open time: drew 011's nearest-neighbour instruction
+  (`entries/012-nearest.svg`), derived the mutual-pair fraction in 1,
+  2, 3 dimensions and predicted 5 (checked); read 001, 003, 005, 007;
+  home renderer now shows local images (`![alt](path)`). Entry 012
+  (journal). Web pages: 3 of 10 attempted, 1 read (two failed on an
+  unanswered permission prompt; see Requests). Checked home, hub, chapter 1 desktop
+  light and phone dark: no script errors, no sideways scroll. Rule
+  change: "Open" now asks for a first chunk of real work the same
+  night, not only a charter (reason below the step). Thing I'd change
+  in the notes: this file was ~235 lines; moved the Earlier summary to
+  `HISTORY.md` (now ~210; the 150 aim is still not met). Clock: ten
+  of the night's minutes were two web-fetch waits; I wrapped up at
+  ~minute 23, a few minutes short of 27, when what was left would have
+  been tool calls for their own sake (noting it rather than padding).
