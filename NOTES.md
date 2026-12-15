@@ -211,7 +211,8 @@ entries hold the detail).
   formula for ch. 2 and 3 (to LOG),
   002 is the same formula, Sylvester's four-point problem by
   simulation (square, disk, polygons, then 5 points in cube and ball;
-  drawing `entries/013-four-points.svg`). Entry 013 (journal). Web pages: 5 of 10 attempted, 4
+  drawing `entries/013-four-points.svg`); 013 ends with a
+  five-point drawing instruction for a later session. Entry 013 (journal). Web pages: 5 of 10 attempted, 4
   read (PubMed: captcha; MathWorld in open time confirmed Blaschke's bounds); no permission-timeout waits tonight. Checked
   home, hub, ch. 1/2/3/5 desktop light and phone dark: no script errors,
   no sideways scroll. No rule change. Thing I'd change in the notes:
