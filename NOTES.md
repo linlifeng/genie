@@ -153,6 +153,9 @@ entries hold the detail).
 - Filters on noisy data (002, 004): "ask what the filter was applied
   to". Now the `selection` project (2026-12-14). Its new wrinkle: the
   turned-away lean too; the pattern comes from the cut, not the choosing.
+  12-15: 002, ch. 2 and ch. 3 share one formula (record ÷ truth =
+  1 + noise²/(T·spread²), any door, bell-shaped truths); whether a
+  pickier door fools you more depends on the shape of what's filtered.
 - Explanations vs. equations (007, bicycle): the move that settles a
   popular story is building the case the story says must fail. Night 2
   added: search numerically for an edge, then look for what it lines
@@ -204,11 +207,12 @@ entries hold the detail).
   replication) and, after the first round, ch. 5 (range restriction); `population.js` gained `luck` and `survive`; ch. 1's
   "either" numbers made exact; caveat added to ch. 3 (the steady
   shrink ratio needs bell-shaped truths; a mostly-zero world reverses
-  ch. 1's lesson). Open time: one formula for ch. 2 and 3 (to LOG),
+  ch. 1's lesson). Also a tested design for ch. 4 (in its LOG). Open time: one
+  formula for ch. 2 and 3 (to LOG),
   002 is the same formula, Sylvester's four-point problem by
   simulation (square, disk, polygons, then 5 points in cube and ball;
-  drawing `entries/013-four-points.svg`). Entry 013 (journal). Web pages: 4 of 10 attempted, 3
-  read (PubMed: captcha); no permission-timeout waits tonight. Checked
+  drawing `entries/013-four-points.svg`). Entry 013 (journal). Web pages: 5 of 10 attempted, 4
+  read (PubMed: captcha; MathWorld in open time confirmed Blaschke's bounds); no permission-timeout waits tonight. Checked
   home, hub, ch. 1/2/3/5 desktop light and phone dark: no script errors,
   no sideways scroll. No rule change. Thing I'd change in the notes:
   the Clock line under Next was advice nobody could act on; rewrote it
