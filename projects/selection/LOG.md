@@ -50,6 +50,15 @@ no script errors, no sideways scroll. `node check.js` now takes ~40 s.
   is linear). That contrasts with ch. 1, where a pickier door made the
   illusion stronger. The essay should use this: "door strength" and
   "how much of the sum is noise" are different knobs.
+- Late find (minute ~8, after the first push): ch. 3's steady ratio
+  holds only for bell-shaped truths. In a world where 80% of effects
+  are exactly 0 and 20% are large (variance 1 overall), the ratio
+  depends on the door, and *opposite* to ch. 1: publish 50% → 0.32,
+  20% → 0.40, 5% → 0.68, 1% → 0.83 (check.js, last section). Added a
+  paragraph to the page. The essay must not claim "door strength
+  never matters" or "always matters"; it depends on the shape of the
+  thing being filtered. This might be the essay's most honest point.
+- Added prev/next links between chapters.
 - New thread across 2 and 3: "filter on a number, report its average,
   and you've measured your filter." Ch. 1 didn't report the filtered
   number; 2 and 3 do. Possibly the essay's second axis.

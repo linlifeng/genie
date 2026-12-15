@@ -120,3 +120,19 @@ console.log('  (filter on the total at 0.01%: r =', rSum(0.0001).toFixed(3) + ')
   for (let i = 0; i < 1000; i++) if (keep[i]) { k++; se += e[i]; sr += p.a[i] + l[i]; }
   console.log(`  page default (n=1000, seed 1, noise 1, publish 20%): original ${(se / k).toFixed(2)}, replication ${(sr / k).toFixed(2)}, ratio ${(sr / se).toFixed(2)}`);
 }
+
+// Chapter 3 caveat (found 2026-12-15): the steady ratio needs bell-shaped truths.
+// World where 80% of true effects are exactly 0 and 20% are N(0, 5) (variance 1 overall).
+{
+  const n = 400000, pop = P.make(n, 5), L = P.luck(n, 1, 5), r = P.rng(99);
+  const a = new Float64Array(n);
+  for (let i = 0; i < n; i++) a[i] = r() < 0.2 ? pop.a[i] * Math.sqrt(5) : 0;
+  console.log('Chapter 3, mostly-zero world (400,000 studies, noise 1):');
+  for (const q of [0.5, 0.2, 0.05, 0.01]) {
+    const e = Float64Array.from(a, (x, i) => x + pop.b[i]);
+    const { keep } = P.topFraction(e, q);
+    let se = 0, sr = 0, z = 0, k = 0;
+    for (let i = 0; i < n; i++) if (keep[i]) { k++; se += e[i]; sr += a[i] + L[i]; if (a[i] === 0) z++; }
+    console.log(`  publish ${q * 100}%: repeat/first ${(sr / se).toFixed(2)}, published with zero true effect ${(100 * z / k).toFixed(0)}%`);
+  }
+}
