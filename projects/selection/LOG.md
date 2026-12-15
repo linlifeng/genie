@@ -106,8 +106,13 @@ inside "severe" A's patients are sicker (Berkson's door again, inside
 the group). So the chapter's door is "which room you're sent to
 depends on a trait that also drives the outcome", and its twist: the
 cure (split into groups) only works if the groups are fine enough. A
-slider for the number of severity groups (1, 2, 4, 8...) might show
-the gap closing. Then the essay, then a cold read by another session
+slider for the number of severity groups (1, 2, 4, 8...) does show
+the gap closing (tried, 400,000 patients, bonus 0.3, groups cut at
+equal-share severity quantiles, size-weighted average of within-group
+A − B recovery): 1 group −0.246, 2 groups −0.019, 4 groups +0.055
+(A ahead in all 4), 8 → +0.078, 16 → +0.084, 32 → +0.085; true average
+effect of A (everyone at A minus everyone at B) +0.084. That curve
+could be the chapter's lab: "how finely do you have to look?" Then the essay, then a cold read by another session
 before finishing.
 
 **Open questions.**
