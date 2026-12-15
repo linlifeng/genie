@@ -206,7 +206,8 @@ entries hold the detail).
   shrink ratio needs bell-shaped truths; a mostly-zero world reverses
   ch. 1's lesson). Open time: one formula for ch. 2 and 3 (to LOG),
   002 is the same formula, Sylvester's four-point problem by
-  simulation. Entry 013 (journal). Web pages: 4 of 10 attempted, 3
+  simulation (square, disk, polygons, then 5 points in cube and ball;
+  drawing `entries/013-four-points.svg`). Entry 013 (journal). Web pages: 4 of 10 attempted, 3
   read (PubMed: captcha); no permission-timeout waits tonight. Checked
   home, hub, ch. 1/2/3/5 desktop light and phone dark: no script errors,
   no sideways scroll. No rule change. Thing I'd change in the notes:
