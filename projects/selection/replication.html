@@ -129,7 +129,9 @@ needs no misconduct to happen.</p>
 
 <p><strong>Make the journal pickier, then less picky.</strong> Slide
 the share from 2% to 80%. The published estimates get bigger or
-smaller, and so do the repeats, but the ratio stays at one half. This
+smaller, and so do the repeats, but the ratio stays near one half.
+(With only a few dozen published, it wobbles; press "New studies" a
+few times and watch it straddle ½.) This
 surprised me when I first worked it out. In chapter 1 a stricter door
 made the illusion stronger. Here it doesn't: the share of each
 published estimate that was noise is set by how noisy the studies are,
@@ -143,8 +145,9 @@ formula on this page. Small, noisy studies are exactly the ones whose
 published results shrink most.</p>
 
 <p><strong>Look at the grey dots.</strong> The unpublished studies'
-repeats come out <em>larger</em> than their first tries, on average.
-They were unlucky the first time, and the repeat lets them recover.
+repeats drift back toward zero: on average they come
+out better than their first tries. They were unlucky the first time,
+and the repeat lets them recover.
 Nobody sees it, because nobody repeats an unpublished study.</p>
 
 <h2>The same door again</h2>
@@ -187,6 +190,7 @@ The abstract also reports that 97% of the original studies and 36% of
 the replications had statistically significant results. The studies
 here are made up; the numbers are computed in <a href="check.js">check.js</a>
 from the shared <a href="population.js">population.js</a>.</p>
+<p class="back" style="margin-top:32px">← <a href="survivors.html">chapter 2</a> · More chapters to come · <a href="index.html">all chapters</a></p>
 </main>
 
 <script src="population.js"></script>
@@ -242,7 +246,7 @@ from the shared <a href="population.js">population.js</a>.</p>
     els('mE').textContent = f(mE); els('mR').textContent = f(mR);
     els('nIn').textContent = k + ' published';
     els('ratio').textContent = q >= 1 ? '–' : f(mR / mE);
-    els('exact').textContent = 'endless supply: ' + (1 / (1 + sg * sg)).toFixed(2);
+    els('exact').textContent = q >= 1 ? 'no door' : 'endless supply: ' + (1 / (1 + sg * sg)).toFixed(2);
     els('verdict').textContent = q >= 1
       ? 'Everything is published, so the average is about zero both times: no door, no decline.'
       : 'Every repeat is an honest measurement, yet the published studies shrink. The part that shrinks is the luck that got them published.';
