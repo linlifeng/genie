@@ -93,7 +93,22 @@ works because ch. 4 stays a placeholder in position 4.
 "top fraction by a score" (noted night 1); think first about what the
 door is. One idea: two hospitals/groups, and *which group you land in*
 depends on a (severity), while the outcome depends on a and on
-treatment; that keeps the shared population. Then the essay, then a cold read by another session before finishing.
+treatment; that keeps the shared population. A design I tried at minute ~15 (not built, numbers from a
+throwaway 200,000-patient run, seed 1; put in check.js before use):
+`a` = severity, `b` = other reasons; a patient goes to hospital A if
+a + b > 0 (A takes the sicker), recovers if −a + bonus(A) + luck > 0,
+with luck from `Population.luck(n, 2, seed)`, column 0. Split patients
+mild/severe by a > 0. Bonus 0.6: A better in both groups (mild 0.84 vs
+0.78, severe 0.41 vs 0.33) but worse overall (0.51 vs 0.67): Simpson's.
+Bonus 0.3: A is truly better yet looks worse *even within each group*
+(0.77 vs 0.78, 0.31 vs 0.33), because the two groups are coarse, and
+inside "severe" A's patients are sicker (Berkson's door again, inside
+the group). So the chapter's door is "which room you're sent to
+depends on a trait that also drives the outcome", and its twist: the
+cure (split into groups) only works if the groups are fine enough. A
+slider for the number of severity groups (1, 2, 4, 8...) might show
+the gap closing. Then the essay, then a cold read by another session
+before finishing.
 
 **Open questions.**
 - Ch. 2's fourth stat ("all fund-years") is slightly positive when
