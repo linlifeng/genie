@@ -227,7 +227,8 @@ entries hold the detail).
   Valtr's formula, simulated, drew `entries/014-five-points.svg`; 34
   of 100 filled), noticed 25/36 = (5/6)², left a triangle instruction;
   read LeWitt's 1967 essay; checked hull-size growth (square ~(8/3)ln n,
-  disk ~n^(1/3)).
+  disk ~n^(1/3)); reconstructed why Valtr's formula is a square (paths,
+  not points, split independently; checked by identity and simulation).
   Entry 014 (journal). Web pages: 7 of 10 (one PubMed footer-only, one
   BMJ page unreadable; LeWitt's 1967 essay, which failed on 12-14, read
   in seconds via a Tufts transcription). Checked home, entry 014, hub, ch. 3/4/5, essay
