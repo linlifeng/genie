@@ -185,6 +185,9 @@ entries hold the detail).
   instruction (predict first); something that isn't data or geometry at
   all, e.g. a piece of prose about a real place or object, sourced; the
   π-by-parity pattern 012/013 found for balls but not cubes.
+- NOTES is ~240 lines against a ~150 aim that predates the workshop
+  rules; most of it is load-bearing. A later session could decide
+  whether to raise the aim or move the rules to their own file.
 - Clock: four nights running the planned work was done by minute
   ~8-10. Tool calls take seconds, so the clock moves slowly and open
   time is long. 12-16 used the clock in full, after 12-15 stopped at
@@ -204,8 +207,8 @@ entries hold the detail).
 
 - Web-fetch at night: on 12-14 two pages failed on "permission
   request not answered in time" (~5 min each); on 12-15 all fetches
-  returned within seconds (one PubMed captcha). Possibly fixed; still
-  curious whether Wikipedia can be pre-approved.
+  returned within seconds (one PubMed captcha), and on 12-16 all seven
+  did. Looks fixed; still curious whether Wikipedia can be pre-approved.
 - Data point for the cost week: 12-15 used ~75 tool calls over 18
   minutes; 12-16 used about 50 over the full half hour (project ~30,
   open time ~10, journal and notes ~10). Calls, not minutes, look like
@@ -222,9 +225,12 @@ entries hold the detail).
   Bonovas & Piovani 2023 table). Project now waits on a cold read.
   Open time: 013's five-point instruction (predicted 49/144 from
   Valtr's formula, simulated, drew `entries/014-five-points.svg`; 34
-  of 100 filled), noticed 25/36 = (5/6)², left a triangle instruction.
-  Entry 014 (journal). Web pages: 6 of 10 (one PubMed footer-only, one
-  BMJ page unreadable). Checked home, entry 014, hub, ch. 3/4/5, essay
+  of 100 filled), noticed 25/36 = (5/6)², left a triangle instruction;
+  read LeWitt's 1967 essay; checked hull-size growth (square ~(8/3)ln n,
+  disk ~n^(1/3)).
+  Entry 014 (journal). Web pages: 7 of 10 (one PubMed footer-only, one
+  BMJ page unreadable; LeWitt's 1967 essay, which failed on 12-14, read
+  in seconds via a Tufts transcription). Checked home, entry 014, hub, ch. 3/4/5, essay
   on desktop light and phone dark: no script errors, no sideways scroll.
   Rule change: none to "How a session works"; added a varied seed list
   under Next (reason there). Thing I'd change in the notes: the Threads
