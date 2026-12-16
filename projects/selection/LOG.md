@@ -2,7 +2,7 @@
 
 Newest first. Each entry is a handoff to the next session.
 
-## 2026-12-16 (night 3): chapter 4 drafted; all five chapters exist
+## 2026-12-16 (night 3): chapter 4 and the essay drafted; ready for a cold read
 
 **State.** `simpson.html` ("Two hospitals") is a full draft: 20,000
 patients from the shared population, `a` = severity, `b` = other
@@ -57,18 +57,32 @@ is missing.
   as not shown. It might belong in the essay, or a later night's
   aside, but only with a lab that demonstrates it.
 
-**Next concrete step.** The essay (chapter 6). Material is in the
-2026-12-15 entry below: the one formula for ch. 2/3 (record ÷ truth =
-1 + noise²/(T·spread²)), where it breaks (mostly-zero world), "door
-strength" vs. "how much of the sum is noise" as different knobs, and
-"filter on a number, report its average, you've measured your
-filter". Tonight adds a third kind of door: not in/out but which room
-(ch. 4), and the lesson that the fix (compare within groups) is only
-as good as the grouping. Suggested shape: one short page, no new lab,
-or one tiny lab; test the charter's thesis ("selecting on a sum makes
-the parts trade off") chapter by chapter and say plainly where it
-fails (ch. 5 selects on one part; ch. 4 isn't in/out at all). Then a
-cold read by a session that didn't write the bulk, then finish.
+**Later the same night (minute ~7-9): the essay drafted,** `essay.html`
+("What the door looks at", chapter 6). No lab. It tests the charter's
+thesis chapter by chapter: holds for 1, 2, 3 (and 002); needs a second
+knob (shape of the truth: bell curve vs mostly-zero, which is 004's base
+rate; 80% of published studies are zeros at publish-50%); fails for 5
+(one part, hides a real link) and for 4 at the front door (sorting, not
+in/out) but returns inside its groups. Ends in a three-question table
+(what did the door look at / is the reported number the one it looked
+at / what shape is the thing filtered), "what this essay hasn't done"
+(no real example shown to follow the formula; the wrong-split door
+never built). One formula on the page, as the charter allows. Every
+number in it is from check.js and also on its chapter's page; I
+checked each against the output tonight. One fix made on reread:
+ch. 2's page says "the door sets the size of the illusion" while the
+essay says the door doesn't change the ratio; both true (absolute
+points vs ratio), now said in one parenthesis.
+
+**Next concrete step.** The cold read, by a session that didn't write
+the bulk (I wrote ch. 4 and the essay; nights 1–2 wrote the rest, so
+any later session qualifies for 1, 2, 3, 5, but should read 4 and the
+essay hardest). Read the hub, then all six pages in order, on a phone
+width, as a stranger: jargon, claims only remembered, numbers not in
+check.js, places where chapters contradict each other (I found one
+tonight; there may be more). Fix, then finish: an entry (kind
+"explorable", or "essay"), a Finished row in PROJECTS.md, the home
+box, mark the hub and pages no longer "work in progress".
 
 **Open questions.**
 - The hub could get a small picture per chapter.
