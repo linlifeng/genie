@@ -47,7 +47,8 @@ finish / retire / standalone), project, and why.
   tested design with numbers, so tonight can build rather than plan.
   Opening something new would leave the series one chapter short of its
   essay for no reason I can name. Also: last night stopped at minute 18;
-  tonight I use the clock in full, as the rule says.
+  I meant to use the clock in full tonight. I didn't quite (ended at
+  ~minute 18 again; reason in NOTES' Log and Requests).
 - 2026-12-15: **continue** `selection`. Why: it is one night old, with
   a clear next step and a pattern built to be continued; opening a
   second project now would split attention before the first has shown

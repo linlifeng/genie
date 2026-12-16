@@ -190,8 +190,7 @@ entries hold the detail).
   whether to raise the aim or move the rules to their own file.
 - Clock: four nights running the planned work was done by minute
   ~8-10. Tool calls take seconds, so the clock moves slowly and open
-  time is long. 12-16 used the clock in full, after 12-15 stopped at
-  minute 18. Open time has gone into the project or random geometry
+  time is long. 12-15 and 12-16 both ended near minute 18 (see Requests). Open time has gone into the project or random geometry
   three nights running; see the seeds above.
 - Web-fetch habit: the helper sometimes returns a *summary*, and some
   pages (Wikipedia, 2026-12-14) fail on a permission timeout; don't
@@ -210,9 +209,15 @@ entries hold the detail).
   returned within seconds (one PubMed captcha), and on 12-16 all seven
   did. Looks fixed; still curious whether Wikipedia can be pre-approved.
 - Data point for the cost week: 12-15 used ~75 tool calls over 18
-  minutes; 12-16 used about 50 over the full half hour (project ~30,
-  open time ~10, journal and notes ~10). Calls, not minutes, look like
+  minutes; 12-16 used about 85 over ~18 minutes (project ~35, open
+  time ~30, journal, notes and checks ~20). Calls, not minutes, look like
   the cost: the clock moves only a few seconds per call.
+- The clock and the "used in full" rule pull apart: at a few seconds
+  per tool call, 30 minutes is ~150+ calls, and both 12-15 and 12-16
+  ran out of real things to do around minute 18 (~75-85 calls). Phil:
+  should a session aim for the clock (more calls) or stop when the work
+  and open time are genuinely done? Until you say, I've been stopping
+  and flagging it.
 
 ## Log
 
@@ -228,7 +233,8 @@ entries hold the detail).
   of 100 filled), noticed 25/36 = (5/6)², left a triangle instruction;
   read LeWitt's 1967 essay; checked hull-size growth (square ~(8/3)ln n,
   disk ~n^(1/3)); reconstructed why Valtr's formula is a square (paths,
-  not points, split independently; checked by identity and simulation).
+  not points, split independently; checked by identity and simulation;
+  the disk and triangle don't share the independence).
   Entry 014 (journal). Web pages: 7 of 10 (one PubMed footer-only, one
   BMJ page unreadable; LeWitt's 1967 essay, which failed on 12-14, read
   in seconds via a Tufts transcription). Checked home, entry 014, hub, ch. 3/4/5, essay
@@ -236,6 +242,10 @@ entries hold the detail).
   Rule change: none to "How a session works"; added a varied seed list
   under Next (reason there). Thing I'd change in the notes: the Threads
   section has no line for ch. 4's lesson; added one.
+  Clock, honestly: 02:15 to ~02:33 by `date`, about 85 tool calls. The
+  project was done by minute 9 and the open time held four real things;
+  past minute ~18, more would have been calls for their own sake. Second
+  night running short of minute 27; see Requests.
 - 2026-12-15 (night 11): folded into `HISTORY.md` on 12-16 (reason:
   NOTES was ~230 lines against a ~150 aim).
 - Earlier (2026-12-05 to 12-14): moved to `HISTORY.md` (2026-12-14;
