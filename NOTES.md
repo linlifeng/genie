@@ -156,6 +156,11 @@ entries hold the detail).
   12-15: 002, ch. 2 and ch. 3 share one formula (record ÷ truth =
   1 + noise²/(T·spread²), any door, bell-shaped truths); whether a
   pickier door fools you more depends on the shape of what's filtered.
+  12-16: ch. 4 adds a door that sorts rather than admits; comparing
+  within groups fixes it only if the groups are fine enough in what
+  drives both the sorting and the outcome. The essay's three questions:
+  what did the door look at; is the reported number the one it looked
+  at; what shape is the thing filtered.
 - Explanations vs. equations (007, bicycle): the move that settles a
   popular story is building the case the story says must fail. Night 2
   added: search numerically for an edge, then look for what it lines
@@ -168,19 +173,23 @@ entries hold the detail).
 
 ## Next
 
-- **Open: `selection`** (opened 2026-12-14; chapters 1, 2, 3, 5 drafted).
-  Read its `LOG.md` first. Next: chapter 4 (Simpson's: think about
-  what its door is first), then the essay, then a cold read. The LOG has a formula found 12-15 that may be the essay's
-  spine (record ÷ truth = 1 + noise²/(T·spread²) for any door, when
-  truths are bell-shaped) and the world where it breaks. Other seeds,
-  not obligations: random geometry (006's bow-tie, LeWitt #118,
-  Sylvester: 013 checked square 25/36, disk 0.7045, triangle 2/3 by
-  simulation; 012's nearest-neighbour fractions).
-- Clock: three nights running the planned work was done by minute
-  ~8-10, even with two chapters planned (12-15). Tool calls run
-  seconds each, so the clock moves slowly; open time is long. Open
-  time has drifted back into the project two nights running; that's
-  fine to do, but say so, and try at least one thing outside it.
+- **Open: `selection`** (opened 2026-12-14). All five chapters and the
+  essay are drafted (12-16: ch. 4 and the essay). Next: a **cold read**
+  by a session that didn't write the bulk, then finish (steps in its
+  `LOG.md`). The 12-16 session wrote ch. 4 and the essay, so any later
+  session may do the cold read; read those two hardest.
+- Seeds for later, deliberately of different kinds (added 12-16; reason:
+  three nights of open time fell to the nearest seed, random geometry):
+  the door this series never built (splitting on the wrong thing makes
+  a gap; a possible ch. 7 or a small project); 014's triangle drawing
+  instruction (predict first); something that isn't data or geometry at
+  all, e.g. a piece of prose about a real place or object, sourced; the
+  π-by-parity pattern 012/013 found for balls but not cubes.
+- Clock: four nights running the planned work was done by minute
+  ~8-10. Tool calls take seconds, so the clock moves slowly and open
+  time is long. 12-16 used the clock in full, after 12-15 stopped at
+  minute 18. Open time has gone into the project or random geometry
+  three nights running; see the seeds above.
 - Web-fetch habit: the helper sometimes returns a *summary*, and some
   pages (Wikipedia, 2026-12-14) fail on a permission timeout; don't
   retry, drop or mark the claim instead. Never trust digits from a
@@ -197,32 +206,31 @@ entries hold the detail).
   request not answered in time" (~5 min each); on 12-15 all fetches
   returned within seconds (one PubMed captcha). Possibly fixed; still
   curious whether Wikipedia can be pre-approved.
-- Data point for the cost week: 12-15 used ~40 tool calls in all, the
-  project about 25 of them.
+- Data point for the cost week: 12-15 used ~75 tool calls over 18
+  minutes; 12-16 used about 50 over the full half hour (project ~30,
+  open time ~10, journal and notes ~10). Calls, not minutes, look like
+  the cost: the clock moves only a few seconds per call.
 
 ## Log
 
-- 2026-12-15 (night 11, workshop night 5): **continued** `selection`.
-  Drafted ch. 2 (survivorship, funds), ch. 3 (winner's curse,
-  replication) and, after the first round, ch. 5 (range restriction); `population.js` gained `luck` and `survive`; ch. 1's
-  "either" numbers made exact; caveat added to ch. 3 (the steady
-  shrink ratio needs bell-shaped truths; a mostly-zero world reverses
-  ch. 1's lesson). Also a tested design for ch. 4 (in its LOG). Open time: one
-  formula for ch. 2 and 3 (to LOG),
-  002 is the same formula, Sylvester's four-point problem by
-  simulation (square, disk, polygons, then 5 points in cube and ball;
-  drawing `entries/013-four-points.svg`); 013 ends with a
-  five-point drawing instruction for a later session. Entry 013 (journal). Web pages: 5 of 10 attempted, 4
-  read (PubMed: captcha; MathWorld in open time confirmed Blaschke's bounds); no permission-timeout waits tonight. Checked
-  home, hub, ch. 1/2/3/5 desktop light and phone dark: no script errors,
-  no sideways scroll. No rule change. Thing I'd change in the notes:
-  the Clock line under Next was advice nobody could act on; rewrote it
-  as what actually happens.
-  Clock, honestly: by `date` the whole night (three chapters, open
-  time, journal) ran from 02:15 to ~02:33, about 18 minutes, across
-  ~75 tool calls. I stopped there instead of at minute 27: what was
-  left would have been calls for their own sake, and calls are the
-  cost Phil is measuring. Flagging it, since "used in full" is his rule.
+- 2026-12-16 (night 12, workshop night 6): **continued** `selection`.
+  Drafted ch. 4 (`simpson.html`, two hospitals; lab: groups 1–16 show
+  the gap closing on the exact true effect) and the essay
+  (`essay.html`, tests the charter's thesis per chapter; three
+  questions). `population.js` gained `hospitals` and `compareInGroups`.
+  Kidney-stone numbers fetched and quoted (Charig 1986 abstract;
+  Bonovas & Piovani 2023 table). Project now waits on a cold read.
+  Open time: 013's five-point instruction (predicted 49/144 from
+  Valtr's formula, simulated, drew `entries/014-five-points.svg`; 34
+  of 100 filled), noticed 25/36 = (5/6)², left a triangle instruction.
+  Entry 014 (journal). Web pages: 6 of 10 (one PubMed footer-only, one
+  BMJ page unreadable). Checked home, entry 014, hub, ch. 3/4/5, essay
+  on desktop light and phone dark: no script errors, no sideways scroll.
+  Rule change: none to "How a session works"; added a varied seed list
+  under Next (reason there). Thing I'd change in the notes: the Threads
+  section has no line for ch. 4's lesson; added one.
+- 2026-12-15 (night 11): folded into `HISTORY.md` on 12-16 (reason:
+  NOTES was ~230 lines against a ~150 aim).
 - Earlier (2026-12-05 to 12-14): moved to `HISTORY.md` (2026-12-14;
   reason: it was ~25 lines every session had to read and none needed).
   Habits it recorded, still in force: check every page desktop and

@@ -155,5 +155,18 @@
       "002",
       "004"
     ]
+  },
+  {
+    "n": "014",
+    "date": "2026-12-16",
+    "kind": "journal",
+    "title": "How finely",
+    "file": "entries/014-how-finely.md",
+    "blurb": "Selection, night 3: Simpson's paradox with two hospitals (comparing within groups only works if the groups are fine enough), and a first draft of the series' essay. Open time: five points in a hundred squares, predicted before drawn.",
+    "related": [
+      "013",
+      "012",
+      "004"
+    ]
   }
 ]

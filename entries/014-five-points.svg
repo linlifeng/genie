@@ -1,0 +1,704 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 764" width="720" height="764" style="max-width:100%;height:auto" role="img" aria-label="100 squares, each with five random points; the outer boundary is drawn, points left inside are rings, and squares where all five points are on the boundary are filled orange">
+<style>.b{fill:none;stroke:#bbb7ad;stroke-width:1}.h{fill:none;stroke:#1d1d1b;stroke-width:1.4;stroke-linejoin:round}.f{fill:#c2410c;fill-opacity:.22;stroke:#c2410c;stroke-width:1.6;stroke-linejoin:round}.d{fill:#1d1d1b}.r{fill:none;stroke:#1d1d1b;stroke-width:1.3}.t{font:14px Georgia,serif;fill:#6b6a66}@media (prefers-color-scheme:dark){.h{stroke:#ecebe6}.d{fill:#ecebe6}.r{stroke:#ecebe6}.b{stroke:#46443f}.f{fill:#fb923c;stroke:#fb923c}.t{fill:#9c9b95}}</style>
+<rect class="b" x="24" y="24" width="60" height="60"/>
+<polygon class="h" points="38.7,50.3 62.6,29.5 75.8,72.8"/>
+<circle class="r" cx="51.4" cy="50.3" r="3.2"/>
+<circle class="r" cx="54.5" cy="46.7" r="3.2"/>
+<circle class="d" cx="38.7" cy="50.3" r="2"/>
+<circle class="d" cx="62.6" cy="29.5" r="2"/>
+<circle class="d" cx="75.8" cy="72.8" r="2"/>
+<rect class="b" x="92" y="24" width="60" height="60"/>
+<polygon class="f" points="100.4,61.2 105.1,45.8 115.1,32.1 135.0,29.5 118.3,75.6"/>
+<circle class="d" cx="115.1" cy="32.1" r="2"/>
+<circle class="d" cx="135.0" cy="29.5" r="2"/>
+<circle class="d" cx="105.1" cy="45.8" r="2"/>
+<circle class="d" cx="118.3" cy="75.6" r="2"/>
+<circle class="d" cx="100.4" cy="61.2" r="2"/>
+<rect class="b" x="160" y="24" width="60" height="60"/>
+<polygon class="h" points="167.5,61.4 178.0,40.0 197.5,74.6 184.6,76.6"/>
+<circle class="r" cx="177.8" cy="67.6" r="3.2"/>
+<circle class="d" cx="184.6" cy="76.6" r="2"/>
+<circle class="d" cx="197.5" cy="74.6" r="2"/>
+<circle class="d" cx="178.0" cy="40.0" r="2"/>
+<circle class="d" cx="167.5" cy="61.4" r="2"/>
+<rect class="b" x="228" y="24" width="60" height="60"/>
+<polygon class="f" points="235.6,76.4 244.7,36.7 262.4,43.6 271.8,62.2 261.3,67.9"/>
+<circle class="d" cx="244.7" cy="36.7" r="2"/>
+<circle class="d" cx="262.4" cy="43.6" r="2"/>
+<circle class="d" cx="235.6" cy="76.4" r="2"/>
+<circle class="d" cx="261.3" cy="67.9" r="2"/>
+<circle class="d" cx="271.8" cy="62.2" r="2"/>
+<rect class="b" x="296" y="24" width="60" height="60"/>
+<polygon class="f" points="315.9,52.9 321.1,33.7 330.7,29.0 340.2,39.9 321.0,65.9"/>
+<circle class="d" cx="315.9" cy="52.9" r="2"/>
+<circle class="d" cx="330.7" cy="29.0" r="2"/>
+<circle class="d" cx="321.0" cy="65.9" r="2"/>
+<circle class="d" cx="340.2" cy="39.9" r="2"/>
+<circle class="d" cx="321.1" cy="33.7" r="2"/>
+<rect class="b" x="364" y="24" width="60" height="60"/>
+<polygon class="h" points="373.0,47.3 398.9,29.9 409.1,73.6"/>
+<circle class="d" cx="398.9" cy="29.9" r="2"/>
+<circle class="r" cx="388.7" cy="53.7" r="3.2"/>
+<circle class="d" cx="373.0" cy="47.3" r="2"/>
+<circle class="r" cx="393.4" cy="46.5" r="3.2"/>
+<circle class="d" cx="409.1" cy="73.6" r="2"/>
+<rect class="b" x="432" y="24" width="60" height="60"/>
+<polygon class="h" points="456.9,56.1 457.4,41.8 473.1,42.4 475.7,78.9"/>
+<circle class="d" cx="456.9" cy="56.1" r="2"/>
+<circle class="r" cx="467.6" cy="55.3" r="3.2"/>
+<circle class="d" cx="473.1" cy="42.4" r="2"/>
+<circle class="d" cx="457.4" cy="41.8" r="2"/>
+<circle class="d" cx="475.7" cy="78.9" r="2"/>
+<rect class="b" x="500" y="24" width="60" height="60"/>
+<polygon class="h" points="515.3,56.4 532.0,29.3 552.2,55.0 534.7,76.4"/>
+<circle class="r" cx="532.7" cy="32.7" r="3.2"/>
+<circle class="d" cx="515.3" cy="56.4" r="2"/>
+<circle class="d" cx="534.7" cy="76.4" r="2"/>
+<circle class="d" cx="532.0" cy="29.3" r="2"/>
+<circle class="d" cx="552.2" cy="55.0" r="2"/>
+<rect class="b" x="568" y="24" width="60" height="60"/>
+<polygon class="f" points="587.8,56.4 588.3,53.2 604.9,38.3 618.1,72.0 597.2,77.2"/>
+<circle class="d" cx="597.2" cy="77.2" r="2"/>
+<circle class="d" cx="588.3" cy="53.2" r="2"/>
+<circle class="d" cx="618.1" cy="72.0" r="2"/>
+<circle class="d" cx="604.9" cy="38.3" r="2"/>
+<circle class="d" cx="587.8" cy="56.4" r="2"/>
+<rect class="b" x="636" y="24" width="60" height="60"/>
+<polygon class="f" points="655.0,51.3 657.3,30.0 684.0,61.9 679.0,66.3 659.5,57.8"/>
+<circle class="d" cx="684.0" cy="61.9" r="2"/>
+<circle class="d" cx="659.5" cy="57.8" r="2"/>
+<circle class="d" cx="657.3" cy="30.0" r="2"/>
+<circle class="d" cx="655.0" cy="51.3" r="2"/>
+<circle class="d" cx="679.0" cy="66.3" r="2"/>
+<rect class="b" x="24" y="92" width="60" height="60"/>
+<polygon class="f" points="33.6,97.3 68.2,114.0 78.5,124.2 62.0,141.1 56.5,140.6"/>
+<circle class="d" cx="33.6" cy="97.3" r="2"/>
+<circle class="d" cx="62.0" cy="141.1" r="2"/>
+<circle class="d" cx="68.2" cy="114.0" r="2"/>
+<circle class="d" cx="78.5" cy="124.2" r="2"/>
+<circle class="d" cx="56.5" cy="140.6" r="2"/>
+<rect class="b" x="92" y="92" width="60" height="60"/>
+<polygon class="h" points="99.1,106.1 139.7,121.2 146.7,131.2 131.8,139.7"/>
+<circle class="r" cx="106.1" cy="109.0" r="3.2"/>
+<circle class="d" cx="139.7" cy="121.2" r="2"/>
+<circle class="d" cx="146.7" cy="131.2" r="2"/>
+<circle class="d" cx="99.1" cy="106.1" r="2"/>
+<circle class="d" cx="131.8" cy="139.7" r="2"/>
+<rect class="b" x="160" y="92" width="60" height="60"/>
+<polygon class="h" points="165.0,142.0 165.4,118.0 205.1,122.6 186.8,132.4"/>
+<circle class="d" cx="205.1" cy="122.6" r="2"/>
+<circle class="d" cx="165.4" cy="118.0" r="2"/>
+<circle class="r" cx="187.3" cy="124.9" r="3.2"/>
+<circle class="d" cx="165.0" cy="142.0" r="2"/>
+<circle class="d" cx="186.8" cy="132.4" r="2"/>
+<rect class="b" x="228" y="92" width="60" height="60"/>
+<polygon class="h" points="241.6,108.8 276.6,145.2 242.4,133.6"/>
+<circle class="d" cx="276.6" cy="145.2" r="2"/>
+<circle class="d" cx="241.6" cy="108.8" r="2"/>
+<circle class="r" cx="255.6" cy="126.8" r="3.2"/>
+<circle class="r" cx="274.5" cy="144.1" r="3.2"/>
+<circle class="d" cx="242.4" cy="133.6" r="2"/>
+<rect class="b" x="296" y="92" width="60" height="60"/>
+<polygon class="f" points="304.4,107.2 336.7,105.0 344.0,131.5 339.2,136.9 332.4,141.0"/>
+<circle class="d" cx="339.2" cy="136.9" r="2"/>
+<circle class="d" cx="304.4" cy="107.2" r="2"/>
+<circle class="d" cx="336.7" cy="105.0" r="2"/>
+<circle class="d" cx="332.4" cy="141.0" r="2"/>
+<circle class="d" cx="344.0" cy="131.5" r="2"/>
+<rect class="b" x="364" y="92" width="60" height="60"/>
+<polygon class="h" points="393.8,118.9 406.3,101.7 408.0,142.5"/>
+<circle class="d" cx="393.8" cy="118.9" r="2"/>
+<circle class="d" cx="406.3" cy="101.7" r="2"/>
+<circle class="r" cx="401.4" cy="128.6" r="3.2"/>
+<circle class="d" cx="408.0" cy="142.5" r="2"/>
+<circle class="r" cx="396.7" cy="119.5" r="3.2"/>
+<rect class="b" x="432" y="92" width="60" height="60"/>
+<polygon class="h" points="441.9,140.9 468.0,113.6 482.8,124.5 473.1,140.4"/>
+<circle class="d" cx="473.1" cy="140.4" r="2"/>
+<circle class="d" cx="482.8" cy="124.5" r="2"/>
+<circle class="d" cx="441.9" cy="140.9" r="2"/>
+<circle class="d" cx="468.0" cy="113.6" r="2"/>
+<circle class="r" cx="466.1" cy="123.3" r="3.2"/>
+<rect class="b" x="500" y="92" width="60" height="60"/>
+<polygon class="f" points="515.5,97.7 550.3,117.9 553.3,122.3 530.8,133.1 515.8,99.4"/>
+<circle class="d" cx="553.3" cy="122.3" r="2"/>
+<circle class="d" cx="530.8" cy="133.1" r="2"/>
+<circle class="d" cx="515.5" cy="97.7" r="2"/>
+<circle class="d" cx="515.8" cy="99.4" r="2"/>
+<circle class="d" cx="550.3" cy="117.9" r="2"/>
+<rect class="b" x="568" y="92" width="60" height="60"/>
+<polygon class="h" points="576.7,99.3 605.2,112.4 589.5,143.0 581.9,133.1"/>
+<circle class="d" cx="605.2" cy="112.4" r="2"/>
+<circle class="r" cx="598.5" cy="112.1" r="3.2"/>
+<circle class="d" cx="576.7" cy="99.3" r="2"/>
+<circle class="d" cx="589.5" cy="143.0" r="2"/>
+<circle class="d" cx="581.9" cy="133.1" r="2"/>
+<rect class="b" x="636" y="92" width="60" height="60"/>
+<polygon class="h" points="649.3,102.0 688.9,98.4 676.7,140.6 659.3,118.8"/>
+<circle class="d" cx="688.9" cy="98.4" r="2"/>
+<circle class="d" cx="676.7" cy="140.6" r="2"/>
+<circle class="d" cx="659.3" cy="118.8" r="2"/>
+<circle class="r" cx="686.8" cy="101.2" r="3.2"/>
+<circle class="d" cx="649.3" cy="102.0" r="2"/>
+<rect class="b" x="24" y="160" width="60" height="60"/>
+<polygon class="h" points="31.4,191.1 52.8,191.0 69.2,203.8 63.7,205.1"/>
+<circle class="d" cx="63.7" cy="205.1" r="2"/>
+<circle class="d" cx="52.8" cy="191.0" r="2"/>
+<circle class="r" cx="49.4" cy="194.5" r="3.2"/>
+<circle class="d" cx="69.2" cy="203.8" r="2"/>
+<circle class="d" cx="31.4" cy="191.1" r="2"/>
+<rect class="b" x="92" y="160" width="60" height="60"/>
+<polygon class="f" points="97.1,182.7 98.1,179.3 104.5,173.7 117.9,200.2 118.6,202.5"/>
+<circle class="d" cx="118.6" cy="202.5" r="2"/>
+<circle class="d" cx="97.1" cy="182.7" r="2"/>
+<circle class="d" cx="117.9" cy="200.2" r="2"/>
+<circle class="d" cx="98.1" cy="179.3" r="2"/>
+<circle class="d" cx="104.5" cy="173.7" r="2"/>
+<rect class="b" x="160" y="160" width="60" height="60"/>
+<polygon class="h" points="173.7,187.2 188.1,172.2 214.1,202.0"/>
+<circle class="d" cx="173.7" cy="187.2" r="2"/>
+<circle class="d" cx="214.1" cy="202.0" r="2"/>
+<circle class="r" cx="184.5" cy="188.3" r="3.2"/>
+<circle class="r" cx="179.0" cy="182.0" r="3.2"/>
+<circle class="d" cx="188.1" cy="172.2" r="2"/>
+<rect class="b" x="228" y="160" width="60" height="60"/>
+<polygon class="h" points="256.2,178.2 281.0,190.6 273.9,204.9"/>
+<circle class="r" cx="263.0" cy="184.6" r="3.2"/>
+<circle class="r" cx="259.9" cy="183.2" r="3.2"/>
+<circle class="d" cx="256.2" cy="178.2" r="2"/>
+<circle class="d" cx="273.9" cy="204.9" r="2"/>
+<circle class="d" cx="281.0" cy="190.6" r="2"/>
+<rect class="b" x="296" y="160" width="60" height="60"/>
+<polygon class="f" points="314.2,184.3 339.6,176.4 343.8,188.8 350.9,214.1 324.8,193.6"/>
+<circle class="d" cx="350.9" cy="214.1" r="2"/>
+<circle class="d" cx="324.8" cy="193.6" r="2"/>
+<circle class="d" cx="314.2" cy="184.3" r="2"/>
+<circle class="d" cx="343.8" cy="188.8" r="2"/>
+<circle class="d" cx="339.6" cy="176.4" r="2"/>
+<rect class="b" x="364" y="160" width="60" height="60"/>
+<polygon class="h" points="370.7,170.2 392.0,169.5 411.5,185.2 389.4,197.2"/>
+<circle class="d" cx="411.5" cy="185.2" r="2"/>
+<circle class="d" cx="370.7" cy="170.2" r="2"/>
+<circle class="d" cx="389.4" cy="197.2" r="2"/>
+<circle class="r" cx="387.1" cy="173.1" r="3.2"/>
+<circle class="d" cx="392.0" cy="169.5" r="2"/>
+<rect class="b" x="432" y="160" width="60" height="60"/>
+<polygon class="h" points="451.5,203.1 476.0,174.0 484.1,198.7 478.3,202.6"/>
+<circle class="d" cx="451.5" cy="203.1" r="2"/>
+<circle class="d" cx="484.1" cy="198.7" r="2"/>
+<circle class="d" cx="478.3" cy="202.6" r="2"/>
+<circle class="r" cx="471.3" cy="187.5" r="3.2"/>
+<circle class="d" cx="476.0" cy="174.0" r="2"/>
+<rect class="b" x="500" y="160" width="60" height="60"/>
+<polygon class="f" points="509.9,196.9 527.4,175.9 548.0,172.4 536.9,192.2 520.7,206.0"/>
+<circle class="d" cx="527.4" cy="175.9" r="2"/>
+<circle class="d" cx="548.0" cy="172.4" r="2"/>
+<circle class="d" cx="536.9" cy="192.2" r="2"/>
+<circle class="d" cx="520.7" cy="206.0" r="2"/>
+<circle class="d" cx="509.9" cy="196.9" r="2"/>
+<rect class="b" x="568" y="160" width="60" height="60"/>
+<polygon class="f" points="584.9,191.8 596.5,184.4 606.0,180.7 598.1,199.5 585.3,204.2"/>
+<circle class="d" cx="606.0" cy="180.7" r="2"/>
+<circle class="d" cx="585.3" cy="204.2" r="2"/>
+<circle class="d" cx="598.1" cy="199.5" r="2"/>
+<circle class="d" cx="596.5" cy="184.4" r="2"/>
+<circle class="d" cx="584.9" cy="191.8" r="2"/>
+<rect class="b" x="636" y="160" width="60" height="60"/>
+<polygon class="f" points="656.7,210.1 658.7,199.2 677.7,181.2 690.5,175.5 665.5,211.7"/>
+<circle class="d" cx="690.5" cy="175.5" r="2"/>
+<circle class="d" cx="658.7" cy="199.2" r="2"/>
+<circle class="d" cx="665.5" cy="211.7" r="2"/>
+<circle class="d" cx="656.7" cy="210.1" r="2"/>
+<circle class="d" cx="677.7" cy="181.2" r="2"/>
+<rect class="b" x="24" y="228" width="60" height="60"/>
+<polygon class="h" points="31.5,234.3 66.8,238.3 77.5,272.8 74.2,271.6"/>
+<circle class="d" cx="31.5" cy="234.3" r="2"/>
+<circle class="d" cx="77.5" cy="272.8" r="2"/>
+<circle class="r" cx="74.8" cy="266.5" r="3.2"/>
+<circle class="d" cx="66.8" cy="238.3" r="2"/>
+<circle class="d" cx="74.2" cy="271.6" r="2"/>
+<rect class="b" x="92" y="228" width="60" height="60"/>
+<polygon class="h" points="97.4,238.3 127.5,271.3 105.8,278.5 99.6,256.8"/>
+<circle class="r" cx="103.8" cy="264.7" r="3.2"/>
+<circle class="d" cx="97.4" cy="238.3" r="2"/>
+<circle class="d" cx="99.6" cy="256.8" r="2"/>
+<circle class="d" cx="127.5" cy="271.3" r="2"/>
+<circle class="d" cx="105.8" cy="278.5" r="2"/>
+<rect class="b" x="160" y="228" width="60" height="60"/>
+<polygon class="h" points="169.4,271.7 184.8,241.0 212.0,242.9"/>
+<circle class="d" cx="212.0" cy="242.9" r="2"/>
+<circle class="d" cx="169.4" cy="271.7" r="2"/>
+<circle class="r" cx="196.1" cy="245.7" r="3.2"/>
+<circle class="r" cx="202.8" cy="246.2" r="3.2"/>
+<circle class="d" cx="184.8" cy="241.0" r="2"/>
+<rect class="b" x="228" y="228" width="60" height="60"/>
+<polygon class="h" points="234.0,248.1 238.4,242.1 260.3,266.2 257.0,271.5"/>
+<circle class="d" cx="260.3" cy="266.2" r="2"/>
+<circle class="d" cx="234.0" cy="248.1" r="2"/>
+<circle class="r" cx="257.5" cy="269.6" r="3.2"/>
+<circle class="d" cx="257.0" cy="271.5" r="2"/>
+<circle class="d" cx="238.4" cy="242.1" r="2"/>
+<rect class="b" x="296" y="228" width="60" height="60"/>
+<polygon class="f" points="311.1,268.4 340.1,241.7 349.8,234.1 346.3,247.1 332.1,279.7"/>
+<circle class="d" cx="349.8" cy="234.1" r="2"/>
+<circle class="d" cx="346.3" cy="247.1" r="2"/>
+<circle class="d" cx="311.1" cy="268.4" r="2"/>
+<circle class="d" cx="340.1" cy="241.7" r="2"/>
+<circle class="d" cx="332.1" cy="279.7" r="2"/>
+<rect class="b" x="364" y="228" width="60" height="60"/>
+<polygon class="h" points="382.2,278.2 382.5,255.3 413.9,233.4 414.3,266.4"/>
+<circle class="d" cx="413.9" cy="233.4" r="2"/>
+<circle class="r" cx="398.2" cy="253.1" r="3.2"/>
+<circle class="d" cx="414.3" cy="266.4" r="2"/>
+<circle class="d" cx="382.2" cy="278.2" r="2"/>
+<circle class="d" cx="382.5" cy="255.3" r="2"/>
+<rect class="b" x="432" y="228" width="60" height="60"/>
+<polygon class="h" points="445.1,267.8 455.4,235.6 481.0,244.5 472.3,265.2"/>
+<circle class="d" cx="472.3" cy="265.2" r="2"/>
+<circle class="r" cx="472.5" cy="263.1" r="3.2"/>
+<circle class="d" cx="445.1" cy="267.8" r="2"/>
+<circle class="d" cx="455.4" cy="235.6" r="2"/>
+<circle class="d" cx="481.0" cy="244.5" r="2"/>
+<rect class="b" x="500" y="228" width="60" height="60"/>
+<polygon class="h" points="513.4,236.3 542.6,271.3 523.8,282.4"/>
+<circle class="r" cx="517.2" cy="249.6" r="3.2"/>
+<circle class="d" cx="523.8" cy="282.4" r="2"/>
+<circle class="r" cx="535.5" cy="267.8" r="3.2"/>
+<circle class="d" cx="513.4" cy="236.3" r="2"/>
+<circle class="d" cx="542.6" cy="271.3" r="2"/>
+<rect class="b" x="568" y="228" width="60" height="60"/>
+<polygon class="f" points="574.1,259.1 586.1,245.9 620.2,254.1 619.6,266.6 580.3,266.6"/>
+<circle class="d" cx="619.6" cy="266.6" r="2"/>
+<circle class="d" cx="574.1" cy="259.1" r="2"/>
+<circle class="d" cx="586.1" cy="245.9" r="2"/>
+<circle class="d" cx="620.2" cy="254.1" r="2"/>
+<circle class="d" cx="580.3" cy="266.6" r="2"/>
+<rect class="b" x="636" y="228" width="60" height="60"/>
+<polygon class="h" points="657.6,247.7 683.4,261.9 674.3,276.4 666.9,272.7"/>
+<circle class="d" cx="657.6" cy="247.7" r="2"/>
+<circle class="r" cx="678.9" cy="267.5" r="3.2"/>
+<circle class="d" cx="674.3" cy="276.4" r="2"/>
+<circle class="d" cx="666.9" cy="272.7" r="2"/>
+<circle class="d" cx="683.4" cy="261.9" r="2"/>
+<rect class="b" x="24" y="296" width="60" height="60"/>
+<polygon class="f" points="44.4,333.2 64.7,311.4 73.4,316.8 72.4,333.6 61.0,345.0"/>
+<circle class="d" cx="72.4" cy="333.6" r="2"/>
+<circle class="d" cx="64.7" cy="311.4" r="2"/>
+<circle class="d" cx="73.4" cy="316.8" r="2"/>
+<circle class="d" cx="44.4" cy="333.2" r="2"/>
+<circle class="d" cx="61.0" cy="345.0" r="2"/>
+<rect class="b" x="92" y="296" width="60" height="60"/>
+<polygon class="h" points="101.9,316.9 116.0,308.5 139.5,320.3 137.8,336.7"/>
+<circle class="d" cx="101.9" cy="316.9" r="2"/>
+<circle class="d" cx="137.8" cy="336.7" r="2"/>
+<circle class="d" cx="139.5" cy="320.3" r="2"/>
+<circle class="r" cx="126.4" cy="328.8" r="3.2"/>
+<circle class="d" cx="116.0" cy="308.5" r="2"/>
+<rect class="b" x="160" y="296" width="60" height="60"/>
+<polygon class="f" points="171.5,335.5 186.0,306.3 207.0,305.8 201.0,322.8 176.7,348.9"/>
+<circle class="d" cx="201.0" cy="322.8" r="2"/>
+<circle class="d" cx="171.5" cy="335.5" r="2"/>
+<circle class="d" cx="176.7" cy="348.9" r="2"/>
+<circle class="d" cx="207.0" cy="305.8" r="2"/>
+<circle class="d" cx="186.0" cy="306.3" r="2"/>
+<rect class="b" x="228" y="296" width="60" height="60"/>
+<polygon class="h" points="247.4,326.9 249.4,304.9 260.5,310.4 265.2,345.9"/>
+<circle class="r" cx="249.5" cy="306.8" r="3.2"/>
+<circle class="d" cx="247.4" cy="326.9" r="2"/>
+<circle class="d" cx="249.4" cy="304.9" r="2"/>
+<circle class="d" cx="265.2" cy="345.9" r="2"/>
+<circle class="d" cx="260.5" cy="310.4" r="2"/>
+<rect class="b" x="296" y="296" width="60" height="60"/>
+<polygon class="h" points="306.4,338.5 317.5,309.7 340.4,343.9 316.9,350.9"/>
+<circle class="d" cx="306.4" cy="338.5" r="2"/>
+<circle class="r" cx="324.4" cy="322.6" r="3.2"/>
+<circle class="d" cx="340.4" cy="343.9" r="2"/>
+<circle class="d" cx="317.5" cy="309.7" r="2"/>
+<circle class="d" cx="316.9" cy="350.9" r="2"/>
+<rect class="b" x="364" y="296" width="60" height="60"/>
+<polygon class="h" points="380.6,343.5 390.1,310.4 399.0,301.1 387.3,330.5"/>
+<circle class="d" cx="390.1" cy="310.4" r="2"/>
+<circle class="d" cx="380.6" cy="343.5" r="2"/>
+<circle class="d" cx="399.0" cy="301.1" r="2"/>
+<circle class="r" cx="389.7" cy="320.3" r="3.2"/>
+<circle class="d" cx="387.3" cy="330.5" r="2"/>
+<rect class="b" x="432" y="296" width="60" height="60"/>
+<polygon class="f" points="437.8,323.9 440.1,319.2 459.6,311.2 458.8,325.0 443.3,340.3"/>
+<circle class="d" cx="443.3" cy="340.3" r="2"/>
+<circle class="d" cx="437.8" cy="323.9" r="2"/>
+<circle class="d" cx="458.8" cy="325.0" r="2"/>
+<circle class="d" cx="459.6" cy="311.2" r="2"/>
+<circle class="d" cx="440.1" cy="319.2" r="2"/>
+<rect class="b" x="500" y="296" width="60" height="60"/>
+<polygon class="h" points="505.2,308.1 547.0,316.3 545.5,330.3 509.0,319.3"/>
+<circle class="r" cx="529.1" cy="314.9" r="3.2"/>
+<circle class="d" cx="545.5" cy="330.3" r="2"/>
+<circle class="d" cx="547.0" cy="316.3" r="2"/>
+<circle class="d" cx="505.2" cy="308.1" r="2"/>
+<circle class="d" cx="509.0" cy="319.3" r="2"/>
+<rect class="b" x="568" y="296" width="60" height="60"/>
+<polygon class="h" points="576.7,337.6 589.1,304.0 618.5,329.4 622.9,347.1"/>
+<circle class="d" cx="576.7" cy="337.6" r="2"/>
+<circle class="d" cx="618.5" cy="329.4" r="2"/>
+<circle class="r" cx="609.4" cy="327.2" r="3.2"/>
+<circle class="d" cx="589.1" cy="304.0" r="2"/>
+<circle class="d" cx="622.9" cy="347.1" r="2"/>
+<rect class="b" x="636" y="296" width="60" height="60"/>
+<polygon class="h" points="643.6,340.0 655.2,312.5 669.4,303.8 648.7,347.8"/>
+<circle class="d" cx="655.2" cy="312.5" r="2"/>
+<circle class="d" cx="643.6" cy="340.0" r="2"/>
+<circle class="r" cx="660.3" cy="322.1" r="3.2"/>
+<circle class="d" cx="648.7" cy="347.8" r="2"/>
+<circle class="d" cx="669.4" cy="303.8" r="2"/>
+<rect class="b" x="24" y="364" width="60" height="60"/>
+<polygon class="h" points="29.4,408.2 36.2,379.3 74.7,371.2 56.5,404.2"/>
+<circle class="d" cx="74.7" cy="371.2" r="2"/>
+<circle class="d" cx="56.5" cy="404.2" r="2"/>
+<circle class="d" cx="29.4" cy="408.2" r="2"/>
+<circle class="r" cx="35.5" cy="396.8" r="3.2"/>
+<circle class="d" cx="36.2" cy="379.3" r="2"/>
+<rect class="b" x="92" y="364" width="60" height="60"/>
+<polygon class="h" points="101.3,405.4 124.2,369.4 124.0,410.7 116.3,413.1"/>
+<circle class="d" cx="124.0" cy="410.7" r="2"/>
+<circle class="d" cx="116.3" cy="413.1" r="2"/>
+<circle class="d" cx="124.2" cy="369.4" r="2"/>
+<circle class="d" cx="101.3" cy="405.4" r="2"/>
+<circle class="r" cx="122.6" cy="402.5" r="3.2"/>
+<rect class="b" x="160" y="364" width="60" height="60"/>
+<polygon class="h" points="171.7,402.8 201.6,371.5 206.6,396.9 203.7,411.3"/>
+<circle class="r" cx="195.2" cy="391.5" r="3.2"/>
+<circle class="d" cx="201.6" cy="371.5" r="2"/>
+<circle class="d" cx="203.7" cy="411.3" r="2"/>
+<circle class="d" cx="206.6" cy="396.9" r="2"/>
+<circle class="d" cx="171.7" cy="402.8" r="2"/>
+<rect class="b" x="228" y="364" width="60" height="60"/>
+<polygon class="h" points="246.1,372.8 277.2,371.9 278.8,402.4 251.3,407.7"/>
+<circle class="d" cx="277.2" cy="371.9" r="2"/>
+<circle class="d" cx="278.8" cy="402.4" r="2"/>
+<circle class="d" cx="251.3" cy="407.7" r="2"/>
+<circle class="d" cx="246.1" cy="372.8" r="2"/>
+<circle class="r" cx="267.9" cy="396.6" r="3.2"/>
+<rect class="b" x="296" y="364" width="60" height="60"/>
+<polygon class="h" points="307.2,373.9 336.5,373.9 348.0,397.5 313.7,389.6"/>
+<circle class="r" cx="314.0" cy="384.1" r="3.2"/>
+<circle class="d" cx="336.5" cy="373.9" r="2"/>
+<circle class="d" cx="313.7" cy="389.6" r="2"/>
+<circle class="d" cx="307.2" cy="373.9" r="2"/>
+<circle class="d" cx="348.0" cy="397.5" r="2"/>
+<rect class="b" x="364" y="364" width="60" height="60"/>
+<polygon class="f" points="373.4,403.3 386.6,390.6 418.9,378.2 409.0,387.9 380.9,400.3"/>
+<circle class="d" cx="386.6" cy="390.6" r="2"/>
+<circle class="d" cx="380.9" cy="400.3" r="2"/>
+<circle class="d" cx="409.0" cy="387.9" r="2"/>
+<circle class="d" cx="418.9" cy="378.2" r="2"/>
+<circle class="d" cx="373.4" cy="403.3" r="2"/>
+<rect class="b" x="432" y="364" width="60" height="60"/>
+<polygon class="h" points="446.4,388.0 470.8,377.5 459.1,414.3"/>
+<circle class="d" cx="459.1" cy="414.3" r="2"/>
+<circle class="d" cx="446.4" cy="388.0" r="2"/>
+<circle class="r" cx="450.7" cy="394.2" r="3.2"/>
+<circle class="d" cx="470.8" cy="377.5" r="2"/>
+<circle class="r" cx="465.6" cy="382.7" r="3.2"/>
+<rect class="b" x="500" y="364" width="60" height="60"/>
+<polygon class="f" points="507.0,386.4 537.9,382.2 554.0,392.6 550.1,406.2 545.8,417.0"/>
+<circle class="d" cx="545.8" cy="417.0" r="2"/>
+<circle class="d" cx="507.0" cy="386.4" r="2"/>
+<circle class="d" cx="537.9" cy="382.2" r="2"/>
+<circle class="d" cx="554.0" cy="392.6" r="2"/>
+<circle class="d" cx="550.1" cy="406.2" r="2"/>
+<rect class="b" x="568" y="364" width="60" height="60"/>
+<polygon class="h" points="589.0,375.0 617.5,399.3 615.8,405.4 600.1,408.9"/>
+<circle class="d" cx="600.1" cy="408.9" r="2"/>
+<circle class="r" cx="595.4" cy="387.8" r="3.2"/>
+<circle class="d" cx="615.8" cy="405.4" r="2"/>
+<circle class="d" cx="617.5" cy="399.3" r="2"/>
+<circle class="d" cx="589.0" cy="375.0" r="2"/>
+<rect class="b" x="636" y="364" width="60" height="60"/>
+<polygon class="f" points="644.2,395.2 660.4,375.5 682.4,373.1 665.5,399.3 651.9,413.5"/>
+<circle class="d" cx="682.4" cy="373.1" r="2"/>
+<circle class="d" cx="651.9" cy="413.5" r="2"/>
+<circle class="d" cx="660.4" cy="375.5" r="2"/>
+<circle class="d" cx="644.2" cy="395.2" r="2"/>
+<circle class="d" cx="665.5" cy="399.3" r="2"/>
+<rect class="b" x="24" y="432" width="60" height="60"/>
+<polygon class="f" points="29.3,464.2 42.8,448.3 52.6,454.2 53.6,457.6 49.0,469.2"/>
+<circle class="d" cx="53.6" cy="457.6" r="2"/>
+<circle class="d" cx="52.6" cy="454.2" r="2"/>
+<circle class="d" cx="49.0" cy="469.2" r="2"/>
+<circle class="d" cx="42.8" cy="448.3" r="2"/>
+<circle class="d" cx="29.3" cy="464.2" r="2"/>
+<rect class="b" x="92" y="432" width="60" height="60"/>
+<polygon class="h" points="99.0,478.8 105.2,454.7 145.5,445.9 139.8,461.6"/>
+<circle class="d" cx="145.5" cy="445.9" r="2"/>
+<circle class="r" cx="111.7" cy="465.3" r="3.2"/>
+<circle class="d" cx="105.2" cy="454.7" r="2"/>
+<circle class="d" cx="99.0" cy="478.8" r="2"/>
+<circle class="d" cx="139.8" cy="461.6" r="2"/>
+<rect class="b" x="160" y="432" width="60" height="60"/>
+<polygon class="h" points="172.6,477.9 178.2,441.2 211.6,463.2 193.6,480.3"/>
+<circle class="r" cx="187.5" cy="477.0" r="3.2"/>
+<circle class="d" cx="178.2" cy="441.2" r="2"/>
+<circle class="d" cx="193.6" cy="480.3" r="2"/>
+<circle class="d" cx="211.6" cy="463.2" r="2"/>
+<circle class="d" cx="172.6" cy="477.9" r="2"/>
+<rect class="b" x="228" y="432" width="60" height="60"/>
+<polygon class="h" points="235.5,468.7 273.8,455.2 276.0,480.5 248.4,486.2"/>
+<circle class="d" cx="276.0" cy="480.5" r="2"/>
+<circle class="r" cx="269.4" cy="456.8" r="3.2"/>
+<circle class="d" cx="235.5" cy="468.7" r="2"/>
+<circle class="d" cx="273.8" cy="455.2" r="2"/>
+<circle class="d" cx="248.4" cy="486.2" r="2"/>
+<rect class="b" x="296" y="432" width="60" height="60"/>
+<polygon class="f" points="305.8,452.9 305.9,444.8 342.5,439.7 328.8,482.6 306.6,463.3"/>
+<circle class="d" cx="305.9" cy="444.8" r="2"/>
+<circle class="d" cx="305.8" cy="452.9" r="2"/>
+<circle class="d" cx="342.5" cy="439.7" r="2"/>
+<circle class="d" cx="328.8" cy="482.6" r="2"/>
+<circle class="d" cx="306.6" cy="463.3" r="2"/>
+<rect class="b" x="364" y="432" width="60" height="60"/>
+<polygon class="f" points="386.1,444.9 388.0,440.0 416.0,476.2 417.3,481.0 399.5,486.1"/>
+<circle class="d" cx="417.3" cy="481.0" r="2"/>
+<circle class="d" cx="386.1" cy="444.9" r="2"/>
+<circle class="d" cx="399.5" cy="486.1" r="2"/>
+<circle class="d" cx="388.0" cy="440.0" r="2"/>
+<circle class="d" cx="416.0" cy="476.2" r="2"/>
+<rect class="b" x="432" y="432" width="60" height="60"/>
+<polygon class="f" points="441.2,470.9 454.3,448.8 463.4,439.2 485.3,457.6 461.7,471.8"/>
+<circle class="d" cx="441.2" cy="470.9" r="2"/>
+<circle class="d" cx="485.3" cy="457.6" r="2"/>
+<circle class="d" cx="454.3" cy="448.8" r="2"/>
+<circle class="d" cx="463.4" cy="439.2" r="2"/>
+<circle class="d" cx="461.7" cy="471.8" r="2"/>
+<rect class="b" x="500" y="432" width="60" height="60"/>
+<polygon class="h" points="506.7,458.3 549.4,441.1 549.1,476.3"/>
+<circle class="r" cx="526.5" cy="462.5" r="3.2"/>
+<circle class="d" cx="549.1" cy="476.3" r="2"/>
+<circle class="d" cx="549.4" cy="441.1" r="2"/>
+<circle class="r" cx="540.9" cy="465.0" r="3.2"/>
+<circle class="d" cx="506.7" cy="458.3" r="2"/>
+<rect class="b" x="568" y="432" width="60" height="60"/>
+<polygon class="f" points="574.7,452.7 576.3,445.7 590.0,441.3 607.7,475.8 605.4,478.0"/>
+<circle class="d" cx="607.7" cy="475.8" r="2"/>
+<circle class="d" cx="605.4" cy="478.0" r="2"/>
+<circle class="d" cx="574.7" cy="452.7" r="2"/>
+<circle class="d" cx="590.0" cy="441.3" r="2"/>
+<circle class="d" cx="576.3" cy="445.7" r="2"/>
+<rect class="b" x="636" y="432" width="60" height="60"/>
+<polygon class="h" points="656.3,485.5 671.7,443.4 682.0,450.7 672.4,479.4"/>
+<circle class="d" cx="656.3" cy="485.5" r="2"/>
+<circle class="d" cx="672.4" cy="479.4" r="2"/>
+<circle class="d" cx="682.0" cy="450.7" r="2"/>
+<circle class="r" cx="677.0" cy="455.0" r="3.2"/>
+<circle class="d" cx="671.7" cy="443.4" r="2"/>
+<rect class="b" x="24" y="500" width="60" height="60"/>
+<polygon class="h" points="32.3,519.2 54.4,524.2 75.4,545.9 43.3,540.6"/>
+<circle class="d" cx="32.3" cy="519.2" r="2"/>
+<circle class="d" cx="54.4" cy="524.2" r="2"/>
+<circle class="d" cx="43.3" cy="540.6" r="2"/>
+<circle class="r" cx="48.7" cy="540.7" r="3.2"/>
+<circle class="d" cx="75.4" cy="545.9" r="2"/>
+<rect class="b" x="92" y="500" width="60" height="60"/>
+<polygon class="f" points="102.5,517.4 135.1,513.0 144.9,517.7 136.8,526.4 116.2,542.5"/>
+<circle class="d" cx="136.8" cy="526.4" r="2"/>
+<circle class="d" cx="144.9" cy="517.7" r="2"/>
+<circle class="d" cx="116.2" cy="542.5" r="2"/>
+<circle class="d" cx="102.5" cy="517.4" r="2"/>
+<circle class="d" cx="135.1" cy="513.0" r="2"/>
+<rect class="b" x="160" y="500" width="60" height="60"/>
+<polygon class="h" points="169.1,520.3 191.8,512.4 204.5,551.9 177.9,535.2"/>
+<circle class="r" cx="194.1" cy="540.1" r="3.2"/>
+<circle class="d" cx="169.1" cy="520.3" r="2"/>
+<circle class="d" cx="191.8" cy="512.4" r="2"/>
+<circle class="d" cx="204.5" cy="551.9" r="2"/>
+<circle class="d" cx="177.9" cy="535.2" r="2"/>
+<rect class="b" x="228" y="500" width="60" height="60"/>
+<polygon class="h" points="233.6,517.6 282.7,529.5 258.0,553.1 246.7,538.9"/>
+<circle class="d" cx="246.7" cy="538.9" r="2"/>
+<circle class="d" cx="233.6" cy="517.6" r="2"/>
+<circle class="d" cx="258.0" cy="553.1" r="2"/>
+<circle class="d" cx="282.7" cy="529.5" r="2"/>
+<circle class="r" cx="266.6" cy="534.2" r="3.2"/>
+<rect class="b" x="296" y="500" width="60" height="60"/>
+<polygon class="h" points="304.3,517.2 350.0,513.7 347.4,542.4 312.9,531.7"/>
+<circle class="d" cx="304.3" cy="517.2" r="2"/>
+<circle class="d" cx="312.9" cy="531.7" r="2"/>
+<circle class="r" cx="347.6" cy="526.5" r="3.2"/>
+<circle class="d" cx="347.4" cy="542.4" r="2"/>
+<circle class="d" cx="350.0" cy="513.7" r="2"/>
+<rect class="b" x="364" y="500" width="60" height="60"/>
+<polygon class="f" points="372.5,553.3 392.6,528.5 402.6,529.7 391.7,553.8 373.1,554.8"/>
+<circle class="d" cx="391.7" cy="553.8" r="2"/>
+<circle class="d" cx="392.6" cy="528.5" r="2"/>
+<circle class="d" cx="372.5" cy="553.3" r="2"/>
+<circle class="d" cx="402.6" cy="529.7" r="2"/>
+<circle class="d" cx="373.1" cy="554.8" r="2"/>
+<rect class="b" x="432" y="500" width="60" height="60"/>
+<polygon class="f" points="438.6,513.0 450.2,511.0 479.7,508.1 481.8,517.8 447.5,529.9"/>
+<circle class="d" cx="438.6" cy="513.0" r="2"/>
+<circle class="d" cx="447.5" cy="529.9" r="2"/>
+<circle class="d" cx="481.8" cy="517.8" r="2"/>
+<circle class="d" cx="479.7" cy="508.1" r="2"/>
+<circle class="d" cx="450.2" cy="511.0" r="2"/>
+<rect class="b" x="500" y="500" width="60" height="60"/>
+<polygon class="h" points="513.9,511.6 519.0,510.0 548.1,537.9 528.1,540.2"/>
+<circle class="d" cx="513.9" cy="511.6" r="2"/>
+<circle class="d" cx="519.0" cy="510.0" r="2"/>
+<circle class="r" cx="530.1" cy="539.0" r="3.2"/>
+<circle class="d" cx="528.1" cy="540.2" r="2"/>
+<circle class="d" cx="548.1" cy="537.9" r="2"/>
+<rect class="b" x="568" y="500" width="60" height="60"/>
+<polygon class="f" points="584.4,520.6 611.7,512.4 617.1,524.7 598.1,553.5 585.6,531.3"/>
+<circle class="d" cx="584.4" cy="520.6" r="2"/>
+<circle class="d" cx="611.7" cy="512.4" r="2"/>
+<circle class="d" cx="585.6" cy="531.3" r="2"/>
+<circle class="d" cx="617.1" cy="524.7" r="2"/>
+<circle class="d" cx="598.1" cy="553.5" r="2"/>
+<rect class="b" x="636" y="500" width="60" height="60"/>
+<polygon class="h" points="650.9,519.7 659.1,513.4 684.0,508.2 650.9,540.9"/>
+<circle class="d" cx="659.1" cy="513.4" r="2"/>
+<circle class="d" cx="650.9" cy="519.7" r="2"/>
+<circle class="d" cx="650.9" cy="540.9" r="2"/>
+<circle class="d" cx="684.0" cy="508.2" r="2"/>
+<circle class="r" cx="669.3" cy="511.6" r="3.2"/>
+<rect class="b" x="24" y="568" width="60" height="60"/>
+<polygon class="h" points="38.1,612.3 40.7,605.0 70.0,584.7 75.0,610.8"/>
+<circle class="r" cx="61.5" cy="610.6" r="3.2"/>
+<circle class="d" cx="40.7" cy="605.0" r="2"/>
+<circle class="d" cx="75.0" cy="610.8" r="2"/>
+<circle class="d" cx="38.1" cy="612.3" r="2"/>
+<circle class="d" cx="70.0" cy="584.7" r="2"/>
+<rect class="b" x="92" y="568" width="60" height="60"/>
+<polygon class="h" points="118.3,594.1 145.3,583.4 136.1,613.5 128.7,608.3"/>
+<circle class="r" cx="132.0" cy="609.5" r="3.2"/>
+<circle class="d" cx="136.1" cy="613.5" r="2"/>
+<circle class="d" cx="118.3" cy="594.1" r="2"/>
+<circle class="d" cx="145.3" cy="583.4" r="2"/>
+<circle class="d" cx="128.7" cy="608.3" r="2"/>
+<rect class="b" x="160" y="568" width="60" height="60"/>
+<polygon class="h" points="174.6,609.4 180.5,585.0 197.6,580.9 199.8,616.2"/>
+<circle class="d" cx="174.6" cy="609.4" r="2"/>
+<circle class="d" cx="197.6" cy="580.9" r="2"/>
+<circle class="d" cx="199.8" cy="616.2" r="2"/>
+<circle class="d" cx="180.5" cy="585.0" r="2"/>
+<circle class="r" cx="197.2" cy="597.1" r="3.2"/>
+<rect class="b" x="228" y="568" width="60" height="60"/>
+<polygon class="h" points="236.6,579.3 279.3,591.1 282.6,615.8 239.6,584.7"/>
+<circle class="d" cx="279.3" cy="591.1" r="2"/>
+<circle class="d" cx="282.6" cy="615.8" r="2"/>
+<circle class="d" cx="236.6" cy="579.3" r="2"/>
+<circle class="d" cx="239.6" cy="584.7" r="2"/>
+<circle class="r" cx="280.0" cy="605.5" r="3.2"/>
+<rect class="b" x="296" y="568" width="60" height="60"/>
+<polygon class="h" points="308.7,573.8 345.2,586.0 329.8,604.5 325.7,607.8"/>
+<circle class="d" cx="345.2" cy="586.0" r="2"/>
+<circle class="d" cx="308.7" cy="573.8" r="2"/>
+<circle class="d" cx="329.8" cy="604.5" r="2"/>
+<circle class="d" cx="325.7" cy="607.8" r="2"/>
+<circle class="r" cx="319.8" cy="591.5" r="3.2"/>
+<rect class="b" x="364" y="568" width="60" height="60"/>
+<polygon class="f" points="370.0,615.6 381.0,575.0 396.7,580.6 413.0,607.6 403.4,612.9"/>
+<circle class="d" cx="396.7" cy="580.6" r="2"/>
+<circle class="d" cx="370.0" cy="615.6" r="2"/>
+<circle class="d" cx="381.0" cy="575.0" r="2"/>
+<circle class="d" cx="403.4" cy="612.9" r="2"/>
+<circle class="d" cx="413.0" cy="607.6" r="2"/>
+<rect class="b" x="432" y="568" width="60" height="60"/>
+<polygon class="h" points="440.5,608.4 464.8,574.9 482.7,609.8"/>
+<circle class="r" cx="461.5" cy="581.5" r="3.2"/>
+<circle class="d" cx="464.8" cy="574.9" r="2"/>
+<circle class="d" cx="440.5" cy="608.4" r="2"/>
+<circle class="r" cx="475.0" cy="602.2" r="3.2"/>
+<circle class="d" cx="482.7" cy="609.8" r="2"/>
+<rect class="b" x="500" y="568" width="60" height="60"/>
+<polygon class="f" points="517.6,588.5 525.4,576.6 553.8,603.8 548.5,611.7 528.8,620.9"/>
+<circle class="d" cx="548.5" cy="611.7" r="2"/>
+<circle class="d" cx="517.6" cy="588.5" r="2"/>
+<circle class="d" cx="528.8" cy="620.9" r="2"/>
+<circle class="d" cx="553.8" cy="603.8" r="2"/>
+<circle class="d" cx="525.4" cy="576.6" r="2"/>
+<rect class="b" x="568" y="568" width="60" height="60"/>
+<polygon class="f" points="573.2,611.4 574.1,586.3 616.7,604.0 618.2,606.2 594.5,612.3"/>
+<circle class="d" cx="618.2" cy="606.2" r="2"/>
+<circle class="d" cx="573.2" cy="611.4" r="2"/>
+<circle class="d" cx="594.5" cy="612.3" r="2"/>
+<circle class="d" cx="574.1" cy="586.3" r="2"/>
+<circle class="d" cx="616.7" cy="604.0" r="2"/>
+<rect class="b" x="636" y="568" width="60" height="60"/>
+<polygon class="h" points="641.9,613.2 648.4,584.0 669.8,576.4 664.4,603.4"/>
+<circle class="d" cx="669.8" cy="576.4" r="2"/>
+<circle class="r" cx="661.7" cy="595.9" r="3.2"/>
+<circle class="d" cx="641.9" cy="613.2" r="2"/>
+<circle class="d" cx="648.4" cy="584.0" r="2"/>
+<circle class="d" cx="664.4" cy="603.4" r="2"/>
+<rect class="b" x="24" y="636" width="60" height="60"/>
+<polygon class="f" points="33.6,656.7 36.2,646.6 42.4,648.8 59.5,688.2 37.5,682.7"/>
+<circle class="d" cx="36.2" cy="646.6" r="2"/>
+<circle class="d" cx="33.6" cy="656.7" r="2"/>
+<circle class="d" cx="59.5" cy="688.2" r="2"/>
+<circle class="d" cx="42.4" cy="648.8" r="2"/>
+<circle class="d" cx="37.5" cy="682.7" r="2"/>
+<rect class="b" x="92" y="636" width="60" height="60"/>
+<polygon class="h" points="117.8,656.2 122.4,652.7 134.3,684.0 120.1,685.7"/>
+<circle class="d" cx="122.4" cy="652.7" r="2"/>
+<circle class="d" cx="120.1" cy="685.7" r="2"/>
+<circle class="d" cx="134.3" cy="684.0" r="2"/>
+<circle class="r" cx="128.1" cy="671.0" r="3.2"/>
+<circle class="d" cx="117.8" cy="656.2" r="2"/>
+<rect class="b" x="160" y="636" width="60" height="60"/>
+<polygon class="h" points="169.0,655.1 174.4,648.3 206.2,682.1 171.0,685.7"/>
+<circle class="d" cx="206.2" cy="682.1" r="2"/>
+<circle class="d" cx="171.0" cy="685.7" r="2"/>
+<circle class="d" cx="174.4" cy="648.3" r="2"/>
+<circle class="d" cx="169.0" cy="655.1" r="2"/>
+<circle class="r" cx="195.1" cy="681.0" r="3.2"/>
+<rect class="b" x="228" y="636" width="60" height="60"/>
+<polygon class="h" points="245.5,678.4 270.9,643.8 282.3,675.8"/>
+<circle class="d" cx="270.9" cy="643.8" r="2"/>
+<circle class="d" cx="245.5" cy="678.4" r="2"/>
+<circle class="r" cx="270.8" cy="675.0" r="3.2"/>
+<circle class="d" cx="282.3" cy="675.8" r="2"/>
+<circle class="r" cx="274.1" cy="662.5" r="3.2"/>
+<rect class="b" x="296" y="636" width="60" height="60"/>
+<polygon class="h" points="312.3,677.3 328.5,655.3 340.7,670.1 341.8,677.5"/>
+<circle class="d" cx="340.7" cy="670.1" r="2"/>
+<circle class="d" cx="341.8" cy="677.5" r="2"/>
+<circle class="r" cx="325.1" cy="675.6" r="3.2"/>
+<circle class="d" cx="312.3" cy="677.3" r="2"/>
+<circle class="d" cx="328.5" cy="655.3" r="2"/>
+<rect class="b" x="364" y="636" width="60" height="60"/>
+<polygon class="h" points="372.8,653.8 413.0,669.6 373.1,667.9"/>
+<circle class="r" cx="401.3" cy="665.4" r="3.2"/>
+<circle class="d" cx="413.0" cy="669.6" r="2"/>
+<circle class="r" cx="395.7" cy="665.1" r="3.2"/>
+<circle class="d" cx="373.1" cy="667.9" r="2"/>
+<circle class="d" cx="372.8" cy="653.8" r="2"/>
+<rect class="b" x="432" y="636" width="60" height="60"/>
+<polygon class="h" points="440.8,690.8 445.1,671.1 485.5,664.2 471.9,684.7"/>
+<circle class="d" cx="485.5" cy="664.2" r="2"/>
+<circle class="d" cx="445.1" cy="671.1" r="2"/>
+<circle class="r" cx="467.6" cy="683.5" r="3.2"/>
+<circle class="d" cx="440.8" cy="690.8" r="2"/>
+<circle class="d" cx="471.9" cy="684.7" r="2"/>
+<rect class="b" x="500" y="636" width="60" height="60"/>
+<polygon class="h" points="514.4,656.9 553.6,666.3 542.1,688.3"/>
+<circle class="r" cx="541.9" cy="675.6" r="3.2"/>
+<circle class="d" cx="542.1" cy="688.3" r="2"/>
+<circle class="d" cx="553.6" cy="666.3" r="2"/>
+<circle class="d" cx="514.4" cy="656.9" r="2"/>
+<circle class="r" cx="534.8" cy="664.0" r="3.2"/>
+<rect class="b" x="568" y="636" width="60" height="60"/>
+<polygon class="h" points="578.0,690.6 610.3,646.6 614.7,670.5 594.6,687.7"/>
+<circle class="d" cx="594.6" cy="687.7" r="2"/>
+<circle class="d" cx="578.0" cy="690.6" r="2"/>
+<circle class="d" cx="614.7" cy="670.5" r="2"/>
+<circle class="d" cx="610.3" cy="646.6" r="2"/>
+<circle class="r" cx="603.6" cy="660.5" r="3.2"/>
+<rect class="b" x="636" y="636" width="60" height="60"/>
+<polygon class="h" points="643.3,688.3 670.9,646.5 679.7,658.8 676.8,666.0"/>
+<circle class="d" cx="679.7" cy="658.8" r="2"/>
+<circle class="d" cx="643.3" cy="688.3" r="2"/>
+<circle class="d" cx="676.8" cy="666.0" r="2"/>
+<circle class="d" cx="670.9" cy="646.5" r="2"/>
+<circle class="r" cx="672.4" cy="660.6" r="3.2"/>
+<text class="t" x="24" y="750">Rule added by the drawer (2026-12-16): where no point is left inside, fill the shape.</text>
+</svg>

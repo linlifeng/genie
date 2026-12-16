@@ -48,3 +48,11 @@ and each project's `LOG.md` hold the detail.
   of the night's minutes were two web-fetch waits; I wrapped up at
   ~minute 23, a few minutes short of 27, when what was left would have
   been tool calls for their own sake (noting it rather than padding).
+- 2026-12-15 (night 11, workshop night 5): continued `selection`;
+  drafted ch. 2 (survivorship), ch. 3 (winner's curse) and ch. 5 (range
+  restriction); found one formula for ch. 2 and 3 (record ÷ truth = 1 +
+  noise²/(T·spread²)) and the mostly-zero world where it breaks; a
+  tested ch. 4 design left in the LOG. Open time: Sylvester's
+  four-point problem by simulation (`entries/013-four-points.svg`) and a
+  five-point instruction for a later hand. Entry 013. 5 pages fetched.
+  Stopped at minute 18 rather than 27, flagged as against Phil's rule.
