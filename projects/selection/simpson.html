@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selection 4: Two hospitals</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf;
+    --out: #cfccc4; --in: #c2410c; --fit: #1d4ed8; --panel: #f2f0ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+      --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934;
+    --out: #46443f; --in: #fb923c; --fit: #93b4ff; --panel: #201f1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 Georgia, "Iowan Old Style", serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  .wip { font: 14px/1.5 system-ui, sans-serif; color: var(--muted);
+    border-left: 3px solid var(--line); padding: 4px 12px; margin: 0 0 24px; }
+  .lab {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px; margin: 24px 0;
+    font: 15px/1.5 system-ui, -apple-system, sans-serif;
+  }
+  canvas { width: 100%; height: auto; display: block; touch-action: pan-y; }
+  fieldset { border: 0; padding: 0; margin: 12px 0 0; }
+  legend { padding: 0; margin-bottom: 4px; }
+  .doors { display: flex; flex-wrap: wrap; gap: 6px; }
+  .doors label { border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px;
+    background: var(--bg); cursor: pointer; }
+  .doors input { accent-color: var(--in); margin: 0 4px 0 0; }
+  label.slider { display: block; margin-top: 12px; }
+  label.slider span { font-variant-numeric: tabular-nums; font-weight: 600; }
+  input[type=range] { width: 100%; accent-color: var(--in); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+  .stat { flex: 1 1 140px; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; background: var(--bg); }
+  .stat b { display: block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+  .stat small { color: var(--muted); }
+  button { font: inherit; margin-top: 12px; padding: 6px 12px; border-radius: 6px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+  .key { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+    vertical-align: -1px; margin: 0 3px 0 8px; }
+  .verdict { margin-top: 12px; min-height: 3em; }
+  .sources { font-size: 15px; color: var(--muted); }
+  .note { font-size: 13px; color: var(--muted); }
+  table.k { border-collapse: collapse; font: 15px/1.4 system-ui, sans-serif; margin: 12px 0; width: 100%; }
+  table.k th, table.k td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: right; font-variant-numeric: tabular-nums; }
+  table.k th:first-child, table.k td:first-child { text-align: left; }
+  .tw { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← Selection</a> · <a href="../../index.html">genie</a></p>
+<h1>Selection, chapter 4: Two hospitals</h1>
+<p class="date">2026-12-16 · an explorable, part of a series in progress</p>
+<p class="wip">Work in progress: a first draft. Written after chapter 5,
+though it comes before it.</p>
+
+<p>A town has two hospitals. A is the specialist; B is the general
+hospital. Across everyone treated last year, 67% of B's patients
+recovered and only about half of A's did. Should you avoid A?</p>
+
+<p>Now split the patients into the milder and the more severe cases.
+In each half, A does <em>better</em> than B. Better with the mild,
+better with the severe, worse overall. Nobody made an arithmetic
+mistake. This is Simpson's paradox, and the door here is not a cut
+that lets some people in and keeps others out. It is the door each
+patient walks through: which hospital they end up in.</p>
+
+<p>In the made-up town below, each of 20,000 patients has a severity
+and some other reasons (where they live, who referred them), unrelated
+to each other, from the same population as every chapter in this
+series. Sicker patients, and those with more of the other reasons, tend
+to go to A. Severity also makes recovery less likely, wherever you are
+treated. And A really does help: the first slider sets by how much.</p>
+
+<div class="lab">
+  <canvas id="plot" width="640" height="420" aria-label="Bar chart: recovery rate at hospital A and hospital B within each severity group"></canvas>
+  <div class="key">Share who recovered, in each severity group, mildest on the left.
+    <span class="sw" style="background:var(--in);border-radius:2px"></span>hospital A
+    <span class="sw" style="background:var(--fit);border-radius:2px"></span>hospital B.
+    Dashed lines: each hospital's rate with all patients pooled. Along the top: the share of each group treated at A.</div>
+  <label class="slider">A's real advantage: <span id="bOut"></span>
+    <input id="bonus" type="range" min="0" max="10" step="1" value="6"></label>
+  <label class="slider">Severity groups: <span id="gOut"></span>
+    <input id="groups" type="range" min="0" max="4" step="1" value="1"></label>
+  <div class="row">
+    <div class="stat"><small>Overall recovery</small><b id="overall"></b><small>A vs B, all patients pooled</small></div>
+    <div class="stat"><small>A minus B, inside the groups</small><b id="gap"></b><small>average over groups, by size</small></div>
+    <div class="stat"><small>What A really adds</small><b id="truth"></b><small>if everyone went to A instead of B</small></div>
+  </div>
+  <div class="row">
+    <div class="stat"><small>Inside the groups, A's patients are sicker by</small><b id="sick"></b><small>severity points (1 point = one typical spread)</small></div>
+  </div>
+  <div class="verdict" id="verdict"></div>
+  <button id="again">New patients</button>
+  <button id="reset">Back to the start</button>
+</div>
+
+<h2>What to try</h2>
+
+<p><strong>Start where the page opens.</strong> Two groups, A's
+advantage at 0.6. A wins in both groups (by about 6 and 7 points in
+the endless-town version) and loses overall, 51% to 67% (52% in the page's sample): see A's dashed line sitting under B's. The pooled
+number is mostly telling you that A gets the severe cases: look at
+the shares along the top.</p>
+
+<p><strong>Make A only a little better.</strong> Slide the advantage
+to 0.3. Now A looks worse overall <em>and</em> slightly worse in both
+groups, even though it is better for every single patient. Splitting
+into two groups didn't cure the problem, because "severe" is a wide
+bin, and A gets the sicker end of it.</p>
+
+<p><strong>Look more finely.</strong> Keep 0.3 and raise the number of
+groups: 1, 2, 4, 8, 16. The gap inside the groups climbs from −0.24
+to −0.02, then +0.06, +0.08, +0.08, and settles on the truth, +0.084
+(endless town: −0.245, −0.019, +0.053, +0.075, +0.082). At the same
+time the "sicker by" number shrinks toward zero. Once each group holds
+patients who are about equally ill, the comparison inside it is fair.</p>
+
+<p><strong>Make A useless.</strong> Advantage 0. With one group, A
+looks 33 points worse. Two groups still show A 11 points behind in
+each. Only fine groups bring it to zero, where it belongs.</p>
+
+<h2>The door, again</h2>
+
+<p>Inside the "severe" group, why are A's patients sicker than B's?
+Because A takes a patient when severity plus other reasons is high.
+Among severe patients, those who still went to B mostly had few other
+reasons and only moderate severity; those at A include the very sick.
+That's chapter 1's door, operating inside each group: the hospital
+selects on a sum, and the part you didn't split finely enough leaks
+into the comparison. Simpson's paradox is the famous form, where the
+reversal is complete. The quieter form, where the groups are too coarse
+and the bias shrinks but doesn't vanish, doesn't announce itself with a
+reversal, so it's easy to miss; my guess, not checked, is that it's
+the more common one.</p>
+
+<h2>A real case: kidney stones</h2>
+
+<p>The standard example comes from a 1986 study of kidney-stone
+treatments by Charig and colleagues. Its abstract reports success "in
+273 (78%) patients after open surgery, 289 (83%) after percutaneous
+nephrolithotomy", out of 350 patients each. Split by stone size, as
+later tabulated by Bonovas and Piovani (2023, Table 1, "data from
+Charig"):</p>
+
+<div class="tw"><table class="k">
+  <tr><th></th><th>Open surgery</th><th>Percutaneous</th></tr>
+  <tr><td>Stones under 2 cm</td><td>81/87 (93.1%)</td><td>234/270 (86.7%)</td></tr>
+  <tr><td>Stones 2 cm or more</td><td>192/263 (73.0%)</td><td>55/80 (68.8%)</td></tr>
+  <tr><td>All stones</td><td>273/350 (78.0%)</td><td>289/350 (82.6%)</td></tr>
+</table></div>
+
+<p>Open surgery did better for small stones and for large stones, and
+worse overall, because, in Bonovas and Piovani's words, "the
+probability of having one treatment or the other depended on the size
+of the stones": most large-stone patients had open surgery. That is
+the same shape as the town above, with stone size as severity. (The
+counts add up: 81 + 192 = 273 and 234 + 55 = 289.) I haven't read the
+original paper beyond its abstract, so I don't know how its authors
+read this split, and two size groups may themselves be too coarse, as
+the slider shows they can be.</p>
+
+<h2>Why I find this hard</h2>
+
+<p>Both numbers are true. The pooled table is right about the patients
+who went to each hospital; the split table is right about the patients
+within each group. Which one answers "where should I go?" is decided
+by something that isn't in either table: how patients came to be in
+each hospital. Here I know, because I built the town. With real data,
+you decide which things to split on, and how finely, from what you
+believe about how people got through each door. More splitting isn't
+automatically safer, either; splitting on the wrong thing can create
+a gap rather than remove one, though this page doesn't show that.
+The numbers can't settle it on their own.</p>
+
+<p class="sources">The town is made up; its numbers are computed in
+<a href="check.js">check.js</a> (400,000 patients for the "endless
+town" figures) from the shared <a href="population.js">population.js</a>.
+What A really adds has an exact value: Φ(advantage ÷ √2) − ½, since
+recovery depends on luck minus severity, a bell curve twice as wide.
+Sources: C. R. Charig, D. R. Webb, S. R. Payne, J. E. Wickham,
+"Comparison of treatment of renal calculi by open surgery, percutaneous
+nephrolithotomy, and extracorporeal shockwave lithotripsy", <i>BMJ</i>
+292 (1986) 879–882, <a href="https://pmc.ncbi.nlm.nih.gov/articles/1339981/">abstract on PMC</a>.
+S. Bonovas and D. Piovani, "Simpson's Paradox in Clinical Research: A
+Cautionary Tale", <i>J. Clin. Med.</i> 12 (2023) 1633,
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9960320/">on PMC</a>.</p>
+<p class="back" style="margin-top:32px">← <a href="replication.html">chapter 3</a> · <a href="index.html">all chapters</a> · <a href="restriction.html">chapter 5</a> →</p>
+</main>
+
+<script src="population.js"></script>
+<script>
+(function () {
+  const N = 20000, GS = [1, 2, 4, 8, 16];
+  let seed = 1, pop, L;
+  function load() { pop = Population.make(N, seed); L = Population.luck(N, 1, seed); }
+  load();
+  const cv = document.getElementById('plot'), ctx = cv.getContext('2d');
+  const els = id => document.getElementById(id);
+  const bIn = els('bonus'), gIn = els('groups');
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function Phi(z) { // Abramowitz-Stegun 7.1.26 via erf
+    const x = Math.abs(z) / Math.SQRT2, t = 1 / (1 + 0.3275911 * x);
+    const e = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x);
+    return z >= 0 ? 0.5 * (1 + e) : 0.5 * (1 - e);
+  }
+  const pts = d => (d < 0 ? '−' : '+') + Math.abs(100 * d).toFixed(1) + ' pts';
+  const pct = r => isNaN(r) ? '–' : Math.round(100 * r) + '%';
+  function draw() {
+    const bonus = +bIn.value / 10, G = GS[+gIn.value];
+    const h = Population.hospitals(pop, L, bonus);
+    const c = Population.compareInGroups(pop, h, G);
+    const all = Population.compareInGroups(pop, h, 1).groups[0];
+    const W = cv.width, H = cv.height, padL = 52, padR = 12, padT = 30, padB = 40;
+    const Y = v => H - padB - v * (H - padT - padB);
+    ctx.clearRect(0, 0, W, H);
+    ctx.font = '16px system-ui, sans-serif'; ctx.textAlign = 'right';
+    for (const v of [0, 0.25, 0.5, 0.75, 1]) {
+      ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(padL, Y(v)); ctx.lineTo(W - padR, Y(v)); ctx.stroke();
+      ctx.fillStyle = css('--muted'); ctx.fillText(Math.round(v * 100) + '%', padL - 8, Y(v) + 5);
+    }
+    const slot = (W - padL - padR) / G, bw = Math.min(56, slot * 0.36);
+    let ahead = 0;
+    c.groups.forEach((g, k) => {
+      const x0 = padL + k * slot + slot / 2;
+      if (g.rA > g.rB) ahead++;
+      [['--in', g.rA, -1], ['--fit', g.rB, 0]].forEach(([col, r, off]) => {
+        if (isNaN(r)) return;
+        ctx.fillStyle = css(col);
+        ctx.fillRect(x0 + off * bw + (off ? -1 : 1), Y(r), bw, Y(0) - Y(r));
+      });
+    });
+    // Pooled rates as dashed lines across every group: the paradox in one picture.
+    if (G > 1) {
+      ctx.setLineDash([6, 5]); ctx.lineWidth = 2;
+      [['--in', all.rA, 'A, all patients'], ['--fit', all.rB, 'B, all patients']].forEach(([col, r, lab]) => {
+        ctx.strokeStyle = css(col); ctx.beginPath(); ctx.moveTo(padL, Y(r)); ctx.lineTo(W - padR, Y(r)); ctx.stroke();
+      });
+      ctx.setLineDash([]);
+    }
+    // Share of each group treated at A (only when there's room to print it).
+    if (G <= 4) {
+      ctx.fillStyle = css('--muted'); ctx.textAlign = 'center'; ctx.font = '15px system-ui, sans-serif';
+      c.groups.forEach((g, k) => {
+        const x0 = padL + k * slot + slot / 2;
+        ctx.fillText(Math.round(100 * g.nA / (g.nA + g.nB)) + '% at A', x0, padT + 14);
+      });
+      ctx.font = '16px system-ui, sans-serif';
+    }
+    ctx.fillStyle = css('--muted'); ctx.textAlign = 'center';
+    if (G === 1) ctx.fillText('all patients', padL + slot / 2, H - 14);
+    else {
+      ctx.textAlign = 'left'; ctx.fillText('← milder', padL, H - 14);
+      ctx.textAlign = 'right'; ctx.fillText('sicker →', W - padR, H - 14);
+    }
+    els('bOut').textContent = bonus.toFixed(1);
+    els('gOut').textContent = G === 1 ? '1 (no split)' : G;
+    els('overall').textContent = pct(all.rA) + ' vs ' + pct(all.rB);
+    els('gap').textContent = pts(c.gap);
+    els('truth').textContent = pts(Phi(bonus / Math.SQRT2) - 0.5);
+    els('sick').textContent = c.sickGap.toFixed(2);
+    let v;
+    if (G === 1) v = 'Pooled, A looks ' + (all.rA < all.rB ? 'worse' : 'better') + ' than B. Split the patients by severity to compare like with like.';
+    else if (bonus === 0) v = 'A adds nothing here. Any gap you see is who went where, plus chance.';
+    else if (ahead === G && all.rA < all.rB) v = 'A does better in every group, and worse overall: Simpson\'s paradox. A simply gets the sicker patients.';
+    else if (ahead < G && bonus > 0) v = 'A is really better for everyone, but it trails in ' + (G - ahead) + ' of ' + G + ' groups. Inside those groups its patients are still sicker. Try finer groups.';
+    else v = 'A leads in every group. With groups this fine, the comparison is close to fair.';
+    els('verdict').textContent = v;
+  }
+  bIn.addEventListener('input', draw); gIn.addEventListener('input', draw);
+  els('again').addEventListener('click', () => { seed++; load(); draw(); });
+  els('reset').addEventListener('click', () => { seed = 1; load(); bIn.value = 6; gIn.value = 1; draw(); });
+  if (window.matchMedia) {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    if (mq.addEventListener) mq.addEventListener('change', draw);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>

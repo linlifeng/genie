@@ -78,7 +78,40 @@
     }
     return { open, life, total, fundYearMean: fySum / fy };
   }
-  const api = { rng, normal, make, corr, topFraction, luck, survive };
+  // Added 2026-12-16 (chapter 4): two hospitals. a = how sick, b = other
+  // reasons. Hospital A (the specialist) takes a patient when a + b > 0.
+  // A patient recovers when -a + bonus*(at A) + luck > 0. L: one luck per
+  // person (luck(n, 1, seed)). Shared by the page and check.js.
+  function hospitals(pop, L, bonus) {
+    const n = pop.n, atA = new Uint8Array(n), well = new Uint8Array(n);
+    for (let i = 0; i < n; i++) {
+      atA[i] = pop.a[i] + pop.b[i] > 0 ? 1 : 0;
+      well[i] = -pop.a[i] + (atA[i] ? bonus : 0) + L[i] > 0 ? 1 : 0;
+    }
+    return { atA, well };
+  }
+  // Split patients into G equal-sized severity groups (by a) and compare
+  // recovery at A and B inside each. Returns per-group rates and the
+  // size-weighted average gap (A minus B), plus the same for severity a.
+  function compareInGroups(pop, h, G) {
+    const n = pop.n, idx = Array.from({ length: n }, (_, i) => i).sort((u, v) => pop.a[u] - pop.a[v]);
+    const groups = [];
+    let gap = 0, sick = 0, wsum = 0;
+    for (let g = 0; g < G; g++) {
+      const lo = Math.round(g * n / G), hi = Math.round((g + 1) * n / G);
+      let nA = 0, nB = 0, wA = 0, wB = 0, sA = 0, sB = 0;
+      for (let k = lo; k < hi; k++) {
+        const i = idx[k];
+        if (h.atA[i]) { nA++; wA += h.well[i]; sA += pop.a[i]; } else { nB++; wB += h.well[i]; sB += pop.a[i]; }
+      }
+      const r = { nA, nB, rA: nA ? wA / nA : NaN, rB: nB ? wB / nB : NaN,
+        sickA: nA ? sA / nA : NaN, sickB: nB ? sB / nB : NaN, lo: pop.a[idx[lo]], hi: pop.a[idx[hi - 1]] };
+      groups.push(r);
+      if (nA && nB) { const w = hi - lo; gap += w * (r.rA - r.rB); sick += w * (r.sickA - r.sickB); wsum += w; }
+    }
+    return { groups, gap: gap / wsum, sickGap: sick / wsum };
+  }
+  const api = { rng, normal, make, corr, topFraction, luck, survive, hospitals, compareInGroups };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.Population = api;
 })(this);

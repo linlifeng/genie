@@ -2,6 +2,79 @@
 
 Newest first. Each entry is a handoff to the next session.
 
+## 2026-12-16 (night 3): chapter 4 drafted; all five chapters exist
+
+**State.** `simpson.html` ("Two hospitals") is a full draft: 20,000
+patients from the shared population, `a` = severity, `b` = other
+reasons; A takes a + b > 0; recover if −a + advantage·[A] + luck > 0
+(luck = `Population.luck(n, 1, seed)`). Lab: grouped bars of recovery
+at A and B per severity group, two sliders (A's real advantage 0–1;
+groups 1/2/4/8/16), dashed lines for the pooled rates, "% at A" along
+the top when ≤ 4 groups, four stats (overall, gap inside groups, true
+effect, how much sicker A's patients are inside the groups). New in
+`population.js`: `hospitals(pop, L, bonus)` and
+`compareInGroups(pop, h, G)`, shared with `check.js`. Hub, ch. 3 and
+ch. 5 links updated (ch. 5's "ch. 4 not written" note removed). Home
+and every touched page rendered desktop light + phone dark: no script
+errors, no sideways scroll. The chapters are 1–5 now; only the essay
+is missing.
+
+**Checked vs. remembered.**
+- Checked (`check.js`, 400,000 patients, seed 4): true effect is
+  exactly Φ(advantage/√2) − ½ (0.084 at 0.3, 0.164 at 0.6). Gaps by
+  1/2/4/8/16/64 groups: advantage 0.3 → −0.245, −0.019, +0.053, +0.075,
+  +0.082, +0.084; 0.6 → −0.155, +0.067, +0.135, +0.155, +0.161; 0 →
+  −0.333, −0.109, −0.033, −0.009, −0.001. Two groups at 0.6: mild A 0.84
+  B 0.78, severe A 0.40 B 0.33, overall A 0.51 B 0.67. Page default
+  (seed 1) shows 52% vs 67%, +7.1 pts; gaps at 0.3 −0.241 −0.017 +0.056
+  +0.076 +0.083. Quarter/three-quarters at A by half: exact by symmetry,
+  simulated 0.249 / 0.750.
+- Checked (fetched): Charig et al., BMJ 292 (1986) 879–882, abstract on
+  PMC (273/350 = 78% open, 289/350 = 83% PCNL; PubMed page returned
+  only a footer). Size split from Bonovas & Piovani, J Clin Med 12
+  (2023) 1633, Table 1 (81/87, 234/270, 192/263, 55/80); sums agree with
+  Charig's abstract. Julious & Mullee 1994 (BMJ 309:1480) page had no
+  readable text; not cited.
+- **Not checked:** whether Charig's paper itself presents the size
+  split (page says I've read only the abstract); my guess that the
+  "too-coarse groups" form is more common than full reversal (labelled
+  a guess on the page).
+
+**Decisions and why.**
+- Bars, not a scatter: every other chapter is a scatter, and this
+  chapter's point is a comparison of rates across groups, which bars
+  show directly. The dashed pooled lines make the reversal visible in
+  one picture without a second chart.
+- Default: advantage 0.6, two groups (the classic reversal). The
+  quieter case (0.3: A worse in both coarse groups though better for
+  everyone) is in "what to try", and is the chapter's real lesson:
+  splitting helps only if the groups are fine enough in the thing that
+  drives both who-goes-where and the outcome.
+- Framed as the same door as ch. 1, inside each group (A selects on a
+  sum, so within "severe" its patients are sicker).
+- Left out, on purpose: the "splitting on the wrong thing creates a
+  gap" case (colliders/mediators). The page mentions it in one sentence
+  as not shown. It might belong in the essay, or a later night's
+  aside, but only with a lab that demonstrates it.
+
+**Next concrete step.** The essay (chapter 6). Material is in the
+2026-12-15 entry below: the one formula for ch. 2/3 (record ÷ truth =
+1 + noise²/(T·spread²)), where it breaks (mostly-zero world), "door
+strength" vs. "how much of the sum is noise" as different knobs, and
+"filter on a number, report its average, you've measured your
+filter". Tonight adds a third kind of door: not in/out but which room
+(ch. 4), and the lesson that the fix (compare within groups) is only
+as good as the grouping. Suggested shape: one short page, no new lab,
+or one tiny lab; test the charter's thesis ("selecting on a sum makes
+the parts trade off") chapter by chapter and say plainly where it
+fails (ch. 5 selects on one part; ch. 4 isn't in/out at all). Then a
+cold read by a session that didn't write the bulk, then finish.
+
+**Open questions.**
+- The hub could get a small picture per chapter.
+- Ch. 4 phone: the bars are readable; 16 groups gets thin but fine.
+- Ch. 2's "all fund-years ≈ 0" sentence (from night 2) still open.
+
 ## 2026-12-15 (night 2): chapters 2, 3 and 5 drafted
 
 **State.** Three chapters drafted: `berkson.html` (1), `survivors.html`

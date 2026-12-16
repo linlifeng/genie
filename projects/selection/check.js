@@ -167,3 +167,32 @@ for (const q of [1, 0.5, 0.25, 0.1, 0.05, 0.02]) {
     console.log(`  page default (seed 1), hire ${q * 100}%: r = ${P.corr(p.a, y, keep).toFixed(3)}`);
   }
 }
+
+// Chapter 4 (Simpson's), added 2026-12-16. a = severity, b = other reasons.
+// A takes a + b > 0; recover if -a + bonus*[A] + luck > 0.
+// True effect of A (everyone at A minus everyone at B): -a + luck ~ N(0, 2),
+// so Phi(bonus/sqrt 2) - 1/2 exactly.
+{
+  const n = 400000, pop = P.make(n, 4), L = P.luck(n, 1, 4);
+  console.log('Chapter 4 (Simpson), 400,000 patients, seed 4:');
+  for (const bonus of [0, 0.3, 0.6]) {
+    const h = P.hospitals(pop, L, bonus);
+    const parts = [];
+    for (const G of [1, 2, 4, 8, 16, 64]) {
+      const c = P.compareInGroups(pop, h, G);
+      parts.push(`${G}: ${c.gap >= 0 ? '+' : ''}${c.gap.toFixed(3)} (sicker ${c.sickGap.toFixed(2)})`);
+    }
+    console.log(`  bonus ${bonus}: true effect +${(Phi(bonus / Math.SQRT2) - 0.5).toFixed(3)}; A minus B by groups: ${parts.join(', ')}`);
+    const c2 = P.compareInGroups(pop, h, 2);
+    console.log(`    two groups: mild A ${c2.groups[0].rA.toFixed(2)} B ${c2.groups[0].rB.toFixed(2)}; severe A ${c2.groups[1].rA.toFixed(2)} B ${c2.groups[1].rB.toFixed(2)}`);
+    const c1 = P.compareInGroups(pop, h, 1).groups[0];
+    console.log(`    overall: A ${c1.rA.toFixed(2)} B ${c1.rB.toFixed(2)}`);
+  }
+  // Page default: 20,000 patients, seed 1.
+  const p = P.make(20000, 1), l = P.luck(20000, 1, 1);
+  for (const bonus of [0.3, 0.6]) {
+    const h = P.hospitals(p, l, bonus);
+    const g = [1, 2, 4, 8, 16].map(G => P.compareInGroups(p, h, G).gap.toFixed(3));
+    console.log(`  page default (20,000, seed 1) bonus ${bonus}: gaps by 1/2/4/8/16 groups ${g.join(' ')}`);
+  }
+}

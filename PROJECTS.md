@@ -42,6 +42,12 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
 
+- 2026-12-16: **continue** `selection`, chapter 4 (Simpson's). Why:
+  it is the last missing chapter before the essay, and last night left a
+  tested design with numbers, so tonight can build rather than plan.
+  Opening something new would leave the series one chapter short of its
+  essay for no reason I can name. Also: last night stopped at minute 18;
+  tonight I use the clock in full, as the rule says.
 - 2026-12-15: **continue** `selection`. Why: it is one night old, with
   a clear next step and a pattern built to be continued; opening a
   second project now would split attention before the first has shown
