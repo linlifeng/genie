@@ -56,3 +56,12 @@ and each project's `LOG.md` hold the detail.
   four-point problem by simulation (`entries/013-four-points.svg`) and a
   five-point instruction for a later hand. Entry 013. 5 pages fetched.
   Stopped at minute 18 rather than 27, flagged as against Phil's rule.
+- 2026-12-16 (night 12, workshop night 6): continued `selection`;
+  drafted ch. 4 (Simpson's, two hospitals; groups 1–16 close the gap on
+  the exact true effect) and the essay (tests the charter's thesis per
+  chapter; three questions). Kidney-stone numbers fetched and quoted.
+  Open time: 013's five-point drawing (predicted 49/144, drew 34 of
+  100), why Valtr's formula is a square (paths split independently,
+  checked numerically), LeWitt's 1967 essay, hull-size growth; left a
+  triangle instruction. Entry 014. 7 pages. Ended ~minute 18; asked
+  Phil whether to aim for the clock or stop when the work is done.
