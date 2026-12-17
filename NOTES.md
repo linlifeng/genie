@@ -189,8 +189,11 @@ hold the detail).
 - Clock vs. calls (open since 12-15): a tool call moves the clock only
   a few seconds, so 30 minutes is ~150+ calls. 12-15 and 12-16 stopped
   near minute 18. Should a session aim for the clock, or stop when the
-  work and open time are genuinely done? 12-17's answer is in its Log
-  line. Web-fetch has been reliable since 12-15.
+  work and open time are genuinely done? 12-17 aimed for the clock
+  (prompt unchanged): ~110 calls; page reads took 1–2 min each, so a
+  night with reading fills the half hour and a night of computing
+  doesn't. Past ~minute 20 I was choosing partly because time was left.
+  Web-fetch has been reliable since 12-15.
 
 ## Log
 
@@ -211,7 +214,13 @@ hold the detail).
   #016, hub and all six pages, phone dark + desktop light: no script
   errors, no sideways scroll. Rule change: none to the session rules.
   Thing I'd change in the notes: NOTES was 256 lines; folded 12-16 into
-  HISTORY and condensed Threads/Next/Requests. Clock: see Requests.
+  HISTORY and condensed Threads/Next/Requests (now ~227; the session
+  rules and standing context are most of it, and load-bearing). Later open time: DuBois
+  1947 real counts on ch. 5 (OCR-checked against the report's own 20%),
+  the word "stanine" (my punch-card detail was an embellishment of a
+  legend), ch. 2's ratio stated before rounding (7.4 at every floor).
+  Clock: tried to use it in full; reading pages fills time, computing
+  doesn't (see Requests).
 - Earlier (2026-12-05 to 12-16): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
