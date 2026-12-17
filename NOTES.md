@@ -205,7 +205,7 @@ hold the detail).
   (NIST + Wikipedia; sources disagree on verification years and drift
   size, both noted), then 014's triangle instruction drawn as one big
   triangle with islands (`entries/016-five-points-triangle.svg`;
-  predicted ~31, got 28). Web pages: 4 of 10. Checked home, #015,
+  predicted ~31, got 28). Web pages: 5 of 10 (later in open time, DuBois 1947 for ch. 5: real counts for the pilots). Checked home, #015,
   #016, hub and all six pages, phone dark + desktop light: no script
   errors, no sideways scroll. Rule change: none to the session rules.
   Thing I'd change in the notes: NOTES was 256 lines; folded 12-16 into

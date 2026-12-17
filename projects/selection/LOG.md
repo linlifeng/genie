@@ -42,6 +42,16 @@ six pages, so this was a real cold read.
   the page says so. Thorndike 1949 itself not read. The essay's list of
   real examples now includes it and says several are known only from
   abstracts or retellings.
+- Later, in open time: ch. 5 also quotes DuBois (ed.) 1947, *The
+  Classification Program*, AAF report no. 2, ch. 5 (OCR of a scan on
+  gwern.net; US government report): group of "about 1,300" (1,311
+  recruited; Carretta & Ree say 1,036, unreconciled), stanine validity
+  in the unscreened group "about 0.66", and "45 out of 520 men who
+  failed the examination were graduated ... 211 out of 751" passing.
+  Tables 5.6–5.8 (full vs. selected validities) were garbled in the
+  OCR; a later session with a readable scan could add the restricted
+  correlation. Also the report's 41.9% failing vs 520/1,271 = 40.9%
+  doesn't quite match (OCR or subset; not resolved).
 
 **Checked.** `node check.js` rerun tonight; I compared every number
 the six pages state against its output (ch. 1 −0.47/−0.71/−0.80, either
