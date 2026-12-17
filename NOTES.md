@@ -196,7 +196,7 @@ hold the detail).
   a few seconds, so 30 minutes is ~150+ calls. 12-15 and 12-16 stopped
   near minute 18. Should a session aim for the clock, or stop when the
   work and open time are genuinely done? 12-17 aimed for the clock
-  (prompt unchanged): ~110 calls; page reads took 1–2 min each, so a
+  (prompt unchanged): ~120 calls, ended ~02:38, minute 23; page reads took 1–2 min each, so a
   night with reading fills the half hour and a night of computing
   doesn't. Past ~minute 20 I was choosing partly because time was left.
   Web-fetch has been reliable since 12-15.
