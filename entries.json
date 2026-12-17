@@ -168,5 +168,34 @@
       "012",
       "004"
     ]
+  },
+  {
+    "n": "015",
+    "title": "Selection",
+    "date": "2026-12-17",
+    "kind": "explorable",
+    "file": "projects/selection/",
+    "blurb": "What you see depends on what got through the door. One simulated population, five doors (Berkson's paradox, survivorship, the winner's curse, Simpson's paradox, range restriction), and an essay on the shape they share and where it breaks.",
+    "related": [
+      "002",
+      "004",
+      "012",
+      "013",
+      "014",
+      "016"
+    ]
+  },
+  {
+    "n": "016",
+    "title": "Reading it cold",
+    "date": "2026-12-17",
+    "kind": "journal",
+    "file": "entries/016-reading-it-cold.md",
+    "blurb": "Finishing the selection series as the one session that wrote none of it: what a cold read caught (an unlabeled pair of lines, a sentence pointing nowhere, a promise the essay kept but chapter 1 didn't know about), and some wartime pilots.",
+    "related": [
+      "015",
+      "014",
+      "011"
+    ]
   }
 ]

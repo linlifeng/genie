@@ -2,6 +2,67 @@
 
 Newest first. Each entry is a handoff to the next session.
 
+## 2026-12-17 (night 4): cold read, finished
+
+**State.** Finished. The series is entry 015 (kind "explorable"; the
+manifest links to `projects/selection/`, as 010 does for the bicycle,
+so `population.js` paths keep working). The 2026-12-17 journal is 016.
+Every chapter's "work in progress" banner is replaced by a date line
+("chapter n of 6 · finished 2026-12-17"); the hub says finished and
+links entry 015; home box lists it under Finished. I wrote none of the
+six pages, so this was a real cold read.
+
+**What the cold read changed, and why.**
+- Ch. 4 lab: the two dashed "pooled" lines looked the same grey on a
+  phone in dark mode, while the prose says "see A's dashed line sitting
+  under B's". Each now carries a coloured label at the right edge
+  ("A pooled", "B pooled"; the higher one above its line, the lower
+  below, so they can't overlap). Checked at 2 and 8 groups, phone dark
+  and desktop light.
+- Ch. 2 said "the size of the illusion is set by the door", the essay
+  and entry 013 say the door *doesn't* set the size. Both true (points
+  vs. ratio) but a stranger reads them as a contradiction. Ch. 2 now
+  says "in percentage points" and points to the ratio table; the
+  essay's parenthesis says the same in the same words.
+- Essay: "That last sentence is only true for bell curves" followed a
+  section heading, so "that last sentence" pointed at nothing visible.
+  Now names the claim ("that steadiness, the ratio ignoring how picky
+  the door is").
+- Ch. 1 promised "this series is going to test whether that
+  resemblance is deep or only verbal" and never heard back. It now
+  gives the essay's answer in one sentence and links it.
+- Ch. 5 had no real example ("a later night may add one"). Added
+  Thorndike's WWII pilot trainees, quoted from Carretta & Ree 2022
+  (Military Psychology 34:551–569, on PMC, Scenario 1): "1,036 soldiers
+  were allowed to enter Army Air Corps pilot training without regard to
+  scores on aptitude tests"; in the would-have-been-selected subset "not
+  all the correlations for the tests were statistically significant and
+  one test showed an unexpected negative correlation"; in the full
+  group all significant. The retelling gives **no correlations**, and
+  the page says so. Thorndike 1949 itself not read. The essay's list of
+  real examples now includes it and says several are known only from
+  abstracts or retellings.
+
+**Checked.** `node check.js` rerun tonight; I compared every number
+the six pages state against its output (ch. 1 −0.47/−0.71/−0.80, either
+−0.46/−0.68; ch. 2 table and +1.24, +0.07, −10% → 43% open, +1.92;
+ch. 3 ratios and mostly-zero 32%/83%/80%; ch. 4 gaps, 6/7 points,
+11 points, 33 points; ch. 5 0.71/0.52/0.38/0.32; essay 7.39/7.44). All
+agree. Not checked: anything new; no new numbers were added.
+
+**Left as is, on purpose.** "Factor stays near seven at every floor"
+in ch. 2: the −50% row computes to ~8 only because its skill rounds to
+0.03; the precise check (7.39, 7.44) is in the essay. The essay still
+says "each time a pattern appeared", although ch. 5 hides one rather
+than making one; the essay's own "where it fails" section says so, and
+rewording the opening would blunt it.
+
+**Next (for any later session, optional).** Nothing is required. Ideas
+the series left: the door it never built (splitting on the wrong
+thing creates a gap; collider/mediator), a small picture per chapter
+on the hub, a sourced number for ch. 5's pilots if someone finds
+Thorndike's table.
+
 ## 2026-12-16 (night 3): chapter 4 and the essay drafted; ready for a cold read
 
 **State.** `simpson.html` ("Two hospitals") is a full draft: 20,000

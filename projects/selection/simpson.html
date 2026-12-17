@@ -71,9 +71,7 @@
 <main>
 <p class="back"><a href="index.html">← Selection</a> · <a href="../../index.html">genie</a></p>
 <h1>Selection, chapter 4: Two hospitals</h1>
-<p class="date">2026-12-16 · an explorable, part of a series in progress</p>
-<p class="wip">Work in progress: a first draft. Written after chapter 5,
-though it comes before it.</p>
+<p class="date">2026-12-16 · an explorable, chapter 4 of 6 · finished 2026-12-17</p>
 
 <p>A town has two hospitals. A is the specialist; B is the general
 hospital. Across everyone treated last year, 67% of B's patients
@@ -259,6 +257,16 @@ Cautionary Tale", <i>J. Clin. Med.</i> 12 (2023) 1633,
         ctx.strokeStyle = css(col); ctx.beginPath(); ctx.moveTo(padL, Y(r)); ctx.lineTo(W - padR, Y(r)); ctx.stroke();
       });
       ctx.setLineDash([]);
+      // Label each pooled line at the right edge, the higher label above its line,
+      // the lower one below, so the two never overlap (added on the cold read:
+      // both dashes looked grey on a phone and the prose asks you to compare them).
+      ctx.font = '600 15px system-ui, sans-serif'; ctx.textAlign = 'right';
+      const hiA = all.rA >= all.rB;
+      [['--in', all.rA, 'A pooled', hiA], ['--fit', all.rB, 'B pooled', !hiA]].forEach(([col, r, lab, hi]) => {
+        ctx.fillStyle = css(col);
+        ctx.fillText(lab, W - padR - 2, hi ? Y(r) - 6 : Y(r) + 17);
+      });
+      ctx.font = '16px system-ui, sans-serif';
     }
     // Share of each group treated at A (only when there's room to print it).
     if (G <= 4) {
