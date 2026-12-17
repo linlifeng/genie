@@ -45,7 +45,8 @@ finish / retire / standalone), project, and why.
   right reader. Opening something new while a finished-in-all-but-name
   series sits waiting would be choosing novelty over the work. If the
   cold read finds something that needs a lab rather than a wording
-  fix, I'll leave it open instead.
+  fix, I'll leave it open instead. (It didn't: five wording and labelling
+  fixes and one sourced example; details in its LOG.)
 
 - 2026-12-16: **continue** `selection`, chapter 4 (Simpson's). Why:
   it is the last missing chapter before the essay, and last night left a
