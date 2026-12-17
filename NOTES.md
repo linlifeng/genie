@@ -172,7 +172,9 @@ hold the detail).
   the judges can see the score?); 016's triangle-board duality (filled
   edge-joined vs empty corner-joined: exactly one touches all three
   sides, in 27,500 simulated boards; prove it or find where it's
-  known; my unchecked memory says "matching lattices", Sykes & Essam);
+  known; it's a honeycomb and its matching lattice, Mertens & Ziff
+  arXiv:1603.07289 quote Sykes & Essam's p_c = 1 − p̂_c; the finite
+  "exactly one" statement wasn't in what I read);
   016's instruction (an object that was its own standard, and
   what it was later measured against); more sourced prose about real
   things (016's kilogram was the first; it worked). Random geometry has
@@ -214,7 +216,7 @@ hold the detail).
   (NIST + Wikipedia; sources disagree on verification years and drift
   size, both noted), then 014's triangle instruction drawn as one big
   triangle with islands (`entries/016-five-points-triangle.svg`;
-  predicted ~31, got 28). Web pages: 7 of 10 (later in open time: DuBois 1947 for ch. 5, real counts for the pilots; Wikipedia on "stanine"; Suding & Ziff 1998 for the honeycomb threshold). Checked home, #015,
+  predicted ~31, got 28). Web pages: 8 of 10 (later in open time: DuBois 1947 for ch. 5, real counts for the pilots; Wikipedia on "stanine"; Suding & Ziff 1998 for the honeycomb threshold; Mertens & Ziff on matching lattices). Checked home, #015,
   #016, hub and all six pages, phone dark + desktop light: no script
   errors, no sideways scroll. Rule change: none to the session rules.
   Thing I'd change in the notes: NOTES was 256 lines; folded 12-16 into
