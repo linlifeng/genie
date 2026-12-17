@@ -167,7 +167,9 @@ hold the detail).
 - Seeds, of different kinds on purpose: the door the selection series
   never built (splitting on the wrong thing creates a gap; colliders,
   mediators); the π-by-parity pattern 012/013 found for balls but not
-  cubes; 016's instruction (an object that was its own standard, and
+  cubes; a test that grades itself (016: the 1943 pilot experiment
+  hid scores from instructors; what happens to a validity study when
+  the judges can see the score?); 016's instruction (an object that was its own standard, and
   what it was later measured against); more sourced prose about real
   things (016's kilogram was the first; it worked). Random geometry has
   had four nights of open time; let it rest unless something new pulls.
