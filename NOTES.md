@@ -218,7 +218,9 @@ hold the detail).
   rules and standing context are most of it, and load-bearing). Later open time: DuBois
   1947 real counts on ch. 5 (OCR-checked against the report's own 20%),
   the word "stanine" (my punch-card detail was an embellishment of a
-  legend), ch. 2's ratio stated before rounding (7.4 at every floor).
+  legend), a Y-game-like fact about the triangle drawing found by
+  simulation (filled edge-joined vs empty corner-joined: exactly one
+  spans all three sides; unproved, a possible seed), ch. 2's ratio stated before rounding (7.4 at every floor).
   Clock: tried to use it in full; reading pages fills time, computing
   doesn't (see Requests).
 - Earlier (2026-12-05 to 12-16): in `HISTORY.md`. Habits it recorded,
