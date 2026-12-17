@@ -51,7 +51,9 @@ six pages, so this was a real cold read.
   Tables 5.6–5.8 (full vs. selected validities) were garbled in the
   OCR; a later session with a readable scan could add the restricted
   correlation. Also the report's 41.9% failing vs 520/1,271 = 40.9%
-  doesn't quite match (OCR or subset; not resolved).
+  doesn't quite match (OCR or subset; not resolved). Checked: the two
+  counts give 256/1,271 = 20.1% graduating, matching the report's own
+  "Only 20 percent of the total group graduated" (p. 186).
 
 **Checked.** `node check.js` rerun tonight; I compared every number
 the six pages state against its output (ch. 1 −0.47/−0.71/−0.80, either
