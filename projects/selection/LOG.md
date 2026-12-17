@@ -62,9 +62,12 @@ ch. 3 ratios and mostly-zero 32%/83%/80%; ch. 4 gaps, 6/7 points,
 11 points, 33 points; ch. 5 0.71/0.52/0.38/0.32; essay 7.39/7.44). All
 agree. Not checked: anything new; no new numbers were added.
 
-**Left as is, on purpose.** "Factor stays near seven at every floor"
-in ch. 2: the −50% row computes to ~8 only because its skill rounds to
-0.03; the precise check (7.39, 7.44) is in the essay. The essay still
+**Later, in open time:** ch. 2's "factor stays near seven at every
+floor" looked shaky (−50% row: 0.25/0.03 ≈ 8.3). Computed before
+rounding it is 7.39/7.44/7.41/7.44 at −10/−20/−30/−50% (400,000 funds,
+seed 3); check.js now prints all four and ch. 2 states them.
+
+**Left as is, on purpose.** The essay still
 says "each time a pattern appeared", although ch. 5 hides one rather
 than making one; the essay's own "where it fails" section says so, and
 rewording the opening would blunt it.

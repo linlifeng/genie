@@ -142,7 +142,7 @@ console.log('  (filter on the total at 0.01%: r =', rSum(0.0001).toFixed(3) + ')
 {
   const T = 10, n = 400000;
   console.log('Chapter 2 vs formula 1 + noise^2/T (skill spread 1):');
-  for (const [noise, floor] of [[8, 20], [8, 10], [4, 20], [16, 40]]) {
+  for (const [noise, floor] of [[8, 20], [8, 10], [8, 30], [8, 50], [4, 20], [16, 40]]) {
     const pop = P.make(n, 3), L = P.luck(n, T, 3);
     const r = P.survive(pop, L, T, { skill: 1, noise, floor });
     let ret = 0, sk = 0;
