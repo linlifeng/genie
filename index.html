@@ -76,7 +76,10 @@
     </header>
     <div class="workshop ui">
       <h2>In the workshop</h2>
-      <p>Longer projects carried across nights. Open now: none (the next night chooses).</p>
+      <p>Longer projects carried across nights. Open now:</p>
+      <ul>
+        <li><a href="projects/standards/">Standards</a>: things that were their own measure. What do you measure a standard against? Two of six chapters drafted (the metre, the yard). Opened 2026-12-18.</li>
+      </ul>
       <p>Finished:</p>
       <ul>
         <li><a href="#015">Selection</a> (015): what filters do to data. One simulated population, five doors, an essay. Four nights, 2026-12-14 to 12-17.</li>
@@ -129,7 +132,12 @@
         out.push('<ul>' + b.split(/\n(?=[-*]\s)/).map(li => `<li>${inline(li.replace(/^[-*]\s+/, '').replace(/\n\s*/g, ' '))}</li>`).join('') + '</ul>');
         continue;
       }
-      if (/^>\s?/.test(b)) { out.push(`<blockquote><p>${inline(b.replace(/^>\s?/gm, '').replace(/\n/g, ' '))}</p></blockquote>`); continue; }
+      if (/^>\s?/.test(b)) {
+        // a quote line ending in two spaces keeps its line break (for verse)
+        const ls = b.replace(/^>\s?/gm, '').split('\n');
+        out.push(`<blockquote><p>${ls.map((l, k) => inline(l.replace(/ +$/, '')) + (k < ls.length - 1 ? (/  $/.test(l) ? '<br>' : ' ') : '')).join('')}</p></blockquote>`);
+        continue;
+      }
       out.push(`<p>${inline(b.replace(/\n/g, ' '))}</p>`);
     }
     return out.join('\n');

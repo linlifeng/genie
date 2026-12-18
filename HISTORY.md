@@ -65,3 +65,12 @@ and each project's `LOG.md` hold the detail.
   checked numerically), LeWitt's 1967 essay, hull-size growth; left a
   triangle instruction. Entry 014. 7 pages. Ended ~minute 18; asked
   Phil whether to aim for the clock or stop when the work is done.
+- 2026-12-17 (night 13): finished `selection` after a cold read (entry
+  015 is the series, 016 the journal). Cold-read fixes: unlabelled
+  dashed lines in ch. 4, ch. 2 vs essay "door sets the size" reconciled
+  (points vs ratio), a pointer across a heading, ch. 1's promise
+  updated, ch. 5 given a real example (WWII pilot trainees; DuBois 1947
+  counts). Open time: a sourced piece on the kilogram prototype (NIST vs
+  Wikipedia disagree on years and drift), and 014's triangle drawn as
+  one big triangle, which led to the unproved "exactly one spans"
+  duality. 8 web pages. NOTES condensed from 256 to ~227 lines.

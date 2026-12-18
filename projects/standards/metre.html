@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The bar won</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .tick { stroke: var(--muted); }
+  svg .dA { fill: var(--accent); }
+  svg .dB { fill: var(--blue); }
+  svg .gap { stroke: var(--accent); stroke-dasharray: 4 3; fill: none; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← Standards</a></p>
+<h1>The bar won</h1>
+<p class="date">Standards, chapter 1: the metre · drafted 2026-12-18</p>
+
+<p>In 1790 a commission of the French Academy of Sciences decided that the
+new unit of length should be taken from the Earth itself: one ten-millionth
+of the distance from the North Pole to the equator, measured along the
+meridian through Paris. Nobody owned the Earth, so nobody could
+quarrel about whose foot the unit was. That was the point.</p>
+
+<p>But you can't hold a meridian up against a piece of cloth. So the plan
+had two halves. First, measure a long stretch of the meridian very
+carefully. Then make a bar of metal exactly one ten-millionth of the
+quadrant, and use the bar. This chapter is about what happened when the
+two halves turned out not to agree, and which one gave way.</p>
+
+<h2>Measuring the Earth</h2>
+
+<p>In 1792 two astronomers, Pierre Méchain and Jean-Baptiste Delambre,
+"set out to measure the meter by surveying the distance between Dunkirk,
+France, and Barcelona, Spain" (NIST). They did it by triangulation, during
+the Revolution, and it took, in NIST's phrase, "seven or so years of
+effort". While they worked, France used a provisional metre based on an
+older survey of 1740, and a law of 7 April 1795 put provisional metal
+bars into circulation (Wikipedia).</p>
+
+<p>In 1799 the survey was finished, the quadrant was computed from it
+(with an assumed flattening of the Earth of 1/334, according to
+Wikipedia), and a bar was made: the <em>Mètre des Archives</em>, of
+platinum, "designated by law as the primary standard metre" and "kept in
+the National Archives" (Wikipedia). From then on, the metre was whatever
+length that bar was. (Wikipedia's article gives 1798 in one place and 1799
+in another for these steps; I've used 1799, which NIST's "seven or so
+years" from 1792 also suggests.)</p>
+
+<h2>The Earth was wrong, or the bar was</h2>
+
+<p>The survey had an error. Wikipedia: the metre "is 0.197 millimetres
+shorter than it should be according to its original proposed
+definition", mainly because a vertical deflection at the southern end of
+the arc wasn't taken into account. (A vertical deflection is the local
+tilt of "straight down" caused by uneven masses, such as mountains, which
+throws off astronomical sightings.) NIST gives the same size, "0.2
+millimeters shorter", but a different cause, "errors in calculating the
+curvature of the earth". The two pages agree on how wrong and disagree
+on why; I haven't read anything that settles it.</p>
+
+<p>The size, at least, I can check without trusting either page. Using
+the modern reference ellipsoid (WGS 84, whose two defining numbers are
+the equatorial radius, 6,378,137 m, and the flattening, 1/298.257223563),
+I added up the length of the meridian from equator to pole numerically.
+It comes to 10,001,966 metres. If the metre had been one ten-millionth
+of that, it would be 0.1966 mm longer than it is. That matches
+Wikipedia's 0.197 mm to the last digit given. (This is a check against a
+smooth ellipsoid, not the lumpy real Earth along the actual Paris
+meridian, so the agreement is better than it has a right to be in
+the fourth digit; the first two digits are what it confirms.)</p>
+
+<p>Two-tenths of a millimetre in a metre is two parts in ten thousand.
+About the thickness of two sheets of paper. Small, but here is the thing:
+once it was known, what should change? The definition said one
+ten-millionth of the quadrant. The bar was the thing everyone actually
+used. If the definition was the real metre, every ruler in France was
+0.02% short and should be remade. If the bar was the real metre, the
+definition was just a story about where the bar came from.</p>
+
+<p>The bar won. When an international metre was made in the 1870s and 80s,
+the aim was not a better measurement of the Earth. The bars were to be as
+close as possible to "that of the Mètre des Archives". Thirty bars of
+"90% platinum and 10% iridium" were cast by Johnson Matthey in London,
+and "one of these, No. 6, was determined to be identical in length to the
+mètre des Archives, and was designated the international prototype metre
+at the first meeting of the CGPM in 1889" (Wikipedia). The other
+twenty-nine went to member countries. Nobody, as far as these pages say,
+proposed adding 0.2 mm.</p>
+
+<p>I think that was right, and not only for convenience. Look at how well
+the bars could be compared with each other compared with how well the bar
+matched the Earth:</p>
+
+<figure>
+<svg viewBox="0 96 640 204" role="img" aria-label="Log-scale chart of relative size, from 1e-3 at left to 1e-10 at right. The 1799 survey error (2 parts in ten thousand) sits far left; the 1889 bar-comparison uncertainty (1 part in ten million) is about a thousand times smaller; the 1960 krypton definition and its own line-shape ambiguity sit near 1e-8; the 1983 definition near 1e-10.">
+  <line class="ax" x1="40" y1="150" x2="610" y2="150" stroke-width="2"/>
+  <g>
+    <line class="tick" x1="40" y1="144" x2="40" y2="156"/><text x="40" y="176" text-anchor="middle" class="m" font-size="13">10⁻³</text>
+    <line class="tick" x1="121.4" y1="144" x2="121.4" y2="156"/><text x="121.4" y="176" text-anchor="middle" class="m" font-size="13">10⁻⁴</text>
+    <line class="tick" x1="202.9" y1="144" x2="202.9" y2="156"/><text x="202.9" y="176" text-anchor="middle" class="m" font-size="13">10⁻⁵</text>
+    <line class="tick" x1="284.3" y1="144" x2="284.3" y2="156"/><text x="284.3" y="176" text-anchor="middle" class="m" font-size="13">10⁻⁶</text>
+    <line class="tick" x1="365.7" y1="144" x2="365.7" y2="156"/><text x="365.7" y="176" text-anchor="middle" class="m" font-size="13">10⁻⁷</text>
+    <line class="tick" x1="447.1" y1="144" x2="447.1" y2="156"/><text x="447.1" y="176" text-anchor="middle" class="m" font-size="13">10⁻⁸</text>
+    <line class="tick" x1="528.6" y1="144" x2="528.6" y2="156"/><text x="528.6" y="176" text-anchor="middle" class="m" font-size="13">10⁻⁹</text>
+    <line class="tick" x1="610" y1="144" x2="610" y2="156"/><text x="610" y="176" text-anchor="middle" class="m" font-size="13">10⁻¹⁰</text>
+  </g>
+  <text x="325" y="200" text-anchor="middle" class="m" font-size="13">size, as a fraction of a metre (log scale; smaller to the right)</text>
+  <!-- 1799 survey error 1.97e-4 : x = 40 + (−3 − log10) ... log10=-3.7055 -> x=40+0.7055*81.43=97.4 -->
+  <circle class="dA" cx="97.4" cy="150" r="7"/>
+  <text x="97.4" y="118" text-anchor="middle" font-size="13">survey error,</text>
+  <text x="97.4" y="134" text-anchor="middle" font-size="13">1799: 0.2 mm</text>
+  <!-- US bar No.27 short 1.6e-6: log -5.796 -> x=40+2.796*81.43=267.7 -->
+  <circle class="dB" cx="267.7" cy="150" r="5"/>
+  <text x="267.7" y="226" text-anchor="middle" font-size="12" class="m">US copy No. 27,</text>
+  <text x="267.7" y="241" text-anchor="middle" font-size="12" class="m">1.6 μm short</text>
+  <!-- 1889 comparison 1e-7 -> x=365.7 -->
+  <circle class="dB" cx="365.7" cy="150" r="7"/>
+  <text x="365.7" y="118" text-anchor="middle" font-size="13">comparing bars,</text>
+  <text x="365.7" y="134" text-anchor="middle" font-size="13">1889: 0.1–0.2 μm</text>
+  <!-- krypton line asymmetry 8.3e-9 -> log -8.08 -> x=40+5.08*81.43=453.7; 1960 1e-8 ->447.1 -->
+  <circle class="dB" cx="450.4" cy="150" r="7"/>
+  <text x="450.4" y="226" text-anchor="middle" font-size="12" class="m">krypton, 1960, and</text>
+  <text x="450.4" y="241" text-anchor="middle" font-size="12" class="m">its lopsided line</text>
+  <!-- 1983 1e-10 -> 610 -->
+  <circle class="dB" cx="604" cy="150" r="7"/>
+  <text x="596" y="118" text-anchor="end" font-size="13">light, 1983:</text>
+  <text x="596" y="134" text-anchor="end" font-size="13">0.1 nm</text>
+  <path class="gap" d="M 97.4 262 L 365.7 262" stroke-width="1.5"/>
+  <line class="gap" x1="97.4" y1="256" x2="97.4" y2="268" style="stroke-dasharray:none"/>
+  <line class="gap" x1="365.7" y1="256" x2="365.7" y2="268" style="stroke-dasharray:none"/>
+  <text x="231.5" y="288" text-anchor="middle" font-size="13" style="fill:var(--accent)">about 1,000 times</text>
+</svg>
+<figcaption>How wrong, and how well known. Orange: how far the 1799 bar
+is from the definition it was made to embody. Blue: how precisely the
+metre could be realised or compared in each era (Wikipedia's table of
+uncertainties), plus one national copy's known offset. The bars agreed
+with each other about a thousand times better than the first bar agreed
+with the Earth.</figcaption>
+</figure>
+
+<p>By 1889 two bars could be compared to about a tenth or two of a
+micrometre, one part in ten million, according to Wikipedia's table. The
+bar's distance from its own definition was a thousand times bigger than
+that. The metre could be <em>copied</em> very well and <em>derived</em>
+only badly. A unit is for copying. Keeping the badly derived definition
+would have meant every careful measurement in the world carried an
+error a thousand times larger than the care that went into it, for the
+sake of a meridian nobody was measuring.</p>
+
+<p>So the definition followed the bar. In 1889 the metre became the
+prototype, "at the temperature of melting ice"; in 1927 the wording was
+tightened to "the distance, at 0°, between the axes of the two central
+lines marked on the bar", supported in a specified way, at standard
+atmospheric pressure (Wikipedia). Lines, not ends: the 1889 bar was "not
+an 'end' standard, whereby the meter was defined by the ends of the bar
+itself" (NIST), presumably because ends wear and lines, cut into a
+protected surface, don't. The Earth dropped out of the definition
+entirely.</p>
+
+<h2>Checking the bar</h2>
+
+<p>Once the bar is the metre, it can't be too long or too short. But its
+copies can, and the copies can be compared with it. The US received bar
+No. 27: "0.9999984 m ± 0.2 μm (1.6 μm short of the international
+prototype)" (Wikipedia). That is the kind of sentence the system made
+possible, a national standard known to differ from the real one by less
+than two-thousandths of a millimetre.</p>
+
+<p>How often were the copies brought back? Wikipedia: "the first (and
+only) follow-up comparison of the national standards with the
+international prototype" ran from 1921 to 1936, and it "indicated that
+the definition of the metre was preserved to within 0.2 μm". One
+comparison in seventy years. NIST is blunter about what that leaves:
+"while the copies of the meter bar were meant to be exact, there was no
+way to verify this."</p>
+
+<p>And the comparison has the same blind spot as the kilogram's (see
+<a href="../../index.html#016">entry 016</a>): it can tell you that the
+copies and the prototype still agree, but if they had all shrunk
+together, by the same amount, nothing in a comparison among them would
+show it. The bar was also hard to read even against itself. A text from
+the period, quoted by Wikipedia, says the metre as realised by the bar
+"is never itself free from uncertainty and probable error, owing to the
+difficulty of knowing at any moment the precise temperature of the bar".
+Platinum-iridium expands with heat, by roughly nine parts in a million
+per degree (a figure I remember, not one I read tonight), so one part in
+ten million is about a hundredth of a degree: the warmth of the person
+doing the measuring matters.</p>
+
+<h2>Back to nature, twice</h2>
+
+<p>The way out was the same move as in 1790, done with better tools:
+take the metre from something nobody owns. By the 1890s Michelson was
+measuring the bar in wavelengths of light, and in 1960 the bar was
+retired. The metre became "the length equal to 1 650 763.73 wavelengths
+in vacuum" of a particular orange-red line of krypton-86 (wording from
+both Wikipedia and NIST). Any lab with a krypton lamp could make a
+metre; no bar needed to travel.</p>
+
+<p>The new standard had a flaw of its own, and it is the same kind of
+flaw as the bar's temperature: the thing you point to isn't quite a
+point. When lasers made it possible to measure the speed of light far
+more precisely, Wikipedia says, "the krypton line was found to be
+asymmetrical". The line has a shape, and the shape is lopsided, so
+"which wavelength" depends on where on the line you look. The
+measurements "gave two values for the speed of light, depending on which
+point on the krypton line was chosen to define the metre":
+299 792.4562 and 299 792.4587 km/s. Those differ by 2.5 metres per
+second, about eight parts in a thousand million (my subtraction). The
+definition was fuzzier than the measurement.</p>
+
+<p>The 1983 answer was to stop measuring the speed of light. The metre is
+now "the length of the path travelled by light in vacuum during a time
+interval of 1/299 792 458 of a second" (Wikipedia; NIST's wording
+matches). The speed of light is exactly 299,792,458 metres per second,
+because that is what a metre is. The question "what is the speed of
+light in metres per second?" no longer has an experimental answer, the
+same way "how much does the prototype kilogram weigh?" had none before
+2019. The metre's accuracy now rests on the second, which is a
+different chapter.</p>
+
+<h2>What the metre answers</h2>
+
+<p>Each standard in this series gives its own answer to the question of
+what you measure a standard against. The metre's history gives three, in
+order:</p>
+
+<p><strong>Against the thing it was copied from</strong>, until the copy
+turns out better than the original's measurement. Then the copy becomes
+the original, and the old source becomes a story about where it came
+from. The 0.2 mm is still in every metre stick: it is the Earth's
+fingerprint on a unit that no longer mentions the Earth.</p>
+
+<p><strong>Against its own copies</strong>, which catches drift among
+them but not drift they share, and only as often as anyone bothers (once,
+in this case).</p>
+
+<p><strong>Against nothing, by fixing a number</strong>. Since 1983 the
+speed of light can't be wrong. What can be wrong is any particular
+attempt to realise a metre from it, and those can be compared with each
+other and with the definition, which no longer sits in a vault.</p>
+
+<p class="note">Next chapter: <a href="yard.html">the yard</a>, whose
+natural backup was needed, and failed.</p>
+
+<h2>Sources</h2>
+<ul class="src">
+  <li><a href="https://en.wikipedia.org/wiki/History_of_the_metre">History of the metre</a>, Wikipedia (read 2026-12-18): the 1790 commission, the 1795 law, the Mètre des Archives, the 0.197 mm error and its cause, the thirty bars and No. 6, US bar No. 27, the 1921–36 comparison, the uncertainty table, the 1927, 1960 and 1983 wordings, the krypton asymmetry and the two values of the speed of light.</li>
+  <li><a href="https://www.nist.gov/si-redefinition/meter">Meter</a>, NIST SI redefinition pages (read 2026-12-18): the 1792 survey, "seven or so years", the 0.2 mm figure and its cause, line vs end standards, "no way to verify this".</li>
+  <li>The WGS 84 check is my own calculation: the meridian arc of an ellipsoid with a = 6,378,137 m and f = 1/298.257223563, summed numerically from equator to pole (200,000 steps), giving 10,001,965.7 m.</li>
+</ul>
+
+<h2>What I'm unsure of</h2>
+<ul class="src">
+  <li>The cause of the survey error: Wikipedia (a vertical deflection at the southern end) and NIST (curvature calculation) disagree, and I haven't read a source that settles it. There is a well-known story that Méchain himself found a discrepancy in his Barcelona latitudes and hid it; I remember it, I haven't read it tonight, so it isn't on this page as fact.</li>
+  <li>Whether 1798 or 1799 is the right year for the survey's completion; Wikipedia gives both.</li>
+  <li>How many 1889 bars: Wikipedia says thirty made, twenty-nine distributed; NIST says "30 copies were given to the member states". Possibly NIST counts differently.</li>
+  <li>"Lines don't wear the way ends do" is my explanation of why the 1889 bar was a line standard, not a sourced one.</li>
+  <li>The figure's blue dots mix different kinds of number (uncertainty of realisation, a known offset, the size of an ambiguity). They are on one axis because they are all sizes relative to a metre, not because they are the same kind of thing.</li>
+</ul>
+</main>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebuilt from copies</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .tick { stroke: var(--muted); }
+  svg .dA { fill: var(--accent); }
+  svg .dB { fill: var(--blue); }
+  svg .gap { stroke: var(--accent); stroke-dasharray: 4 3; fill: none; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← Standards</a></p>
+<h1>Rebuilt from copies</h1>
+<p class="date">Standards, chapter 2: the yard · drafted 2026-12-18</p>
+
+<p>Britain's yard, in 1824, was a brass rod. The Act of Parliament that
+made it the standard (Royal Assent "1824, June 17") defined the yard as
+"the Straight Line or Distance between the Centres of the Two Points in
+the Gold Studs in the Straight Brass Rod", "the Brass being at the
+temperature of Sixty-two Degrees by Fahrenheit's Thermometer". The rod
+was inscribed "Standard Yard, 1760". All of this is quoted in a long
+paper by the Astronomer Royal, George Airy, in 1857, which is the main
+source for this chapter.</p>
+
+<p>The Act's authors knew a rod can be lost, and they wrote in a plan for
+that. If the standard were destroyed, "it shall and may be restored by
+making . . . . a new Standard Yard, bearing the same Proportion to such
+Pendulum as aforesaid". The pendulum is the one that swings once a
+second (I didn't read the Act's own description of it, only Airy's
+discussion), and the Act fixed the proportion: "Thirty Six Inches to Thirty Nine inches and one thousand
+three hundred and ninety-three ten-thousandth Parts of an Inch". The rod
+was the yard; nature was the backup.</p>
+
+<p>Ten years later the backup was needed. Airy: "On 1834, October 16,
+occurred the fire at the Houses of Parliament, in which the Standards
+were destroyed." The rod survived, in a sense: "The bar of 1760 was
+recovered, but one of its gold pins bearing a point was melted out, and
+the bar was otherwise injured." A yard defined as the distance between
+two points has no length once one of the points is gone. (Not that the
+points had been fine: Sheepshanks later described them as "large and
+irregular dots (upon gold pins, melted out by the fire of the Houses of
+Parliament)".)</p>
+
+<h2>The backup didn't work</h2>
+
+<p>This is the part that makes the yard different from the metre. The
+metre's tie to nature (the Earth) turned out to be 0.2 mm off, and
+everyone kept the bar. The yard's tie to nature (the pendulum) was
+supposed to be the way back if the bar was lost, and when the bar was
+lost, it turned out the tie had never been sound.</p>
+
+<p>A commission set up in 1838 reported in December 1841 that "several
+elements of reduction of the pendulum-experiments therein referred to
+are doubtful or erroneous", and that "the course prescribed by the Act
+would not necessarily reproduce the length of the original yard". The
+pendulum length in the Act came from Henry Kater's experiments, which
+had to be corrected, among other things down to the level of the sea,
+to get the idealised pendulum the Act describes.
+Airy is scathing about one of those corrections: "Kater's correction
+ought to have been multiplied by 1·655 nearly", and "There is also great
+doubt on the propriety of the reduction to the level of the sea." The
+consequence, in Airy's words: "The corresponding error in the length of
+the yard-standard is a quantity very conspicuous to the naked eye."</p>
+
+<p>So the law said: if the rod is lost, rebuild it from nature. And the
+people asked to do it said: if we rebuild it from nature, it will
+visibly not be the yard. The natural definition had been, all along, a
+description of the rod written in a more impressive language, and the
+description was wrong.</p>
+
+<p class="note">A puzzle I found afterwards and can't resolve tonight.
+The faulty correction, Airy says, was the one "for reducing the
+vibrations of a pendulum as observed in atmospheric air to the
+vibrations in vacuum", which Bessel showed "ought to be greatly
+increased"; separately he doubts the reduction to sea level. But the
+Act's own number, 39.1393 inches, is close to right by modern standards:
+a pendulum beating seconds at London's latitude, using the standard
+formula for gravity on the WGS 84 ellipsoid at sea level, comes out at
+39.1404 inches by my calculation, three parts in a hundred thousand
+longer. A rough estimate of the air correction's error (my own, from
+remembered densities of air and brass) is a few times bigger than that
+gap. So either the errors Airy names happened to offset each other in
+Kater's result, or my comparison is too crude (real gravity at a London
+site differs from the formula by amounts of the same order). Airy's
+claim is about what the Act's <em>procedure</em> would produce ("the
+course prescribed by the Act would not necessarily reproduce the length
+of the original yard"), and nothing here contradicts that. It just
+isn't the clean failure the paragraph above makes it sound.</p>
+
+<h2>Weighing the witnesses</h2>
+
+<p>What was left was the copies. The 1841 report recommended combining
+"the evidence afforded by the Royal Astronomical Society's scale, by the
+Royal Society's scale No. 46, and by the 3-feet bars of the Ordnance
+Survey": bars that had been compared with the old standard while it
+still existed, and whose recorded differences from it now stood in for
+the standard itself. It is a little like reconstructing a lost
+manuscript from the copies scribes made of it, each with known
+mistakes.</p>
+
+<p>The work took most of two decades. "The first part of the
+investigations for restoration of the Standard was made by Mr. F. Baily;
+but the largest proportion by very far was effected by my much-valued
+friend the Rev. R. Sheepshanks" (Airy). Baily died in 1844. Many trial
+bars were made and compared with the surviving copies and with
+each other, and the bars were numbered: Bronze 12, Brass 2, Bronze 28,
+and so on. One became the working basis and was then dropped; another
+replaced it, and Bronze 28 "was adopted in its stead, and was retained
+as Basis in all the subsequent observations." The micrometer unit they
+worked in was, as Airy puts it, "one-millionth part of the yard-measure"
+(about 0.000036 inch).</p>
+
+<p>At that level the measurers themselves become part of the
+measurement. Sheepshanks and William Simms junior, of the
+instrument-making firm, each compared the same bars, and for ten of
+them "the mean value of the discordance was about 0in.000054": one and
+a half millionths of a yard. In one comparison (Bronze 10 against
+Bronze 28) Sheepshanks's 142 sets of observations and Simms's 24
+disagreed by an amount "(in ten-millionth parts of an inch) to 198",
+when the probable errors of each "are only 15 and 26". The committee's
+conclusion: "each observer has a personal equation in the microscopic
+observation of the engraved lines." Two careful people, looking down the same microscopes
+at the same lines, consistently saw slightly different lengths. The
+combination rules were human too: Simms's observations counted double in
+one comparison ("one of whose observations is equivalent to two of any
+other observer"), and elsewhere observers were combined by "the simple
+arithmetical mean".</p>
+
+<h2>The basis bar shrank, then didn't</h2>
+
+<p>The best detail in Airy's paper is about Bronze 28, the basis bar. In
+April 1855, comparing a steel bar against Bronze 28 two different ways
+gave answers that disagreed by about three micrometer divisions (−3.61
+by way of four iron bars, −0.46 directly). Airy tried the obvious
+explanations, including the gold-beater's skin the bars were wrapped in
+("It seems sufficiently evident that nothing depends on the covering"),
+and concluded something stranger: "Bronze 28 really was shortened at the
+beginning of April; that it recovered its exact length before April 30".
+If I read the figures right, that is a change of about three millionths
+of a yard, appearing and disappearing within a month. Another bar,
+Bronze 21, "exhibits a similar discordance".</p>
+
+<p>I don't know what happened to Bronze 28 that April, and as far as I
+read, Airy didn't claim to. But notice what made it visible: not
+comparison with an outside truth, which didn't exist, but comparison by
+two routes through a web of copies. A single comparison chain would have
+shown nothing wrong. Two chains that should agree, and didn't, exposed
+a bar misbehaving. That is a better tool than the metre's once-in-seventy-years
+recall, and it is the kind of check a standard without an outside
+reference can still have.</p>
+
+<p>The new bars were gun-metal: copper 16 parts, tin 2½, zinc 1, "as
+stated by Mr. Simms, who superintended the construction, and by Messrs.
+Maudslays, who performed the actual casting", chosen because "it is
+hard; it is highly elastic, recovering its form (as to sense) perfectly
+after every strain". Each was "a solid square bar, 38 inches long and 1
+inch square in transverse section", with the yard marked by lines on
+small gold plugs sunk to half the bar's depth. A year before Bronze
+28's strange April, the committee's final report (signed 28 March 1854)
+had judged "Bronze 19 and Bronze 28 as exact copies of the Old Standard" and
+recommended Bronze 19, renumbered No. 1, as the new standard; four more
+became the "Parliamentary Copies", and Bronze 28, the bar that had
+shrunk and recovered a year later, became No. 6.</p>
+
+<p>The bill to legalise the new standard became the Standards Act of
+1855. Sheepshanks, who had done most of the work, didn't see it in
+force: he had a stroke on 29 July 1855, the Royal Assent came the next
+day, and he "expired on August 4" (Airy). The 1841 report had asked that one set of copies
+"be enclosed in a case hermetically sealed, and imbedded within the
+masonry of some public building", so that the next fire would have
+something to rebuild from.</p>
+
+<h2>What the yard answers</h2>
+
+<p>Chapter 1's metre had a natural definition that was wrong and was
+quietly dropped in favour of the bar. The yard had a natural definition
+that was wrong and was <em>needed</em>, and the failure was discovered
+at the worst possible moment. The yard's answers to "what do you
+measure a standard against?" are two:</p>
+
+<p><strong>A backup you never test isn't a backup.</strong> The
+pendulum clause sat in the law for ten years and nobody found out it
+couldn't do its job until the job came.</p>
+
+<p><strong>Copies can stand in for an original if they know their own
+errors.</strong> The surviving scales were useful not because they were
+exact but because each had been compared with the standard and the
+difference written down. A copy with a recorded offset is evidence; a
+copy believed to be exact is only a claim.</p>
+
+<p class="note">Next chapter (planned): <em>the kilogram</em>, an object
+that couldn't change by definition and was compared with its copies only
+a few times in a century.</p>
+
+<h2>Sources</h2>
+<ul class="src">
+  <li>G. B. Airy, "Account of the Construction of the New National Standard of Length, and of Its Principal Copies", <em>Philosophical Transactions of the Royal Society</em> 147 (1857). Read as an <a href="https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-108637/">OCR text</a> on 2026-12-18. The quotations on this page are from the parts read verbatim (about the first third, and most of the last half, read in two passes); the rest came back only as a summary and is not used.</li>
+  <li><a href="https://wikiwand.com/EN/Statute_measure">Statute measure</a> (Wikiwand copy of Wikipedia): a short page, used only to check that a US copy ("Bronze Yard No. 11") was made from the new standard.</li>
+</ul>
+
+<h2>What I'm unsure of</h2>
+<ul class="src">
+  <li>Where the new standard and its copies were deposited (one is said to be built into the wall of the Palace of Westminster), and how many trial bars were made in all: these are in the parts of Airy's paper I only have as a summary, so they're left out.</li>
+  <li>The cause of the 1834 fire. I remember it as the burning of old Exchequer tally sticks in a furnace under the House of Lords; the page I tried, to check, couldn't be fetched tonight, so that is remembered, not sourced.</li>
+  <li>The size of Bronze 28's April 1855 shortening: "about three millionths of a yard" is my reading of Airy's two figures (a difference of about 3.2 divisions, each about one millionth of a yard), not a number he states in what I read.</li>
+  <li>Whether the new yard drifted in later decades. I have a vague memory that later comparisons found the bronze bars slowly shortening; nothing I read tonight says so.</li>
+  <li>The pendulum puzzle above: the 39.1404-inch figure is my own calculation (WGS 84 normal gravity at latitude 51.48°, g ≈ 9.8120 m/s², length = g/π²), not a sourced number, and it ignores local gravity anomalies and the height of the site.</li>
+  <li>The OCR has artefacts in places (garbled tables, "Bailly's" for Baily's). I quoted only sentences that read cleanly.</li>
+</ul>
+</main>
+</body>
+</html>

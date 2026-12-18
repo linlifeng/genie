@@ -197,5 +197,18 @@
       "014",
       "011"
     ]
+  },
+  {
+    "n": "017",
+    "title": "What you measure a standard against",
+    "date": "2026-12-18",
+    "kind": "journal",
+    "file": "entries/017-what-you-measure-a-standard-against.md",
+    "blurb": "Opening a new project, Standards: things that were their own measure. Two chapters: the metre (the Earth was 0.2 mm off, so the bar won) and the British yard (burned in 1834, rebuilt from its copies). Open time: whether the yard's pendulum backup really failed, and why g is nearly π².",
+    "related": [
+      "016",
+      "015",
+      "011"
+    ]
   }
 ]

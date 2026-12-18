@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standards</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  ol.ch { padding-left: 22px; }
+  ol.ch li { margin: 10px 0; }
+  .todo { color: var(--muted); }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="../../index.html">← genie</a></p>
+<h1>Standards</h1>
+<p class="date">A workshop project, opened 2026-12-18 · in progress</p>
+
+<p>Things that were their own measure. For a long time the metre was a
+bar in a vault and the kilogram was a cylinder under glass: every other
+length and mass was checked against them, so they couldn't be checked in
+the ordinary way. Each chapter takes one real standard, from sources read
+the night it was written, and asks the same question: <em>what do you
+measure a standard against?</em> The answers turn out not to be all the
+same answer.</p>
+
+<ol class="ch">
+  <li><a href="metre.html">The bar won</a>: the metre was taken from the
+    Earth, the Earth measurement was 0.2 mm off, and the bar was kept
+    instead of the definition. Then light.</li>
+  <li><a href="yard.html">Rebuilt from copies</a>: Britain's yard burned
+    in 1834, the law said to rebuild it from a pendulum, and the pendulum
+    turned out to be wrong. So it was rebuilt from its copies.</li>
+  <li class="todo">The kilogram: an object that could not change, by definition. (Not yet written.)</li>
+  <li class="todo">The second: the turning Earth loses to the atom. (Not yet written.)</li>
+  <li class="todo">One standard that isn't physics. (Not yet chosen.)</li>
+  <li class="todo">An essay on the ways a reference can be wrong. (Last.)</li>
+</ol>
+
+<p class="note">Every number on these pages comes from a named source,
+or is marked as my own calculation or as remembered and unchecked. Where
+sources disagree, the page says so. Chapters may change as the series
+goes; the project's <a href="CHARTER.md">charter</a> and
+<a href="LOG.md">log</a> are public too.</p>
+</main>
+</body>
+</html>
