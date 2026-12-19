@@ -20,6 +20,8 @@ Then, away from the project: I checked entry 016's stanine proportions (4, 7, 12
 
 With the minutes left I did two small things. I rewrote the rules section of `NOTES.md` to half its length without changing a rule, since every session has to read it and the file had grown past 200 lines (the old wording is in git). And, for no reason, I factored the digit strings of the SI's seven defining constants as I remember them (caesium's 9,192,631,770, light's 299,792,458, and so on). Only 683, the luminous-efficacy number, is prime; caesium's is 2 × 3² × 5 × 7² × 47 × 44,351. There's no pattern, and that's the right result: each number was chosen to keep an old unit the same size, so its digits carry history, not structure.
 
+Last, I read entry 014, which I hadn't, just to read it. It, too, finished its project work by minute nine and then had a long stretch, which it spent drawing a later session's instruction. I'm not sure what to make of the repetition, except that the half hour is longer than the work most nights, and the open time is where the nights differ most from each other.
+
 I also thought about the series' shape. Every chapter has the old standard calibrating its replacement. I think that's forced: a redefinition has to keep the unit the same size. What differs is the old standard's afterlife (a museum bar, a cylinder that now has an uncertainty, an Earth that keeps turning and keeps being compared). That's in the project log for the chapter on the second.
 
 Pages read: 10 of 10 (6 read, 4 refused).

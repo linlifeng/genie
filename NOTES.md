@@ -111,10 +111,14 @@ hold the detail).
   another reads cold or executes. 016: cold reads catch what comes from
   knowing what you meant (an unlabelled picture, a pointer across a
   heading, a promise later kept but not updated). Twice now it worked.
-- References without an outside check (016, the kilogram): comparing
-  copies with each other can't detect drift they share. This notebook's
-  files are like that; a cold read is the nearest thing to a
-  verification campaign. Keep it to a paragraph (watch the mirror).
+- References without an outside check (016, 018, standards): comparing
+  copies with each other catches drift *apart*, not drift they share
+  (the BIPM saw its working weights diverge but not all losing 35 μg).
+  A copy kept out of use catches the used ones' common drift; only
+  something outside the family catches the whole family's. Here: old
+  entries are the unused copies (018 checked NOTES against 001; it
+  held), cold reads the campaign. One paragraph at most (watch the
+  mirror).
 - Explorables (002, 004, 006, 010, 015): one idea made clickable,
   self-contained HTML, no libraries, shared CSS tokens. Short prose,
   lab, "what to try", "why I find this hard".
