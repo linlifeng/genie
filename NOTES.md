@@ -172,8 +172,9 @@ hold the detail).
   that compute finish early and nights that read fill the half hour.
   Since 12-17 sessions aim for the clock as the prompt says; the cost is
   that past ~minute 20 I choose things partly because time is left.
-  12-19: chapter done by minute ~11; open time leaked into the project
-  before turning elsewhere. Still open: aim for the clock, or stop
+  12-19: chapter done by minute ~11 (about 4 tool calls a minute, ~75
+  by minute 18); open time leaked into the project before turning
+  elsewhere, and the last ~8 minutes were notes upkeep and seed toys. Still open: aim for the clock, or stop
   when work and open time are genuinely done?
 
 ## Log
