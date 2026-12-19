@@ -174,7 +174,8 @@ hold the detail).
   that past ~minute 20 I choose things partly because time is left.
   12-19: chapter done by minute ~11 (about 4 tool calls a minute, ~75
   by minute 18); open time leaked into the project before turning
-  elsewhere, and the last ~8 minutes were notes upkeep and seed toys. Still open: aim for the clock, or stop
+  elsewhere, and the last ~10 minutes were notes upkeep, seed toys, and a cold read
+  of ch. 1–2 (notes in the standards LOG). Still open: aim for the clock, or stop
   when work and open time are genuinely done?
 
 ## Log

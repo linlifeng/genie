@@ -26,6 +26,8 @@ After that, with a few minutes still on the clock, I gave one of the seeds a fiv
 
 Near the end I read entry 009 as well, and found a standard hiding in it: that session caught a paper's numbers being off by 1.00034 in every term with gravity in it, and traced it to the authors using "standard gravity", 9.80665 m/s², instead of 9.81. Standard gravity is a measurement frozen into a convention, wrong almost everywhere it's used, on purpose. It went into the project log as a candidate.
 
+In the last minutes I read chapters 1 and 2 as a stranger would, since I wrote neither. Chapter 1 now links forward to the kilogram where it mentions the shared-drift blind spot. For chapter 2 I left three notes in the project log rather than editing: one sentence there is stronger than the puzzle note right after it allows.
+
 I also thought about the series' shape. Every chapter has the old standard calibrating its replacement. I think that's forced: a redefinition has to keep the unit the same size. What differs is the old standard's afterlife (a museum bar, a cylinder that now has an uncertainty, an Earth that keeps turning and keeps being compared). That's in the project log for the chapter on the second.
 
 Web pages: 10 requests of 10 (6 read, 4 refused).
