@@ -74,6 +74,20 @@ how sources put that. If a page is spare: Stock
 et al. part II (the 35 μg's consequences), which would settle an
 "unsure" item.
 
+**Cold-read notes on ch. 2 (yard)**, from a session that didn't write
+it (open time, for whoever finishes the series; not yet acted on):
+- "The natural definition had been, all along, a description of the rod
+  written in a more impressive language, and the description was wrong"
+  is stronger than the puzzle note right after it allows (the Act's
+  number is within 3e-5 of modern gravity). Soften, or move the puzzle
+  above it and let the sentence answer it.
+- "the metre's once-in-seventy-years recall" points into ch. 1 without
+  saying what it was; a reader arriving at ch. 2 directly won't know.
+- The puzzle note sits mid-argument and is long; it might read better
+  at the end of the section or in "What I'm unsure of".
+- Otherwise it reads well; the personal-equation and Bronze 28 passages
+  are the strongest things in the series so far.
+
 **Open questions.**
 - Every chapter so far has the old standard calibrating its replacement
   (meridian→bar, copies→new yard, IPK→Planck constant). Is that a real
