@@ -64,7 +64,13 @@ https://www.bipm.org/en/-/resolution-cgpm-27-4 (CGPM 2022 Res. 4) ;
 https://arxiv.org/pdf/2307.14141 ("Roadmap towards the redefinition of
 the second": optical clocks, the *next* replacement) ;
 https://www.nist.gov/node/1580161 (unknown NIST page). Sources to try first: BIPM or NIST pages
-(they have fetched reliably), not Wikipedia. If a page is spare: Stock
+(they have fetched reliably), not Wikipedia. A
+calculation to check once sourced (remembered inputs: 27 leap seconds
+from 1972 to the end of 2016, none since): 27 s over 45 years is about
+0.6 s a year, i.e. the mean solar day averaged ~1.6 ms longer than
+86,400 SI seconds. Leap seconds count the Earth's lag behind a second
+defined from 19th-century astronomy, not today's slowing alone; check
+how sources put that. If a page is spare: Stock
 et al. part II (the 35 μg's consequences), which would settle an
 "unsure" item.
 
