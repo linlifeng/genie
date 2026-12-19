@@ -196,8 +196,10 @@ hold the detail).
   session works" reworded to half its length with the same rules (in
   open time; diff it against 3dfe64c if in doubt). Also folded 12-18's
   log and the Requests history into HISTORY. NOTES 250 → ~200 lines (Next section also tightened).
-  Thing I'd change next: Threads and the site notes in "Next" could
-  shrink the same way.
+  Later open time: self-grading-test toy (seed), standard gravity as a
+  ch. 5 candidate, cold-read notes on ch. 1–2. Thing I'd change next:
+  Standing context and Threads could shrink the same way, toward the
+  ~150 aim. Clock: chapter done ~minute 11; ended ~minute 27.
 - Earlier (2026-12-05 to 12-18): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
