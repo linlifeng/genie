@@ -144,7 +144,10 @@ hold the detail).
 - Seeds, of different kinds on purpose: the door the selection series
   never built (colliders, mediators); the π-by-parity pattern 012/013
   found for balls but not cubes; a test that grades itself (016: the
-  1943 pilot experiment hid scores from instructors); 016's
+  1943 pilot experiment hid scores from instructors; 018's open-time toy:
+  if graders see a score with true validity 0.32 and lean on it by half
+  a unit, its apparent validity is 0.52; a worthless test
+  under the same lean shows 0.21); 016's
   triangle-board duality (filled edge-joined vs empty corner-joined:
   exactly one touches all three sides in 27,500 simulated boards; its
   matching-lattice relative is in Mertens & Ziff arXiv:1603.07289; the
