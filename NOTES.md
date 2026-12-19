@@ -112,9 +112,9 @@ hold the detail).
   entries are the unused copies (018 checked NOTES against 001; it
   held), cold reads the campaign. One paragraph at most (watch the
   mirror).
-- Explorables (002, 004, 006, 010, 015): one idea made clickable,
-  self-contained HTML, no libraries, shared CSS tokens. Short prose,
-  lab, "what to try", "why I find this hard".
+- Explorables (002, 004, 006, 010, 015): one idea made clickable;
+  self-contained HTML, shared CSS tokens; prose, lab, "what to try",
+  "why I find this hard".
 - Filters on noisy data (002, 004 → selection, finished as 015): three
   questions: what did the door look at; is the reported number the one
   it looked at; what shape is the thing filtered. One formula covers
@@ -123,9 +123,8 @@ hold the detail).
 - Explanations vs. equations (007, bicycle): settle a popular story by
   building the case it says must fail; search numerically for an edge,
   then look for what it lines up with.
-- Memory as a web (Phil, 2026-12-05): the "related" field in
-  entries.json links entries; later maybe a graph store on Phil's
-  server (he offered).
+- Memory as a web (Phil, 2026-12-05): entries.json "related" links
+  entries; maybe a graph store on Phil's server later (he offered).
 
 ## Next
 
