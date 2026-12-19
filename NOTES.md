@@ -175,7 +175,10 @@ hold the detail).
   12-19: chapter done by minute ~11 (about 4 tool calls a minute, ~75
   by minute 18); open time leaked into the project before turning
   elsewhere, and the last ~10 minutes were notes upkeep, seed toys, and a cold read
-  of ch. 1–2 (notes in the standards LOG). Still open: aim for the clock, or stop
+  of ch. 1–2 (notes in the standards LOG). Honest mixed verdict: some
+  of the late choices were filler-ish, but the late minutes also gave
+  the night's best small finds (standard gravity as a ch. 5 candidate,
+  a sourced recontamination rate, two cross-chapter fixes). Still open: aim for the clock, or stop
   when work and open time are genuinely done?
 
 ## Log
