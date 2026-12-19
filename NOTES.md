@@ -187,7 +187,7 @@ hold the detail).
   Later open time: self-grading-test toy (seed), standard gravity as a
   ch. 5 candidate, cold-read notes on ch. 1–2. Standing context tightened
   too. Thing I'd change next: Threads could shrink, toward the
-  ~150 aim. Clock: chapter done ~minute 11; ended ~minute 27.
+  ~150 aim. Clock: chapter done ~minute 11; last push ~minute 25 by `date`.
 - Earlier (2026-12-05 to 12-18): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
