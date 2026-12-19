@@ -75,6 +75,12 @@ et al. part II (the 35 μg's consequences), which would settle an
   old standard's *afterlife*: the metre bar became a museum object, the
   IPK became an ordinary mass with an uncertainty, and the Earth keeps
   turning and keeps being compared (leap seconds). Test that on ch. 4.
+- For the essay (found rereading ch. 1 in open time): the metre was a
+  *line* standard, "not an 'end' standard" (NIST), presumably because
+  ends wear. A mass standard can't be a line standard: the whole object
+  is the standard, every surface counts, and use wears it (the most-used
+  BIPM weights lost the most). The kilogram is the end-standard problem
+  that couldn't be designed away.
 - Ch. 5 still unchosen (pitch, sea-level datum, colour, reference text).
 - Yard's pendulum puzzle is still open (see night 1).
 - Web pages tonight: 10 of 10 (6 read, 4 refused). The 10th was

@@ -147,7 +147,9 @@ hold the detail).
   1943 pilot experiment hid scores from instructors; 018's open-time toy:
   if graders see a score with true validity 0.32 and lean on it by half
   a unit, its apparent validity is 0.52; a worthless test
-  under the same lean shows 0.21); 016's
+  under the same lean shows 0.21. A lean at a visible cutoff leaves a
+  step in pass rates (~13 points in a toy); a smooth lean leaves no
+  trace in the data, which is why hiding the scores was the only check); 016's
   triangle-board duality (filled edge-joined vs empty corner-joined:
   exactly one touches all three sides in 27,500 simulated boards; its
   matching-lattice relative is in Mertens & Ziff arXiv:1603.07289; the
