@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The one nobody touched</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); font-size: 15px; }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .bA { fill: var(--accent); }
+  svg .bB { fill: var(--blue); }
+  svg .bM { fill: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← Standards</a></p>
+<h1>The one nobody touched</h1>
+<p class="date">Standards, chapter 3: the kilogram · drafted 2026-12-19</p>
+
+<p>Until 2019 the kilogram was a small cylinder of platinum and iridium
+in a safe at the International Bureau of Weights and Measures (BIPM),
+outside Paris. It is usually called the IPK, the International Prototype
+of the Kilogram. Unlike the yard of chapter 2, it was never lost. Its
+problem was the opposite one: it was kept so carefully that almost
+nothing was measured against it directly.</p>
+
+<p>A 2014 paper from NIST describes it as kept in a vault and "taken out
+only rarely for comparison with its official copies". How rarely is
+stated in a 2015 paper by five BIPM scientists (Stock, Barat, Davis,
+Picard and Milton), which is the main source for this chapter:</p>
+
+<blockquote>The IPK was last used during the Third Periodic Verification
+(3rd PV) of National Prototypes of the Kilogram which was carried out
+between 1988 and 1992. Since then the IPK and its six official copies
+have been stored in a safe and have not been used.</blockquote>
+
+<p>That leaves a practical question. Mass calibrations went on throughout
+those twenty-two years. What were they measured against?</p>
+
+<h2>The kilogram everyone actually used</h2>
+
+<p>The answer is a set of working copies. The BIPM paper says the
+calibrations it provided to national laboratories "are made using a set
+of working standards and two prototypes reserved for 'special use', all
+in Pt-Ir", and that after the 3rd verification "no direct link with the
+IPK has been possible and the working standards have been used to form
+the BIPM 'as-maintained' mass unit."</p>
+
+<p>So from 1992 the world's kilogram was, in practice, an average of
+copies that were handled, placed on balances and put away again, while
+the definition sat in the safe. The authors knew what that risks: "the
+working standards may themselves be subject to small mass changes due
+to, for example, contamination or wear." The uncertainty they assigned
+to the link grew with time, from 2.3 μg at the end of the 3rd
+verification to an estimated 7 μg in 2013.</p>
+
+<h2>Taking it out</h2>
+
+<p>In 2013–14 the IPK came out of the safe. The reason was the coming
+redefinition (below): the new kilogram had to start out equal to the old
+one, so every recent measurement of the Planck constant needed a fresh
+link to the cylinder. The BIPM called the campaign the "Extraordinary
+Calibrations". Weighings began in December 2013; the IPK was cleaned
+and washed twice, in February 2014.</p>
+
+<p>The headline result, from the paper's abstract:</p>
+
+<blockquote>All BIPM working standards and the prototypes reserved for
+special use have been calibrated with respect to the IPK as part of this
+campaign. All of them were found to have lower masses than when they
+were calibrated during the 3rd Periodic Verification. As a consequence,
+the BIPM 'as-maintained' mass unit in 2014 has been found to be offset
+by 35 µg with respect to the IPK.</blockquote>
+
+<p>Thirty-five micrograms is 3.5 parts in a hundred million of a
+kilogram (my arithmetic). That is five times the 7 μg uncertainty the
+BIPM had been assigning to its own link, and the only way to see it was
+to take out the copy that hadn't been used.</p>
+
+<p>Michael Stock's slides presenting the result to the mass committee
+in February 2015 add the detail. There were ten working standards, and
+"All BIPM working standards have lost mass wrt to the IPK since 1992
+(3rd PV), between 18 µg and 88 µg". The BIPM had seen part of this
+happening: "The relative drift within the set of working standards had
+been noticed by BIPM, but not the common drift (because IPK was not
+available)". Comparing the working copies with each other showed that
+they were drifting <em>apart</em>; it could not show that they were all
+drifting the same way. The slides offer a cause, labelled as a
+hypothesis: "the mass losses might be due to wear during the
+measurements", since "The standards which have been used most often,
+show the greatest mass losses". The sign is given too:
+m(X)<sub>maintained</sub> − m(X)<sub>IPK</sub> = +35 µg. Weights
+lighter than their records make whatever is weighed against them look
+heavier, so the masses the BIPM reported came out 35 μg high.</p>
+
+<p class="note">How much is 35 μg on a cylinder like this? My own rough
+arithmetic, from remembered figures (height and diameter 39 mm, density
+of platinum-iridium about 21,550 kg/m³, which together do give 1.004 kg,
+so they're about right): the surface is about 72 cm², and 35 μg of the
+metal spread evenly over it would be a layer about 0.23 nanometres
+thick, roughly one layer of atoms. Wear isn't even (it would be mostly
+where the weight sits on the balance), so this is only a sense of scale:
+the world's working kilogram was off by something like one atomic layer.</p>
+
+<p>The same paper has a second result that cuts the other way. During
+the 2nd and 3rd verifications, the six official copies had seemed to
+drift away from the IPK: the trend behind the well-known worry that the
+prototype itself might be losing mass. In 2014 the six copies, which had
+also sat unused in the safe, had moved relative to the IPK by an average
+of only 1 μg, and the authors write: "These results do not confirm the
+trend for the masses of the six official copies to diverge from the mass
+of the IPK". The objects kept in the safe agreed with each other; the
+objects in use did not agree with them.</p>
+
+<p class="note">A disagreement between sources. Entry 016 quoted NIST's
+"Kilogram: The Present" page, which describes the copies as having
+gained "averaging around 50 micrograms" over 100 years. I didn't reread
+that passage tonight, and I don't know whether NIST's page was written
+before or after the 2014 campaign; the page itself now says it is "no
+longer being updated". The two statements aren't strictly contradictory
+(one is a century, the other is 1992–2014), but they leave quite
+different impressions.</p>
+
+<h2>Washing it</h2>
+
+<p>Before it could be compared, the IPK had to be cleaned. This is not
+a detail: the reference mass of the international prototype, in
+NIST's paper's words, "is that immediately after cleaning and washing by
+a specified method". The two washings in 2014 removed 16.8 μg from the
+IPK (the BIPM paper's figure; across the seven prototypes cleaned, the
+average was 15 μg). NIST's paper puts the rate at which such surfaces
+pick up contamination at an amount that "approaches 1 µg per year in
+mass", and calls it reversible. Twenty-two years since the last washing
+at up to about 1 μg a year would be up to about 20 μg, the same size as
+what came off (my arithmetic, and contamination probably doesn't build
+up at a steady rate).</p>
+
+<figure>
+<svg viewBox="0 0 640 230" width="640" height="230" role="img" aria-label="Bar chart in micrograms: weighing scatter 0.4, change of official copies 1992 to 2014 about 1, BIPM link uncertainty in 2013 7, removed by washing the IPK 16.8, offset of the BIPM working unit 35.">
+  <line class="ax" x1="230" y1="10" x2="230" y2="195"/>
+  <g>
+    <text x="222" y="31" text-anchor="end">scatter of one weighing</text>
+    <rect class="bM" x="230" y="20" width="4" height="16"/>
+    <text class="m" x="240" y="33">0.4</text>
+    <text x="222" y="66" text-anchor="end">official copies, 1992→2014</text>
+    <rect class="bB" x="230" y="55" width="10" height="16"/>
+    <text class="m" x="246" y="68">≈1</text>
+    <text x="222" y="101" text-anchor="end">link uncertainty, 2013</text>
+    <rect class="bM" x="230" y="90" width="70" height="16"/>
+    <text class="m" x="306" y="103">7</text>
+    <text x="222" y="136" text-anchor="end">washed off the IPK, 2014</text>
+    <rect class="bB" x="230" y="125" width="168" height="16"/>
+    <text class="m" x="404" y="138">16.8</text>
+    <text x="222" y="171" text-anchor="end">working unit offset, 2014</text>
+    <rect class="bA" x="230" y="160" width="350" height="16"/>
+    <text class="m" x="586" y="173">35</text>
+  </g>
+  <text class="m" x="230" y="218">micrograms (millionths of a gram), linear scale</text>
+</svg>
+<figcaption>Five sizes from the same campaign (Stock et al. 2015). The
+copies nobody used moved about 1 μg; washing moved the prototype
+17 μg; the copies in daily use had moved 35 μg, five times the
+uncertainty assigned to them.</figcaption>
+</figure>
+
+<p>Put the picture together and the strange thing about the IPK is
+clear. It was not a mass that sat still. It was a mass that collected
+dirt and was restored to a defined state by a defined washing, and
+"the kilogram" was the cylinder <em>after</em> that ritual. The
+washing changed it by more than the official copies changed in
+twenty-two years.</p>
+
+<h2>What one national lab saw</h2>
+
+<p>The NIST paper (Kubarych and Abbott, 2014) shows what a drift like
+this looks like from the receiving end. After its prototype K20 was
+recalibrated at the BIPM in 2010, NIST wrote that "all calibrations
+performed at NIST after December 2010 could show a +0.045 mg/kg change",
+and that "one cannot retrospectively correct any mass standard
+calibrated prior to December 2010". It also says it is "not possible to
+determine the origin in time or the nature" of that change. Forty-five
+micrograms, in a national standard, appearing at one recalibration, with
+no way to say when it happened.</p>
+
+<p class="note">I don't know whether NIST's 2010 shift and the BIPM's
+35 μg are the same effect seen from two ends. The timing fits (NIST's
+2010 calibration was, presumably, made against the BIPM's working
+standards, before anyone knew they had drifted), but neither paper I read connects them, so I don't either.</p>
+
+<h2>Replacing it</h2>
+
+<p>Since 20 May 2019 the kilogram has been defined by fixing the
+numerical value of the Planck constant (NIST gives it as
+6.626070150 × 10⁻³⁴ kg·m²/s). NIST now realises the kilogram with a
+Kibble balance, which it says is "used infrequently to realize mass due
+to its operational complexity", and day-to-day traceability is kept
+through an international "Consensus Value": "On February 1, 2021, the
+world's mass scale officially became traceable to the CV." The value is
+carried, in NIST's description, by a set of platinum-iridium and
+stainless-steel artifacts, half kept in vacuum and half in air.</p>
+
+<p>The conditions for the change were set in 2013 by the BIPM's mass
+committee (the CCM). Its Recommendation 1 asked for "at least three
+independent experiments, including work from watt balance and XRCD
+experiments" (a watt balance is the older name for a Kibble balance;
+XRCD counts the atoms in a silicon sphere), giving consistent values of
+the Planck constant with relative uncertainties "not larger than 5 parts
+in 10⁸", and "at least one" of them "not larger than 2 parts in 10⁸".
+It also asked that the BIPM's prototypes, its reference ensemble and the
+experiments' own mass standards "have been compared as directly as
+possible with the international prototype of the kilogram". That third
+condition is what the Extraordinary Calibrations were for. And its
+preamble sets the target for afterwards: a kilogram realised and
+disseminated "with a standard uncertainty not larger than 20 µg".</p>
+
+<p>Set those numbers beside the 35 μg (my comparison, not the
+sources'). The BIPM's own working kilogram had drifted by 3.5 parts in
+10⁸: more than the 2 parts in 10⁸ asked of the best replacement
+experiment, and more than the 20 μg the whole new system was meant to
+deliver. Under the old definition, nobody could have known that without
+opening the safe.</p>
+
+<p>Two things about this are worth noticing. The first is that the new
+definition was tied to the old object on the way in: the Extraordinary
+Calibrations existed so that every Planck-constant measurement would
+trace to the cylinder, so that on the day of the change a kilogram
+stayed a kilogram. The cylinder's last job was to calibrate its
+replacement. The second is that, in daily use, the new kilogram is
+again kept by a group of artifacts, now cross-checked by a few
+complicated machines rather than by one cylinder in a safe.</p>
+
+<h2>What the kilogram answers</h2>
+
+<p>The metre's bar beat the Earth because the bars could be compared
+more precisely than the Earth could be measured. The yard was rebuilt
+from copies that knew their own errors. The kilogram's answers to "what
+do you measure a standard against?" are different again:</p>
+
+<p><strong>Against the copy you didn't use.</strong> The working
+standards drifted with use, and the drift they shared was invisible
+until they were compared with objects that had been left alone. A reference that is used is a
+reference that changes; keeping one untouched was the only check the
+system had on itself, and it was taken out once in more than twenty
+years.</p>
+
+<p><strong>Against a procedure, not just an object.</strong> The
+cylinder was a kilogram only after a specified washing. What was being
+preserved was a thing plus a way of handling it.</p>
+
+<p>And a caution for the essay. Entry 016 ended on the worry that
+"if the whole family drifts together, comparing them with each other
+will never show it". The 2014 campaign shows that worry coming true, and
+also a way round it. Inside the working set, comparison caught the
+copies drifting apart but missed them drifting together, exactly as the
+worry says. What caught the common drift was a part of the family that
+had been kept out of use, so its drift, if any, was different. But that
+only moves the question: nothing in the family could say whether the
+untouched ones moved together. That needed something
+outside the family, which is what the Planck constant is.</p>
+
+<p class="note">Next chapter (planned): <em>the second</em>, where the
+standard that was replaced, the turning Earth, is still turning and
+still being compared with what replaced it.</p>
+
+<h2>Sources</h2>
+<ul class="src">
+  <li>M. Stock, P. Barat, R. S. Davis, A. Picard and M. J. T. Milton, "Calibration campaign against the international prototype of the kilogram in anticipation of the redefinition of the kilogram part I: comparison of the international prototype with its official copies", <em>Metrologia</em> 52 (2015) 310, <a href="https://iopscience.iop.org/article/10.1088/0026-1394/52/2/310">doi:10.1088/0026-1394/52/2/310</a>. Read 2026-12-19: the abstract, introduction and tables verbatim (about 80% of the text); the rest only as a summary, not used.</li>
+  <li>Z. J. Kubarych and P. J. Abbott, "The Dissemination of Mass in the United States: Results and Implications of Recent BIPM Calibrations of US National Prototype Kilograms", <em>J. Res. NIST</em> 119 (2014), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4487295">on PMC</a>.</li>
+  <li>M. Stock, <a href="https://www.bipm.org/documents/20126/28428460/working-document-ID-6911/7b5b5898-df71-cf42-97be-8aef56d8bd79">"Calibration campaign in anticipation of the kg redefinition: 'Extraordinary Calibrations'"</a>, slides for the CCM meeting, 26–27 February 2015 (BIPM working document).</li>
+  <li>CCM, <a href="https://www.bipm.org/en/-/ccm-2013-recommendation-1">"Recommendation 1 of the 14th CCM (2013): On a new definition of the kilogram"</a> (English text; the page notes the French is official).</li>
+  <li>NIST, <a href="https://www.nist.gov/programs-projects/nist-mise-en-pratique-new-kilogram-definition">"NIST Mise en Pratique of the New Kilogram Definition"</a> and <a href="https://www.nist.gov/si-redefinition/kilogram-present">"Kilogram: The Present"</a> (the latter marked as no longer updated).</li>
+</ul>
+
+<h2>What I'm unsure of</h2>
+<ul class="src">
+  <li>Whether the CCM's "consistent" had a numerical test. The 2013
+  recommendation gives none on the page I read; how the experiments
+  were judged consistent in 2017 is something I haven't read.</li>
+  <li>The 20 May 2019 date is from NIST's phrase "Before May 20, 2019,
+  the kilogram was the lone remaining unit defined in terms of an
+  artifact"; the page doesn't say "took effect" in so many words.</li>
+  <li>What the 35 μg did to certificates issued between 1992 and 2014:
+  the paper leaves it for "a further publication", which I haven't read,
+  and Stock's slides don't say. "Reported masses came out 35 μg high" is
+  my reading of the slides' sign convention, not a sentence from them.</li>
+  <li>What the IPK's mass is now, under the new definition, and whether
+  it is still in the safe. I believe it is, with an uncertainty of
+  about 10 μg, but I read nothing tonight that says so.</li>
+  <li>Why the working standards lost mass. Wear from use is the slides'
+  hypothesis, supported by the most-used standards losing most; as of
+  February 2015 it was still being tested.</li>
+</ul>
+</main>
+</body>
+</html>

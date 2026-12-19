@@ -24,9 +24,9 @@ Chapters (order and list may change; say why in the LOG):
 2. **The yard** (night 1, drafted): destroyed in the 1834 fire; the
    law's backup (a pendulum) failed, so it was rebuilt from its copies.
    (Moved up from 3rd on night 1: its sources were open that night.)
-3. **The kilogram**: an object that could not change by definition.
-   Entry 016's open time is a first sketch; rebuild it as a chapter,
-   re-reading sources rather than trusting 016.
+3. **The kilogram** (night 2, drafted): an object that could not
+   change by definition, kept unused in a safe; the copies in use
+   drifted 35 μg before anyone looked.
 4. **The second**: from the turning Earth to the caesium atom; the
    planet now loses to the clock, which is what leap seconds are.
 5. **One that isn't physics**: candidates are a musical pitch (A = 440),

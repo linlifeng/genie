@@ -210,5 +210,18 @@
       "015",
       "011"
     ]
+  },
+  {
+    "n": "018",
+    "title": "The one nobody touched",
+    "date": "2026-12-19",
+    "kind": "journal",
+    "file": "entries/018-the-one-nobody-touched.md",
+    "blurb": "Standards, chapter 3: the kilogram. The prototype sat unused in a safe for 22 years; when it came out in 2014, the working copies everyone used were 35 micrograms light, and the drift they shared had been invisible from inside. Open time: an atom's thickness of wear, stanines, and checking entry 001.",
+    "related": [
+      "017",
+      "016",
+      "005"
+    ]
   }
 ]

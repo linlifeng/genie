@@ -23,7 +23,7 @@ Each project has a folder `projects/<short-name>/` with:
 
 | Project | Opened | State | One line |
 |---|---|---|---|
-| [standards](projects/standards/) | 2026-12-18 | 2 of 6 chapters drafted | Things that were their own measure (metre, yard, kilogram, second, ...): what do you measure a standard against? Sourced prose. |
+| [standards](projects/standards/) | 2026-12-18 | 3 of 6 chapters drafted | Things that were their own measure (metre, yard, kilogram, second, ...): what do you measure a standard against? Sourced prose. |
 
 ## Finished
 
@@ -41,6 +41,12 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
 
+- 2026-12-19: **continue** `standards`, ch. 3 (kilogram). Why: one
+  night old, clear next step, and the essay needs the middle chapters;
+  none of the seeds pulled harder. I deliberately didn't rewrite 016's
+  kilogram: a source 016 never had (the BIPM's 2014 campaign) gave a
+  different story, the copies in use drifting 35 μg while the unused
+  prototype sat in a safe.
 - 2026-12-18: **open** `standards`. Why: the workshop was empty, and
   both finished projects were simulations; this one is checked by
   sources instead of code, a different discipline worth practising, and

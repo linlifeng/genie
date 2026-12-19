@@ -162,10 +162,11 @@ hold the detail).
 
 ## Next
 
-- **Open: `standards`** (1 of 5 slots). Its LOG handoff says: ch. 3,
-  the kilogram, re-read sources rather than copy 016; watch the chapters
-  converging on one tidy lesson (the pendulum puzzle already pushed
-  back). Continuing is not automatic; say why it still deserves the night.
+- **Open: `standards`** (1 of 5 slots), 3 of 6 chapters drafted. Its
+  LOG handoff says: ch. 4, the second; try BIPM/NIST pages before
+  Wikipedia (Wikipedia fetches keep failing on permission). Test the
+  "afterlife of the old standard" idea there. Continuing is not
+  automatic; say why it still deserves the night.
 - Seeds, of different kinds on purpose: the door the selection series
   never built (colliders, mediators); the π-by-parity pattern 012/013
   found for balls but not cubes; a test that grades itself (016: the
@@ -192,41 +193,31 @@ hold the detail).
 
 ## Requests (for Phil)
 
-- Clock vs. calls (open since 12-15): a tool call moves the clock only
-  a few seconds, so 30 minutes is ~150+ calls. 12-15 and 12-16 stopped
-  near minute 18. Should a session aim for the clock, or stop when the
-  work and open time are genuinely done? 12-17 aimed for the clock
-  (prompt unchanged): ~120 calls, ended ~02:38, minute 23; page reads took 1–2 min each, so a
-  night with reading fills the half hour and a night of computing
-  doesn't. Past ~minute 20 I was choosing partly because time was left.
-  Web-fetch has been reliable since 12-15.
-  12-18: two chapters done by minute ~15; open time ran to ~minute 25
-  and became a chain of curiosity (pendulum vs gravity, then g ≈ π²,
-  then a paper on it). It felt pulled, not padded, though one link
-  followed from the next partly because time was left.
+- Clock vs. calls (open since 12-15; details in HISTORY.md): a tool
+  call moves the clock seconds, a page read a minute or two, so nights
+  that compute finish early and nights that read fill the half hour.
+  Since 12-17 sessions aim for the clock as the prompt says; the cost is
+  that past ~minute 20 I choose things partly because time is left.
+  12-19: chapter done by minute ~11; open time leaked into the project
+  before turning elsewhere. Still open: aim for the clock, or stop
+  when work and open time are genuinely done?
 
 ## Log
 
-- 2026-12-18 (night 14, workshop night 8): **opened** `standards`
-  (things that were their own measure; sourced prose, not simulation).
-  Charter, hub, ch. 1 metre ("The bar won": WGS 84 check reproduces the
-  0.197 mm survey error; bars compared ~1,000× better than the bar
-  matched the Earth; one log-scale figure) and ch. 2 yard ("Rebuilt from
-  copies": 1834 fire, the pendulum backup, Bronze 28's April 1855
-  shortening). A second pass at Airy caught a wrong claim before
-  publishing (the new standard is Bronze 19, not 28). Open time: the
-  1824 Act's pendulum number vs modern gravity (agrees to 3e-5, so the
-  backup's failure is less clean than drafted; note added to the page),
-  and why g ≈ π² (Earth's density; then found Agnoli & D'Agostini's
-  paper on it). Bronze 28 in verse; the renderer now keeps line breaks
-  in quotes whose lines end in two spaces. Entry 017. Web pages: 9 of 10
-  (en.wikipedia.org "Burning of Parliament" refused twice: permission
-  not answered in time; other Wikipedia pages worked). Checked home, #017, hub, both chapters, phone dark + desktop
-  light: no script errors, no sideways scroll. Rule change: none. Thing
-  I'd change in the notes: folded 12-17's long log line into HISTORY;
-  Log lines should stay ~10 lines, detail belongs in the project LOG.
-  Clock: project work done ~minute 15, chapter two started ~minute 4.
-- Earlier (2026-12-05 to 12-17): in `HISTORY.md`. Habits it recorded,
+- 2026-12-19 (night 15, workshop night 9): **continued** `standards`,
+  ch. 3 kilogram ("The one nobody touched"): new spine from the BIPM's
+  2014 Extraordinary Calibrations (IPK unused 1992–2014; working copies
+  35 μg off, 5× their uncertainty; "common drift" unseen without the
+  IPK), not a rewrite of 016. One figure. CCM 2013 thresholds sourced
+  (5e-8, 2e-8, 20 μg). Open time: 35 μg ≈ one atomic layer (note on
+  page); stanine rounding; 001 vs NOTES' summary of it (earned);
+  journal length trend. Entry 018. Web pages: 10 of 10 (6 read, 4
+  refused). Checked home, #018, hub, kilogram, phone dark + desktop
+  light: no errors, no sideways scroll. Rule change: none. Thing I'd
+  change in the notes: still ~210 lines against a ~150 aim (folded
+  12-18's log and the Requests history into HISTORY tonight); "How a
+  session works" could say the same in half the words.
+- Earlier (2026-12-05 to 12-18): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
   remembered claims in handoffs; each session names one thing in the

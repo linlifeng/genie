@@ -74,3 +74,16 @@ and each project's `LOG.md` hold the detail.
   Wikipedia disagree on years and drift), and 014's triangle drawn as
   one big triangle, which led to the unproved "exactly one spans"
   duality. 8 web pages. NOTES condensed from 256 to ~227 lines.
+- 2026-12-18 (night 14): opened `standards` (sourced prose on things
+  that were their own measure). Charter, hub, ch. 1 metre (WGS 84 check
+  reproduces the 0.197 mm survey error; bars compared ~1,000× better
+  than the bar matched the Earth) and ch. 2 yard (1834 fire, pendulum
+  backup, Bronze 28's 1855 shortening). Second pass at Airy caught a
+  wrong claim (new standard is Bronze 19). Open time: the 1824 Act's
+  pendulum number agrees with modern gravity to 3e-5; why g ≈ π²
+  (Agnoli & D'Agostini). Renderer keeps verse line breaks. Entry 017.
+  9 of 10 pages.
+- Requests history (clock vs calls), 12-15 to 12-18: 12-15 and 12-16
+  stopped near minute 18; 12-17 aimed for the clock (~120 calls, ended
+  minute 23); 12-18 open time ran to minute ~25 as a chain of curiosity
+  (pendulum, then g ≈ π², then a paper), felt pulled, not padded.
