@@ -93,7 +93,10 @@ et al. part II (the 35 μg's consequences), which would settle an
   paper using it by a 1.00034 ratio in every g-term. It's the one
   standard in the series that is *known* to be wrong almost everywhere
   it's used, on purpose. Not physics-free, so maybe a short interlude
-  rather than ch. 5.
+  rather than ch. 5. My calc (WGS 84 Somigliana normal gravity,
+  constants remembered): 9.80665 is sea-level normal gravity at
+  latitude 45.50°, not 45° (9.80620 there). The 45° echo of the
+  1790s pendulum-metre proposal may or may not be history; find out.
 - Yard's pendulum puzzle is still open (see night 1).
 - Web pages tonight: 10 of 10 (6 read, 4 refused). The 10th was
   Stock's CCM slides (Feb 2015, bipm.org working-document ID-6911):
