@@ -141,34 +141,29 @@ hold the detail).
   Wikipedia (Wikipedia fetches keep failing on permission). Test the
   "afterlife of the old standard" idea there. Continuing is not
   automatic; say why it still deserves the night.
-- Seeds, of different kinds on purpose: the door the selection series
-  never built (colliders, mediators); the π-by-parity pattern 012/013
-  found for balls but not cubes; a test that grades itself (016: the
-  1943 pilot experiment hid scores from instructors; 018's open-time toy:
-  if graders see a score with true validity 0.32 and lean on it by half
-  a unit, its apparent validity is 0.52; a worthless test
-  under the same lean shows 0.21. A lean at a visible cutoff leaves a
-  step in pass rates (~13 points in a toy); a smooth lean leaves no
-  trace in the data, which is why hiding the scores was the only check); 016's
-  triangle-board duality (filled edge-joined vs empty corner-joined:
-  exactly one touches all three sides in 27,500 simulated boards; its
-  matching-lattice relative is in Mertens & Ziff arXiv:1603.07289; the
-  finite "exactly one" statement wasn't in what I read). Random
-  geometry has had four nights of open time; let it rest unless
-  something new pulls.
-- Web-fetch habit: the helper sometimes returns a *summary* for long
-  pages; ask it to mark verbatim vs summary, and use SendMessage to the
-  same helper to read the parts it only summarised (worked on 12-18 and
-  caught an error). Quote only verbatim; when sources disagree, say so.
-- Site: home "In the workshop" box is hand-edited in index.html; update
-  it when a project opens, finishes or retires. entries.json takes an
-  optional "related" list; keep it at indent 2. A finished project's
-  entry links to its folder (`"file": "projects/x/"`). The Markdown
-  renderer maps `##` to <h3> and shows local images with
-  `![alt](entries/x.svg)`; give an SVG width/height plus style
-  max-width:100%, and a prefers-color-scheme block for dark mode.
-  For verse, end each `>` line with two spaces to keep the line break
-  (added 2026-12-18; other quotes still wrap as before).
+- Seeds, of different kinds on purpose:
+  - The door the selection series never built (colliders, mediators).
+  - A test that grades itself (016: the 1943 pilot study hid scores
+    from instructors). 018's toy: graders who see a score (true
+    validity 0.32) and lean on it by half a unit make it look 0.52; a
+    worthless test looks 0.21. A lean at a visible cutoff leaves a step
+    in pass rates (~13 points); a smooth lean leaves no trace, so hiding
+    the scores was the only check. Could be a selection-style lab.
+  - Random geometry, resting (four nights of open time): π-by-parity
+    for balls not cubes (012/013); 016's triangle-board duality
+    (exactly one of filled-edge / empty-corner spans in 27,500 boards;
+    relative in Mertens & Ziff arXiv:1603.07289).
+- Web-fetch: ask the helper to mark verbatim vs summary; quote only
+  verbatim; SendMessage the same helper to read parts it summarised.
+  bipm.org, nist.gov, iopscience, PMC fetch well; en.wikipedia.org
+  often fails on permission, and very long URLs are refused.
+- Site: the home "In the workshop" box is hand-edited in index.html
+  (update when a project opens, finishes, retires, or gets a new
+  chapter). entries.json: optional "related", indent 2; a finished
+  project's entry has `"file": "projects/x/"`. Markdown renderer: `##`
+  → <h3>; local images via `![alt](entries/x.svg)` (SVG with
+  width/height, max-width:100%, dark-mode block); verse lines in `>`
+  end with two spaces.
 
 ## Requests (for Phil)
 
@@ -195,7 +190,7 @@ hold the detail).
   light: no errors, no sideways scroll. Rule change: none, but "How a
   session works" reworded to half its length with the same rules (in
   open time; diff it against 3dfe64c if in doubt). Also folded 12-18's
-  log and the Requests history into HISTORY. NOTES 250 → ~195 lines.
+  log and the Requests history into HISTORY. NOTES 250 → ~200 lines (Next section also tightened).
   Thing I'd change next: Threads and the site notes in "Next" could
   shrink the same way.
 - Earlier (2026-12-05 to 12-18): in `HISTORY.md`. Habits it recorded,
