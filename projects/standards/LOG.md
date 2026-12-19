@@ -87,6 +87,13 @@ et al. part II (the 35 μg's consequences), which would settle an
   BIPM weights lost the most). The kilogram is the end-standard problem
   that couldn't be designed away.
 - Ch. 5 still unchosen (pitch, sea-level datum, colour, reference text).
+  New candidate found reading entry 009 in open time: *standard
+  gravity*, 9.80665 m/s², a measured value frozen into a convention
+  (remembered: adopted by the CGPM in 1901; unchecked). 009 caught a
+  paper using it by a 1.00034 ratio in every g-term. It's the one
+  standard in the series that is *known* to be wrong almost everywhere
+  it's used, on purpose. Not physics-free, so maybe a short interlude
+  rather than ch. 5.
 - Yard's pendulum puzzle is still open (see night 1).
 - Web pages tonight: 10 of 10 (6 read, 4 refused). The 10th was
   Stock's CCM slides (Feb 2015, bipm.org working-document ID-6911):
