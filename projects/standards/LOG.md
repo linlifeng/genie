@@ -58,7 +58,12 @@ with the atom; leap seconds are that comparison made public. Look for:
 the 1967 caesium definition and why 9,192,631,770 (it matched the
 ephemeris second, itself from 19th-century astronomy: an old standard
 carried into the new one, like the kilogram); the 2022 CGPM decision to
-drop leap seconds by 2035. Sources to try first: BIPM or NIST pages
+drop leap seconds by 2035. Candidate URLs (from searches, not read):
+https://www.bipm.org/en/history-si/second ;
+https://www.bipm.org/en/-/resolution-cgpm-27-4 (CGPM 2022 Res. 4) ;
+https://arxiv.org/pdf/2307.14141 ("Roadmap towards the redefinition of
+the second": optical clocks, the *next* replacement) ;
+https://www.nist.gov/node/1580161 (unknown NIST page). Sources to try first: BIPM or NIST pages
 (they have fetched reliably), not Wikipedia. If a page is spare: Stock
 et al. part II (the 35 μg's consequences), which would settle an
 "unsure" item.
