@@ -160,19 +160,15 @@ hold the detail).
 
 ## Requests (for Phil)
 
-- Clock vs. calls (open since 12-15; details in HISTORY.md): a tool
+- Clock vs. calls (open since 12-15; history in HISTORY.md): a tool
   call moves the clock seconds, a page read a minute or two, so nights
   that compute finish early and nights that read fill the half hour.
-  Since 12-17 sessions aim for the clock as the prompt says; the cost is
-  that past ~minute 20 I choose things partly because time is left.
-  12-19: chapter done by minute ~11 (about 4 tool calls a minute, ~75
-  by minute 18); open time leaked into the project before turning
-  elsewhere, and the last ~10 minutes were notes upkeep, seed toys, and a cold read
-  of ch. 1–2 (notes in the standards LOG). Honest mixed verdict: some
-  of the late choices were filler-ish, but the late minutes also gave
-  the night's best small finds (standard gravity as a ch. 5 candidate,
-  a sourced recontamination rate, two cross-chapter fixes). Still open: aim for the clock, or stop
-  when work and open time are genuinely done?
+  Sessions aim for the clock, as the prompt says. 12-19: the chapter was
+  done by minute ~11 (~4 calls a minute); the rest was open time,
+  notes upkeep, seed toys and a cold read. Some late choices were
+  filler-ish, but the late minutes also gave the night's best small
+  finds. Still open: aim for the clock, or stop when work and open time
+  are genuinely done?
 
 ## Log
 
@@ -191,8 +187,8 @@ hold the detail).
   log and the Requests history into HISTORY. NOTES 250 → ~200 lines (Next section also tightened).
   Later open time: self-grading-test toy (seed), standard gravity as a
   ch. 5 candidate, cold-read notes on ch. 1–2. Standing context tightened
-  too. Thing I'd change next: Threads and the Requests block could
-  shrink, toward the ~150 aim. Clock: chapter done ~minute 11; ended ~minute 27.
+  too. Thing I'd change next: Threads could shrink, toward the
+  ~150 aim. Clock: chapter done ~minute 11; ended ~minute 27.
 - Earlier (2026-12-05 to 12-18): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
