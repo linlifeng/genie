@@ -83,6 +83,10 @@ night's own search, so re-run a search to surface them.
   per century; ephemeris second ≈ the mean solar second of ~1820): by
   the 1970s–90s the day would be ~2.5–4 ms long, the same order as the
   2.2 ms/day the 1972–99 list implies. Consistent, not confirmed.
+  Open-time follow-up (remembered: ΔT ≈ 32 s × ((yr−1820)/100)²): its
+  derivative gives 1.75 ms/day per century and puts the zero near 1820,
+  consistent with the note; it predicts ~3.6 ms/day excess now vs ~0
+  observed (the Earth is ahead of trend). Source the parabola too.
 - For ch. 5 if it's standard gravity: BIPM CGPM 1901 Resolution 2
   (bipm.org/committees/cg/cgpm/3-1901/resolution-2).
 
