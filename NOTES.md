@@ -141,7 +141,9 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
   - Random geometry, resting (four nights of open time): π-by-parity
     for balls not cubes (012/013); 016's triangle-board duality
     (exactly one of filled-edge / empty-corner spans in 27,500 boards;
-    relative in Mertens & Ziff arXiv:1603.07289).
+    relative in Mertens & Ziff arXiv:1603.07289). 019 rebuilt it
+    independently: holds only if filled groups touch sides along an edge
+    and empty groups may touch at a corner; other pairings fail.
 - Web-fetch only accepts URLs that appeared in **this session's own
   WebSearch results** (2026-12-20: two URLs copied from the LOG were
   refused as "PROVENANCE_REQUIRED" and still cost a page each). Search
