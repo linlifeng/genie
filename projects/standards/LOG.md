@@ -106,6 +106,10 @@ night's own search, so re-run a search to surface them.
   derivative gives 1.75 ms/day per century and puts the zero near 1820,
   consistent with the note; it predicts ~3.6 ms/day excess now vs ~0
   observed (the Earth is ahead of trend). Source the parabola too.
+  Counterfactual (same remembered inputs): had the 1967 second matched
+  the 1967 day (~2.6 ms excess by the parabola), 1972–2026 would have
+  needed ~25 *negative* leap seconds, not 27 positive. If sourced, this
+  is the strongest form of the "old tables" point; worth a sentence.
 - For ch. 5 if it's standard gravity: BIPM CGPM 1901 Resolution 2
   (bipm.org/committees/cg/cgpm/3-1901/resolution-2).
 
