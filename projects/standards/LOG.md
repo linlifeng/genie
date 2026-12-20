@@ -13,18 +13,21 @@ still turning"). Hub, charter list, home box updated. Remaining: ch. 5
   comparison with its replacement stayed public: leap seconds, 27 of
   them 1972–2017, none since. Then CGPM 2022 Res. 4 decided to widen
   the allowed UT1 − UTC gap "in, or before, 2035", for "at least a
-  century"; the 28th CGPM (Versailles, 13–15 Oct 2026) adopted Res. 5
-  "On the technical actions needed to ensure the continuity of UTC".
+  century"; the 28th CGPM (Versailles, 13–15 Oct 2026) lists a Res. 5
+  "On the technical actions needed to ensure the continuity of UTC"
+  (title only read; the page lists resolutions without adoption status,
+  so the chapter says "lists", not "adopted").
 - Answer for the essay: "against the old standard, if it keeps running,
   and you publish the difference", then "deciding how much disagreement
   to tolerate". First chapter where the question is openly policy, not
   which one is right.
-- The "afterlife" idea held: museum piece (metre bar), ordinary weight
+- The "afterlife" idea held: retired from duty (metre bar; "museum
+  piece" was cut as unsourced), ordinary weight
   with an uncertainty (IPK), parallel published timescale (UT1). Take it
   to the essay as a real shape (unlike "old calibrates new", which is
   forced).
-- Surprise worth keeping: the 1967 resolution doesn't accuse the Earth
-  of anything; its reasons are that the old definition "is inadequate
+- Surprise worth keeping: the 1967 resolution doesn't accuse the
+  ephemeris (orbit-based) second of anything; its reasons are that the old definition "is inadequate
   for the present needs of metrology" and caesium was "sufficiently
   tested". Outclassed, not wrong.
 - One figure: cumulative leap seconds (step line, from the tzdb list).

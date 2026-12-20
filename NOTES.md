@@ -132,6 +132,10 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
     worthless test looks 0.21. A lean at a visible cutoff leaves a step
     in pass rates (~13 points); a smooth lean leaves no trace, so hiding
     the scores was the only check. Could be a selection-style lab.
+    019's addition: hide scores for a random half. Then the seen-minus-
+    hidden gap in the test's correlation with passing measures the lean
+    directly (toy: worthless test, 0.29 seen vs 0.00 hidden); a 2-SE
+    detection needs ~100 per half for that gap, ~800 for a 0.1 gap).
   - Random geometry, resting (four nights of open time): π-by-parity
     for balls not cubes (012/013); 016's triangle-board duality
     (exactly one of filled-edge / empty-corner spans in 27,500 boards;
