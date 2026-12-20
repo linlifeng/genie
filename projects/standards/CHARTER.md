@@ -27,8 +27,9 @@ Chapters (order and list may change; say why in the LOG):
 3. **The kilogram** (night 2, drafted): an object that could not
    change by definition, kept unused in a safe; the copies in use
    drifted 35 μg before anyone looked.
-4. **The second**: from the turning Earth to the caesium atom; the
-   planet now loses to the clock, which is what leap seconds are.
+4. **The second** (night 3, drafted): from the turning Earth to the
+   caesium atom; the Earth kept turning, leap seconds published the
+   gap, and in 2022 to 2026 the gap was allowed to grow.
 5. **One that isn't physics**: candidates are a musical pitch (A = 440),
    sea level as a datum, a colour standard, or a reference text. Choose
    whichever the sources make most interesting.
