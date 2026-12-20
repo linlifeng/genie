@@ -56,10 +56,12 @@ still turning"). Hub, charter list, home box updated. Remaining: ch. 5
   only takes URLs that appeared in this session's search results. Run
   WebSearch first, then fetch from its results.**
 
-**Next concrete step.** Two options; pick one:
-(a) Spend 2 pages finishing ch. 4: read Res. 5 and Res. 4 (2026), fix
-the "unsure" items and the opening's hedge. Then
-(b) ch. 5. Candidates: standard gravity (9.80665, a measured value
+**Next concrete step.** Both, in this order, budgeting the 10 pages:
+(a) Up to 3 pages to firm up ch. 4: CGPM 2026 Res. 5 (and Res. 4 if
+spare), then one source for the "old tables" note (leads below). Re-run
+a search first so the URLs count as found that night. Fix the "unsure"
+items and the opening's hedge to match. Then
+(b) ch. 5 with the rest. Candidates: standard gravity (9.80665, a measured value
 frozen into a convention, known wrong almost everywhere it's used; see
 night 2's note), a musical pitch, a sea-level datum. Standard gravity
 fits the essay best because it's the opposite of the second: there the
