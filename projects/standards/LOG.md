@@ -75,6 +75,20 @@ was (one follow-up comparison, 1921–36, ch. 1). Kept the puzzle note in
 place but shortened its lead-in; moving it felt like more churn than it
 saves.
 
+**Cold-read notes on ch. 3 (kilogram)**, open time, from a session
+that didn't write it. Fixed one: "The dirt arrives fast and then slows
+right down" was stated as fact from three numbers; now hedged. Left for
+the finisher:
+- "Why a cylinder as tall as it is wide, perhaps." is a fragment, and
+  the geometry aside interrupts "Washing it". Move it to a note or to
+  "What I'm unsure of".
+- "the only way to see it was to take out the copy that hadn't been
+  used" is stronger than the page's own closing caution (an outside
+  reference would also have seen it). "the only way the BIPM had" would
+  match.
+- Otherwise it reads well; "A disagreement between sources" is the
+  model for how the series should handle conflicts.
+
 **Leads from tonight's searches (URLs appeared in results; not fetched,
 pages were used up).** Remember: fetch only URLs that turn up in that
 night's own search, so re-run a search to surface them.

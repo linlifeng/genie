@@ -184,7 +184,10 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
   notes on ch. 2. Open time: an hour of slack lasts ~900–1,100 yr under
   tidal braking (remembered inputs); a poem; a leap-second spiral
   (all dots on one line: Jan/Jul only); a LeWitt-style instruction;
-  NTP/Unix/GPS counter rollovers 2036–38; reread 002. Entry 019. Web pages: 10 of 10 (8 read, 2 refused for
+  NTP/Unix/GPS counter rollovers 2036–38; reread 002, 001 and the
+  selection essay; self-grading seed: hide scores for a random half;
+  all 30 pages render-checked; cold read of ch. 3 (one hedge, two notes
+  in LOG). Entry 019. Web pages: 10 of 10 (8 read, 2 refused for
   provenance). Checked home, #019, hub, second, yard; phone dark +
   desktop light: no errors, no sideways scroll. Rule change: none; a
   fetch rule learned (Next). Chapter done ~minute 10 by `date`. Threads
