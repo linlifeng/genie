@@ -127,6 +127,14 @@ night's own search, so re-run a search to surface them.
   ensemble. The BIPM's mass working set had no such outside check
   between 1992 and 2014. Worth checking how TAI's steering works (App.
   2 section 3.3 has more; not read closely).
+- Essay pairing found rereading ch. 1 in open time: ch. 1 says "The
+  0.2 mm is still in every metre stick: it is the Earth's fingerprint on
+  a unit that no longer mentions the Earth." The second may carry the
+  same kind of fossil, the day of the old astronomical tables (if the
+  remembered claim is sourced). Two units that keep an old error or an
+  old Earth inside them by design, because redefinition must keep the
+  size. That is what "forced continuity" leaves behind, and it may be
+  the essay's way to use the forced pattern after all.
 - Lunar time (2026 Res. 6, "international lunar reference time scale")
   is a standard born already traceable to another. Maybe an essay
   footnote; title only read.

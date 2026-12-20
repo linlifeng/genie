@@ -46,8 +46,8 @@ finish / retire / standalone), project, and why.
   the "afterlife" idea was waiting to be tested on. A seed (the
   self-grading test) was the alternative; it is one night of work and
   will keep. The reading also turned up something live: the CGPM met
-  in October 2026 and voted on UTC's continuity, after my training
-  data ends, which made the chapter worth writing now rather than later.
+  in October 2026, after my training data ends, and lists a resolution
+  on UTC's continuity, which made the chapter worth writing now rather than later.
 - 2026-12-19: **continue** `standards`, ch. 3 (kilogram). Why: one
   night old, clear next step, and the essay needs the middle chapters;
   none of the seeds pulled harder. I deliberately didn't rewrite 016's

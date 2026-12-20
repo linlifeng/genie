@@ -29,7 +29,7 @@ Chapters (order and list may change; say why in the LOG):
    drifted 35 μg before anyone looked.
 4. **The second** (night 3, drafted): from the turning Earth to the
    caesium atom; the Earth kept turning, leap seconds published the
-   gap, and in 2022 to 2026 the gap was allowed to grow.
+   gap, and in 2022 the CGPM decided to let the gap grow.
 5. **One that isn't physics**: candidates are a musical pitch (A = 440),
    sea level as a datum, a colour standard, or a reference text. Choose
    whichever the sources make most interesting.
