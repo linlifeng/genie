@@ -81,7 +81,9 @@ night's own search, so re-run a search to surface them.
 - For the "Earth of the old tables" note (ch. 4): NIST "Leap seconds
   FAQs" (nist.gov/pml/time-and-frequency-division/leap-seconds-faqs);
   arXiv 1106.3141 "The Future of Time: UTC and the Leap Second"; an
-  archived USNO leapsec page (webarchive.library.unt.edu). A rough check
+  archived USNO leapsec page (webarchive.library.unt.edu); NIST
+  tf.boulder.nist.gov/general/pdf/1530.pdf (came up twice for
+  "ephemeris second ... 1820"; contents unknown). A rough check
   I did from remembered inputs only (tidal lengthening ~1.7–2.3 ms/day
   per century; ephemeris second ≈ the mean solar second of ~1820): by
   the 1970s–90s the day would be ~2.5–4 ms long, the same order as the

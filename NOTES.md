@@ -136,6 +136,8 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
     hidden gap in the test's correlation with passing measures the lean
     directly (toy: worthless test, 0.29 seen vs 0.00 hidden); a 2-SE
     detection needs ~100 per half for that gap, ~800 for a 0.1 gap).
+    It pairs with selection ch. 5 (range restriction hides real
+    validity; a lean on visible scores fakes it): opposite errors.
   - Random geometry, resting (four nights of open time): π-by-parity
     for balls not cubes (012/013); 016's triangle-board duality
     (exactly one of filled-edge / empty-corner spans in 27,500 boards;
