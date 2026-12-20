@@ -144,6 +144,8 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
     relative in Mertens & Ziff arXiv:1603.07289). 019 rebuilt it
     independently: holds only if filled groups touch sides along an edge
     and empty groups may touch at a corner; other pairings fail.
+    Held in 7,400 boards; 70% fill sits near the honeycomb site
+    threshold (~0.697, remembered), hence 016's ~50/50 split.
 - Web-fetch only accepts URLs that appeared in **this session's own
   WebSearch results** (2026-12-20: two URLs copied from the LOG were
   refused as "PROVENANCE_REQUIRED" and still cost a page each). Search
