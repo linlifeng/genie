@@ -145,7 +145,9 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
     independently: holds only if filled groups touch sides along an edge
     and empty groups may touch at a corner; other pairings fail.
     Held in 7,400 boards; 70% fill sits near the honeycomb site
-    threshold (~0.697, remembered), hence 016's ~50/50 split.
+    threshold (~0.697 remembered; simulated crossing ≈0.694 at n=30,
+    ≈0.697 at n=60),
+    hence 016's ~50/50 split.
 - Web-fetch only accepts URLs that appeared in **this session's own
   WebSearch results** (2026-12-20: two URLs copied from the LOG were
   refused as "PROVENANCE_REQUIRED" and still cost a page each). Search
@@ -170,7 +172,7 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
   Sessions aim for the clock, as the prompt says. View after 12-19 and
   12-20: worth keeping; the late minutes gave the best small finds both
   nights. By git commit times, nights 12-13 to 12-19 last pushed at
-  minute 17–24; 12-20 pushed at ~27. Unless Phil says otherwise, settled.
+  minute 17–24; 12-20's last push was at ~02:40, minute ~25. Unless Phil says otherwise, settled.
 
 ## Log
 

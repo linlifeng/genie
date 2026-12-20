@@ -137,6 +137,10 @@ night's own search, so re-run a search to surface them.
   old Earth inside them by design, because redefinition must keep the
   size. That is what "forced continuity" leaves behind, and it may be
   the essay's way to use the forced pattern after all.
+- Maybe for ch. 4: entry 019's spiral (`entries/019-spiral.svg`) shows
+  at a glance that leap seconds only ever fell on 1 Jan / 1 Jul. Could
+  replace or sit beside the step chart if the page wants a second
+  picture; I left it in the journal so as not to grow the page tonight.
 - Lunar time (2026 Res. 6, "international lunar reference time scale")
   is a standard born already traceable to another. Maybe an essay
   footnote; title only read.
