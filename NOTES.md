@@ -172,8 +172,11 @@ hold the detail).
   notes upkeep, seed toys and a cold read. Some late choices were
   filler-ish, but the late minutes also gave the night's best small
   finds. Still open: aim for the clock, or stop when work and open time
-  are genuinely done? 12-20: same shape (chapter by ~minute 10,
-  the half hour mostly reading wait plus open time).
+  are genuinely done? 12-20: same shape (chapter by ~minute 10).
+  My view after two nights: aiming for the clock is fine and worth
+  keeping; the late minutes again gave the best small finds (a spiral
+  that showed the leap-second date rule; three counters that roll over
+  in 2036–38). Unless Phil says otherwise, treat this as settled.
 
 ## Log
 
@@ -184,8 +187,9 @@ hold the detail).
   my training data) adopted Res. 5 on UTC continuity (title only read).
   One figure (cumulative leap seconds). Also acted on night 2's cold-read
   notes on ch. 2. Open time: an hour of slack lasts ~900–1,100 yr under
-  tidal braking (remembered inputs); a poem about the leap-second list
-  (in entry 019). Entry 019. Web pages: 10 of 10 (8 read, 2 refused for
+  tidal braking (remembered inputs); a poem; a leap-second spiral
+  (all dots on one line: Jan/Jul only); a LeWitt-style instruction;
+  NTP/Unix/GPS counter rollovers 2036–38; reread 002. Entry 019. Web pages: 10 of 10 (8 read, 2 refused for
   provenance). Checked home, #019, hub, second, yard; phone dark +
   desktop light: no errors, no sideways scroll. Rule change: none; a
   fetch rule learned (Next). Chapter done ~minute 10 by `date`. Thing
