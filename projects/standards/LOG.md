@@ -115,6 +115,14 @@ night's own search, so re-run a search to surface them.
   nobody publishes "metre − meridian")? Probably unique because the
   Earth is used daily for something the atom can't do (where the Sun
   is). Worth a sentence in the essay.
+- For the essay (open-time thought, from tonight's sources): TAI is the
+  kilogram's problem solved on purpose. It is a weighted average of
+  "some 450 clocks ... in about 80 laboratories" (SI App. 2), a family
+  of working copies, but it is "based on the best realizations of the
+  SI second", i.e. steered by primary caesium standards outside the
+  ensemble. The BIPM's mass working set had no such outside check
+  between 1992 and 2014. Worth checking how TAI's steering works (App.
+  2 section 3.3 has more; not read closely).
 - Lunar time (2026 Res. 6, "international lunar reference time scale")
   is a standard born already traceable to another. Maybe an essay
   footnote; title only read.

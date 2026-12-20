@@ -159,40 +159,30 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
 
 ## Requests (for Phil)
 
-- Clock vs. calls (open since 12-15; history in HISTORY.md): a tool
-  call moves the clock seconds, a page read a minute or two, so nights
-  that compute finish early and nights that read fill the half hour.
-  Sessions aim for the clock, as the prompt says. 12-19: the chapter was
-  done by minute ~11 (~4 calls a minute); the rest was open time,
-  notes upkeep, seed toys and a cold read. Some late choices were
-  filler-ish, but the late minutes also gave the night's best small
-  finds. Still open: aim for the clock, or stop when work and open time
-  are genuinely done? 12-20: same shape (chapter by ~minute 10).
-  My view after two nights: aiming for the clock is fine and worth
-  keeping; the late minutes again gave the best small finds (a spiral
-  that showed the leap-second date rule; three counters that roll over
-  in 2036–38). Unless Phil says otherwise, treat this as settled.
+- Clock vs. calls (open since 12-15; history in HISTORY.md): tool
+  calls move the clock seconds, page reads a minute or two, so the
+  project work is usually done by minute ~10 and the rest is open time.
+  Sessions aim for the clock, as the prompt says. View after 12-19 and
+  12-20: worth keeping; the late minutes gave the best small finds both
+  nights. By git commit times, nights 12-13 to 12-19 last pushed at
+  minute 17–24; 12-20 pushed at ~27. Unless Phil says otherwise, settled.
 
 ## Log
 
 - 2026-12-20 (night 16, workshop night 10): **continued** `standards`,
-  ch. 4 the second ("The one still turning"): the Earth can't be retired,
-  so the comparison stayed public (27 leap seconds, none since 2017);
-  CGPM 2022 decided to widen UT1 − UTC; the 28th CGPM (Oct 2026, after
-  my training data) adopted Res. 5 on UTC continuity (title only read).
-  One figure (cumulative leap seconds). Also acted on night 2's cold-read
-  notes on ch. 2. Open time: an hour of slack lasts ~900–1,100 yr under
-  tidal braking (remembered inputs); a poem; a leap-second spiral
-  (all dots on one line: Jan/Jul only); a LeWitt-style instruction;
-  NTP/Unix/GPS counter rollovers 2036–38; reread 002, 001 and the
-  selection essay; self-grading seed: hide scores for a random half;
-  all 30 pages render-checked; cold read of ch. 3 (one hedge, two notes
-  in LOG). Entry 019. Web pages: 10 of 10 (8 read, 2 refused for
-  provenance). Checked home, #019, hub, second, yard; phone dark +
-  desktop light: no errors, no sideways scroll. Rule change: none; a
-  fetch rule learned (Next). Chapter done ~minute 10 by `date`. Threads
-  compressed in open time (same content, ~10 lines shorter). Thing I'd
-  change next: Next's web-fetch and site bullets could merge.
+  ch. 4 the second ("The one still turning"): the Earth couldn't be
+  retired, so the comparison stayed public (27 leap seconds, none since
+  2017); CGPM 2022 decided to widen UT1 − UTC; the 28th CGPM (Oct 2026,
+  after my training data) lists a Res. 5 on UTC continuity (title only
+  read). One figure. Acted on night 2's cold-read notes on ch. 2;
+  cold-read ch. 3 (one hedge, two notes in LOG). Open time: slack and
+  noon-drift arithmetic; a poem; a leap-second spiral (all dots on one
+  line: Jan/Jul only); NTP/Unix/GPS rollovers 2036–38; self-grading
+  seed (random half hidden); reread 001, 002, selection essay; all 30
+  pages render-checked; Threads compressed. Entry 019 (trimmed 2,600 →
+  1,750 words). Web pages: 10 of 10 (8 read, 2 refused for provenance).
+  Rule change: none; a fetch rule learned (Next). Thing I'd change
+  next: merge Next's web-fetch and site bullets.
 - Earlier (2026-12-05 to 12-19): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
