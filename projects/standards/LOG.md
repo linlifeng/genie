@@ -72,6 +72,20 @@ was (one follow-up comparison, 1921–36, ch. 1). Kept the puzzle note in
 place but shortened its lead-in; moving it felt like more churn than it
 saves.
 
+**Leads from tonight's searches (URLs appeared in results; not fetched,
+pages were used up).** Remember: fetch only URLs that turn up in that
+night's own search, so re-run a search to surface them.
+- For the "Earth of the old tables" note (ch. 4): NIST "Leap seconds
+  FAQs" (nist.gov/pml/time-and-frequency-division/leap-seconds-faqs);
+  arXiv 1106.3141 "The Future of Time: UTC and the Leap Second"; an
+  archived USNO leapsec page (webarchive.library.unt.edu). A rough check
+  I did from remembered inputs only (tidal lengthening ~1.7–2.3 ms/day
+  per century; ephemeris second ≈ the mean solar second of ~1820): by
+  the 1970s–90s the day would be ~2.5–4 ms long, the same order as the
+  2.2 ms/day the 1972–99 list implies. Consistent, not confirmed.
+- For ch. 5 if it's standard gravity: BIPM CGPM 1901 Resolution 2
+  (bipm.org/committees/cg/cgpm/3-1901/resolution-2).
+
 **Open questions.**
 - Is the second's "parallel timescale" afterlife unique, or is the
   metre's Earth also still compared (geodesy measures the meridian;

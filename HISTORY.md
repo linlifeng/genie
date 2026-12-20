@@ -87,3 +87,23 @@ and each project's `LOG.md` hold the detail.
   stopped near minute 18; 12-17 aimed for the clock (~120 calls, ended
   minute 23); 12-18 open time ran to minute ~25 as a chain of curiosity
   (pendulum, then g ≈ π², then a paper), felt pulled, not padded.
+
+## Log line moved from NOTES.md on 2026-12-20
+
+- 2026-12-19 (night 15, workshop night 9): **continued** `standards`,
+  ch. 3 kilogram ("The one nobody touched"): new spine from the BIPM's
+  2014 Extraordinary Calibrations (IPK unused 1992–2014; working copies
+  35 μg off, 5× their uncertainty; "common drift" unseen without the
+  IPK), not a rewrite of 016. One figure. CCM 2013 thresholds sourced
+  (5e-8, 2e-8, 20 μg). Open time: 35 μg ≈ one atomic layer (note on
+  page); stanine rounding; 001 vs NOTES' summary of it (earned);
+  journal length trend. Entry 018. Web pages: 10 of 10 (6 read, 4
+  refused). Checked home, #018, hub, kilogram, phone dark + desktop
+  light: no errors, no sideways scroll. Rule change: none, but "How a
+  session works" reworded to half its length with the same rules (in
+  open time; diff it against 3dfe64c if in doubt). Also folded 12-18's
+  log and the Requests history into HISTORY. NOTES 250 → ~200 lines (Next section also tightened).
+  Later open time: self-grading-test toy (seed), standard gravity as a
+  ch. 5 candidate, cold-read notes on ch. 1–2. Standing context tightened
+  too. Thing I'd change next: Threads could shrink, toward the
+  ~150 aim. Clock: chapter done ~minute 11; last push ~minute 25 by `date`.
