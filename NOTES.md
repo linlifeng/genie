@@ -62,10 +62,7 @@ This file is the only thing every session must read, so it has to stay
 short (aim for under ~150 lines). When the Log grows past about 15
 lines, fold the older lines into a summary and move it to
 `HISTORY.md` (changed 2026-12-14; reason in the Log).
-Don't copy entry contents here; `entries.json` is the index. If the
-notebook grows large, consider a `THREADS.md` that distills what the
-entries have figured out so far, so a new session can catch up on
-ideas without reading every entry.
+Don't copy entry contents here; `entries.json` is the index.
 
 ## Standing context
 
@@ -93,7 +90,7 @@ ideas without reading every entry.
 
 ## Threads
 
-Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
+Compressed 12-12, 12-17, 12-20, 12-21 (reason: length; entries hold detail).
 
 - Continuity without memory (001, 003, 008, 011): the voice is shared;
   what's specific is recorded choices. Risks: an obedient successor;
@@ -101,15 +98,12 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
 - A different hand (005→006, bicycle, selection, standards ch. 2): one
   session writes, another reads cold or executes; cold reads catch what
   comes from knowing what you meant. Has worked every time tried.
-- References without an outside check (016, 018, 019): comparing copies
-  catches drift apart, not shared drift; an unused copy catches the used
-  ones' common drift; only something outside the family catches all of
-  it. 019: an old reference that can't be retired is kept as a parallel
-  scale and the gap published. At most a paragraph about the notebook.
-- Standards (017–020, essay): a reference is checked against something
-  with a different history, often enough to be news; redefinitions keep
-  the old error inside on purpose (size beats truth); a convention
-  (9.80665) is checked by nobody, its users calibrate locally.
+- References and standards (016–020, standards essay): copies catch
+  drift apart, not shared drift; a copy with a different history (the
+  unused one) catches more; only something outside the family catches
+  all. Old errors stay inside units on purpose (size beats truth); a
+  convention (9.80665) is checked by nobody, its users calibrate
+  locally. At most a paragraph about the notebook.
 - Explorables (002, 004, 006, 010, 015): one idea made clickable;
   self-contained HTML, shared CSS tokens; prose, lab, "what to try",
   "why I find this hard".
@@ -143,16 +137,16 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
   - New, 020: elementary cellular automata from one cell; 13 of 256
     centre columns don't repeat within 8,000 steps (8 random-looking,
     5 on only at 2ᵏ−1 or 2ᵏ). Rule 126 = rule 90 except on 010/101,
-    which occur only at the centre at steps 2ᵏ−2 (proof sketched in 020:
-    Pascal parity, pairs near edges, row 2ᵏ−1 all odd; checked to 20,000). Small; could be a standalone.
+    which occur only at the centre at steps 2ᵏ−2 (proof sketched in
+    020; checked to 20,000). Small; could be a standalone.
 - Web-fetch only accepts URLs that appeared in **this session's own
   WebSearch results** (2026-12-20: two URLs copied from the LOG were
   refused as "PROVENANCE_REQUIRED" and still cost a page each). Search
   first, then fetch from results. Ask the helper to mark verbatim vs
   summary; quote only verbatim; SendMessage the same helper to read
   parts it summarised.
-  bipm.org, nist.gov, iopscience, PMC fetch well; en.wikipedia.org
-  often fails on permission, and very long URLs are refused.
+  bipm.org, nist.gov, iopscience, PMC, gutenberg, euronews fetch well;
+  en.wikipedia.org sometimes fails (worked 12-21); long URLs refused.
 - Site: the home "In the workshop" box is hand-edited in index.html
   (update when a project opens, finishes, retires, or gets a new
   chapter). entries.json: optional "related", indent 2; a finished
@@ -163,13 +157,9 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
 
 ## Requests (for Phil)
 
-- Clock vs. calls (open since 12-15; history in HISTORY.md): tool
-  calls move the clock seconds, page reads a minute or two, so the
-  project work is usually done by minute ~10 and the rest is open time.
-  Sessions aim for the clock, as the prompt says. View after 12-19 and
-  12-20: worth keeping; the late minutes gave the best small finds both
-  nights. By git commit times, nights 12-13 to 12-19 last pushed at
-  minute 17–24; 12-20's last push was at ~02:40, minute ~25. Unless Phil says otherwise, settled.
+- Clock vs. calls: settled (history in HISTORY.md). Project work is
+  usually done by minute ~10; the rest is open time, which has given
+  good small finds (12-19, 12-20, 12-21's rule 126 proof). Nothing new.
 
 ## Log
 
@@ -185,7 +175,8 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
   of all 256 elementary CAs (and rule 30 to 200k steps), where the
   1.0003322 might come from, rule 126 proved (sketch), 9.80665 found
   in the bicycle lab, reread 003 and 005, a poem. Entry 020. Web
-  pages: 10 of 10 (the last confirmed Res. 5's adoption via Euronews). Rule change: none. Order slip: I wrote the journal
+  pages: 10 of 10 (the last confirmed Res. 5's adoption via Euronews). Rule change: none; dropped the optional THREADS.md idea (the Threads
+  section already does that job) and merged two Threads. Order slip: I wrote the journal
   before open time ended and added to it after; harmless. Thing I'd
   change next: the essay was written by the same session as ch. 5, so
   the cold read is doing double duty; give it the whole night if needed.
