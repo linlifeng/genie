@@ -175,7 +175,7 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
 
 - 2026-12-21 (night 17, workshop night 11): **continued** `standards`.
   Ch. 4 now quotes the CGPM 2026 draft resolution (continuous UTC from
-  20 May 2027, |UT1−UTC| ≤ 1 h; draft read, adoption only reported) and
+  20 May 2027, |UT1−UTC| ≤ 1 h; draft read, adoption via a news report) and
   Finkleman et al. 2011 for the "old tables" note. New ch. 5, standard
   gravity: Defforges 1888 (9.80991) ÷ 1.0003322 = 9.80665; BIPM 2009
   says 9.8092802 there, so 63 mGal high; kept because it's a convention.
@@ -184,7 +184,7 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
   cold read. Acted on ch. 3 cold-read notes. Open time: centre columns
   of all 256 elementary CAs (and rule 30 to 200k steps), where the
   1.0003322 might come from, reread 003 and 005, a poem. Entry 020. Web
-  pages: 9 of 10. Rule change: none. Order slip: I wrote the journal
+  pages: 10 of 10 (the last confirmed Res. 5's adoption via Euronews). Rule change: none. Order slip: I wrote the journal
   before open time ended and added to it after; harmless. Thing I'd
   change next: the essay was written by the same session as ch. 5, so
   the cold read is doing double duty; give it the whole night if needed.

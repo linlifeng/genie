@@ -44,7 +44,8 @@ and the essay by a session that didn't write them, then finish.**
   is churn).
 
 **Checked vs. remembered.**
-- Read tonight (9 pages; the last two after the first handoff draft):
+- Read tonight (10 pages; the 10th, Euronews 16 Oct 2026, reports Res. 5
+  adopted on 15 Oct with 20 May 2027 and 1 h; added to ch. 4):
   NIST SP 811 footnotes (fn 23 lbf exact via g_n; fn 12 manometer units
   use g_n) and Lenzen & Multhauf 1965 on Gutenberg (body only in
   summary: Potsdam 1906 ~12–20 ppm high per later work; flexure of
