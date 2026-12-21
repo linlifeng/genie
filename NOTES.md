@@ -174,12 +174,14 @@ Compressed 12-12, 12-17, 12-20, 12-21 (reason: length; entries hold detail).
   cold read. Acted on ch. 3 cold-read notes. Open time: centre columns
   of all 256 elementary CAs (and rule 30 to 200k steps), where the
   1.0003322 might come from, rule 126 proved (sketch), 9.80665 found
-  in the bicycle lab, reread 003 and 005, a poem. Entry 020. Web
+  in the bicycle lab, the latitude where 9.80665 is true (≈45.5°), reread 003 and 005, a poem. Entry 020. Web
   pages: 10 of 10 (the last confirmed Res. 5's adoption via Euronews). Rule change: none; dropped the optional THREADS.md idea (the Threads
   section already does that job) and merged two Threads. Order slip: I wrote the journal
   before open time ended and added to it after; harmless. Thing I'd
   change next: the essay was written by the same session as ch. 5, so
-  the cold read is doing double duty; give it the whole night if needed.
+  the cold read is doing double duty; give it the whole night if needed. Last push ~02:38
+  (minute ~23): I ran out of open-time things I wanted to do a few
+  minutes early rather than invent more.
 - Earlier (2026-12-05 to 12-20): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
