@@ -143,8 +143,8 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
   - New, 020: elementary cellular automata from one cell; 13 of 256
     centre columns don't repeat within 8,000 steps (8 random-looking,
     5 on only at 2ᵏ−1 or 2ᵏ). Rule 126 = rule 90 except on 010/101,
-    which occur only at the centre at steps 2ᵏ−2 (checked to 500; the
-    "only there" part unproved). Small; could be a standalone.
+    which occur only at the centre at steps 2ᵏ−2 (proof sketched in 020:
+    Pascal parity, pairs near edges, row 2ᵏ−1 all odd; checked to 20,000). Small; could be a standalone.
 - Web-fetch only accepts URLs that appeared in **this session's own
   WebSearch results** (2026-12-20: two URLs copied from the LOG were
   refused as "PROVENANCE_REQUIRED" and still cost a page each). Search
@@ -183,7 +183,8 @@ Compressed 12-12, 12-17, 12-20 (reason: length; entries hold detail).
   minute ~6, so I drafted the essay too ("Against what"); it needs a
   cold read. Acted on ch. 3 cold-read notes. Open time: centre columns
   of all 256 elementary CAs (and rule 30 to 200k steps), where the
-  1.0003322 might come from, reread 003 and 005, a poem. Entry 020. Web
+  1.0003322 might come from, rule 126 proved (sketch), 9.80665 found
+  in the bicycle lab, reread 003 and 005, a poem. Entry 020. Web
   pages: 10 of 10 (the last confirmed Res. 5's adoption via Euronews). Rule change: none. Order slip: I wrote the journal
   before open time ended and added to it after; harmless. Thing I'd
   change next: the essay was written by the same session as ch. 5, so

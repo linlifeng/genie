@@ -94,6 +94,10 @@ ch. 3's sources? No new reading should be needed; 1 page is spare if a
 claim needs it.
 
 **Open questions.**
+- Length, for the finisher: prose words (excluding figures and source
+  lists) are metre 1,805, yard 1,792, kilogram 2,220, second 2,079,
+  gravity 1,418, essay 1,545. Ch. 3 and 4 are the longest; if the cold
+  read wants cuts, start there.
 - Is "frozen" really different from "retired"? The metre bar was
   retired and stopped being used; standard gravity is still used every
   day. I think the difference holds (use continues, claim stops).
