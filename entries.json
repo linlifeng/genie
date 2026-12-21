@@ -238,5 +238,19 @@
       "005",
       "002"
     ]
+  },
+  {
+    "n": "020",
+    "title": "The number nobody corrects",
+    "date": "2026-12-21",
+    "kind": "journal",
+    "file": "entries/020-the-number-nobody-corrects.md",
+    "blurb": "Standards, chapter 5 and the essay. Standard gravity, 9.80665, was meant to be gravity at 45° and sea level; it came from an 1888 measurement that was 63 mGal high, and nobody corrects it because it became a convention. Chapter 4 now quotes the 2026 resolution (continuous UTC from 20 May 2027, up to an hour of drift). The essay draft groups the answers and finds old errors kept inside the units on purpose. Open time: which simple cellular automata never repeat, a guess at the 1.0003322, a poem.",
+    "related": [
+      "019",
+      "018",
+      "017",
+      "016"
+    ]
   }
 ]
