@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The number nobody corrects</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); font-size: 15px; }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .bA { fill: var(--accent); }
+  svg .bB { fill: var(--blue); }
+  svg .bM { fill: var(--muted); }
+  svg .lnA { stroke: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← Standards</a></p>
+<h1>The number nobody corrects</h1>
+<p class="date">Standards, chapter 5: standard gravity · drafted 2026-12-21</p>
+
+<p>The first four chapters were about objects and phenomena: a bar, a
+cylinder, a spinning planet. Each was the measure of something, and each
+could turn out to be wrong about it. This one is a number, 9.80665
+metres per second squared, called standard gravity, and it is wrong
+about the thing it is named after. It has been known to be wrong for a
+long time, and nobody has corrected it, because once it became a
+convention the error stopped mattering.</p>
+
+<h2>Why a standard for something that varies</h2>
+
+<p>Gravity is not the same everywhere. It is "about 0.5% greater at the
+poles than at the Equator", in the words of the Wikipedia article on
+standard gravity (citing a 2001 paper by R. Boynton); the reference
+formula used by geodesists starts at 9.7803 m/s² on the equator. Even
+inside one country it moves. A balance maker, Shimadzu, gives a table
+for Japan running from 9.805 in Sapporo to 9.795 in Kagoshima, and warns
+that a balance moved between them without recalibration can only
+promise "a precision of about 1/800 or less". (My arithmetic from their
+table makes it closer to 1/1000; either way, about a tenth of a
+percent.)</p>
+
+<p>That variation was a problem for the 19th-century units, because
+some of them were defined by weight. Standard atmospheric pressure was a
+column of mercury 760 mm high, and the push of a column depends on the
+local gravity under it. So was the kilogram-force, the weight of a
+kilogram. To make those units the same everywhere, you had to pick one
+value of gravity and agree to pretend it held.</p>
+
+<h2>Measured once, at the Bureau</h2>
+
+<p>The value was meant to be real. The 1887 decision of the
+international committee (CIPM), as Wikipedia quotes it, set it equal to
+"the acceleration due to gravity at the International Bureau (alongside
+the Pavillon de Breteuil) divided by 1.0003322", the divisor being "the
+theoretical coefficient required to convert to a latitude of 45° at sea
+level". Then someone had to measure it. Gilbert Étienne Defforges, of
+the French army's geographic service, did so at the Bureau in March and
+April 1888, and got 9.80991 m/s² (the article cites T. Quinn's history
+of the BIPM and a 2010 chapter by M. Amalvict for this). Divided by
+1.0003322, that gives 9.80665.</p>
+
+<p>In 1901 the General Conference (CGPM) declared it, in a resolution
+mostly about something else. Declaration 2 of the 3rd CGPM settles that
+"The kilogram is the unit of mass" and that weight is a force, and then
+adds: "The value adopted in the International Service of Weights and
+Measures for the standard acceleration due to gravity is 980.665 cm/s2,
+value already stated in the laws of some countries." That last clause is
+worth noticing. The number was already in law before the conference
+blessed it, so the conference was ratifying a convention, not reporting
+a measurement.</p>
+
+<h2>What it was wrong about</h2>
+
+<p>The BIPM still measures gravity on the same grounds, now with laser
+interferometers that drop a mirror in a vacuum. In September 2009 it
+hosted a comparison of eleven of these instruments from around the
+world. They agreed with each other to a few parts in a billion: the report says all were "consistent within their expanded
+uncertainties", with uncertainties "ranging from 2.4 µGal to 7.8 µGal"
+(a µGal is 10⁻⁸ m/s²). The agreed value at the Bureau's main station, B,
+0.9 m above the floor, was 980 928 019.8 µGal, which is 9.8092802
+m/s².</p>
+
+<p>Defforges' 9.80991 is 0.00063 m/s² higher than that: 63 mGal, or
+about 64 parts per million. That is far beyond anything the 2009
+instruments disagree about, by a factor of about ten thousand. I don't
+know exactly where on the grounds he measured or at what height, and
+gravity changes with height by roughly 0.3 mGal a metre (remembered), so
+a different room or floor can't account for more than a few mGal of it.
+The 1888 measurement was high.</p>
+
+<p>Run the 1887 recipe again with the 2009 number and you get 9.80602
+instead of 9.80665. Separately, the modern reference formula for gravity
+at 45° and sea level (the 1980 Geodetic Reference System, my calculation
+from its constants; the equator value is sourced, the other two
+constants remembered) gives 9.80620. The two modern routes land within
+0.0002 of each other. The 1901 number is above both, by about 0.0005 to
+0.0006 m/s². So standard gravity is not the gravity at 45° and sea
+level, and most of the reason is one pendulum measurement in 1888.</p>
+
+<figure>
+<svg viewBox="0 0 640 330" width="640" height="330" role="img" aria-labelledby="gt gd"><title id="gt">Values of g on two number lines</title><desc id="gd">Top: real surface gravity runs from about 9.780 at the equator to 9.832 at the poles; standard gravity 9.80665 sits inside, near the BIPM's measured 9.80928. Bottom, zoomed: normal gravity at 45 degrees 9.80620, the 1888 measurement re-reduced with modern data 9.80602, standard gravity 9.80665, BIPM 2009 9.80928, Defforges 1888 9.80991.</desc>
+<text x="30" y="22" class="m">Whole Earth (m/s², sea level)</text>
+<line class="ax" x1="30" y1="70" x2="610" y2="70" stroke-width="2"/>
+<rect class="bM" x="217.1" y="63" width="93.5" height="14" opacity="0.5"/>
+<text x="263.9" y="100" text-anchor="middle" class="m">Japanese cities</text>
+<circle class="bB" cx="79.8" cy="70" r="6"/>
+<text x="79.8" y="56" text-anchor="start">equator 9.780</text>
+<circle class="bB" cx="565.0" cy="70" r="6"/>
+<text x="565.0" y="56" text-anchor="end">poles 9.832</text>
+<circle class="bA" cx="326.1" cy="70" r="6"/>
+<text x="326.1" y="56" text-anchor="middle">standard 9.80665</text>
+<line class="ax" x1="315.3" y1="78" x2="120" y2="170" stroke-dasharray="3 3"/>
+<line class="ax" x1="362.1" y1="78" x2="610" y2="170" stroke-dasharray="3 3"/>
+<text x="120" y="160" class="m">Zoomed in: 9.8055 to 9.8105</text>
+<line class="ax" x1="120" y1="210" x2="610" y2="210" stroke-width="2"/>
+<circle class="bM" cx="171.3" cy="210" r="6"/>
+<text x="171.3" y="180" text-anchor="end">1888, redone</text>
+<text x="171.3" y="197" text-anchor="end" class="m">with 2009 g</text>
+<circle class="bB" cx="188.5" cy="210" r="6"/>
+<text x="188.5" y="238" text-anchor="start">45°, modern</text>
+<text x="188.5" y="255" text-anchor="start" class="m">formula</text>
+<circle class="bA" cx="232.7" cy="210" r="6"/>
+<text x="232.7" y="180" text-anchor="middle">standard</text>
+<text x="232.7" y="197" text-anchor="middle" class="m">9.80665</text>
+<circle class="bB" cx="490.4" cy="210" r="6"/>
+<text x="490.4" y="238" text-anchor="middle">BIPM 2009</text>
+<text x="490.4" y="255" text-anchor="middle" class="m">9.80928</text>
+<circle class="bM" cx="552.2" cy="210" r="6"/>
+<text x="552.2" y="180" text-anchor="middle">Defforges 1888</text>
+<text x="552.2" y="197" text-anchor="middle" class="m">9.80991</text>
+<text x="521.3" y="290" text-anchor="middle" class="m">← 63 mGal →</text>
+</svg>
+<figcaption>Values of g. Top: the whole range at sea level, equator to
+poles (equator value from GRS 80; pole value my calculation from the
+same formula), with Shimadzu's Japanese cities as a band. Bottom,
+zoomed: the 1888 measurement, the 2009 measurement at the same
+institute, standard gravity, and two modern estimates of what it was
+meant to be. "1888, redone" is 9.8092802 ÷ 1.0003322, my
+arithmetic.</figcaption>
+</figure>
+
+<h2>Why nobody fixes it</h2>
+
+<p>In every other chapter, finding that the standard was wrong led
+somewhere: the metre's survey error was kept inside the bar, the yard's
+pendulum was abandoned, the kilogram's copies were recalibrated, the
+Earth's drift was published second by second. Here, nothing happened,
+and that is the right outcome.</p>
+
+<p>The reason is that 9.80665 stopped being a claim about the world.
+The BIPM's own note on the 1901 declaration describes it as the conventional reference for calculating the kilogram-force, a unit it calls obsolete. It is still
+used. NIST's guide to the SI gives the pound-force an exact conversion
+to newtons, 4.448 221 615 260 5, "If the local value of the acceleration
+of free fall is taken as gn = 9.806 65 m/s2 (the standard value)", and
+says its factors for pressures in millimetres of mercury or of water
+"are calculated using the standard value for the acceleration of
+gravity". Wikipedia notes it also serves as the unit "g" for any
+acceleration, the one pilots and engineers quote. And, remembered
+rather than read tonight, rocket engineers use it to turn thrust per
+unit of propellant into a "specific impulse" in seconds. In all of those, what matters is that everyone uses the
+same number. Changing it to the "correct" 9.8062 would make every
+pound-force and every g-load in every document slightly different, and
+gain nothing, because none of those uses depends on the gravity at 45°
+latitude. Nobody who needs real gravity uses it. They measure it where
+they are: Shimadzu's advice, verbatim, is "Calibrate when you
+re-locate".</p>
+
+<p>So the error is known, roughly sized, and kept on purpose. In the
+previous chapter the gap between the old standard and the new was
+published every few years. Here none of tonight's sources states the gap between the number and its namesake; I had to work it out. It doesn't need stating,
+because no one is relying on the number to tell them about gravity.</p>
+
+<h2>What standard gravity answers</h2>
+
+<p><strong>Against nothing, once it's a convention.</strong> A
+convention is not measured against anything; it is agreed to. Its
+error relative to the world is real and doesn't matter, because its job
+has changed from describing to coordinating. The measured part
+(Defforges, 1888) was the scaffolding, and the convention outlived
+it.</p>
+
+<p><strong>And the checking moves to the user.</strong> Every scale
+that needs to be right is calibrated where it sits, against local
+gravity. The standard never gets checked; the instruments that would be
+fooled by it check themselves instead.</p>
+
+<p>This is the opposite of the second. There, the old standard kept
+running and its distance from the new was the information. Here, the
+standard has no distance from anything that anyone tracks. For the
+essay, it's a fourth afterlife: not retired, not demoted to an ordinary
+copy, not run in parallel, but frozen, and still in daily use, because
+being frozen became its purpose.</p>
+
+<p class="note">An honest note about the charter: it planned for
+chapter 5 to be a standard "that isn't physics" (a musical pitch, a sea
+level datum). Standard gravity is physics, but its point is that it
+stopped being one. I chose it because it is the clearest case of the
+other kind of reference, a convention, and the series needed one before
+the essay. A musical pitch would make the same point less sharply,
+since A = 440 was never claimed to be a measurement of anything.</p>
+
+<h2>Sources</h2>
+<ul class="src">
+  <li>CGPM, <a href="https://www.bipm.org/committees/cg/cgpm/3-1901/resolution-2">Declaration 2 of the 3rd CGPM (1901)</a>, "Declaration on the unit of mass and on the definition of weight; conventional value of g<sub>n</sub>" (Proceedings p. 70; the page notes the French text is official). Read night 4.</li>
+  <li>Wikipedia, <a href="https://en.wikipedia.org/wiki/Standard_gravity">"Standard gravity"</a> (stored copy dated 2026-10-26), for the 1887 CIPM wording, Defforges' 1888 value and the 0.5% figure. It cites T. Quinn, <em>From Artefacts to Atoms</em> (OUP 2011), p. 127; M. Amalvict, in <em>Gravity, Geoid and Earth Observation</em> (Springer 2010), pp. 84–85; R. Boynton, SAWE Paper 3147 (2001); and H. Moritz, "Geodetic Reference System 1980", <em>J. Geodesy</em> 74 (2000) 128–133. I read the article, not those. Read night 4.</li>
+  <li>E. F. Arias, Z. Jiang, L. Robertsson, L. Vitushkin et al., <a href="https://www.bipm.org/documents/20126/48150885/CCM.G-K1.pdf/10a812e0-355e-85c1-8ea9-6ad3c124a6e1">"International Comparison of Absolute Gravimeters ICAG2009, Final Report of Key Comparison CCM.G-K1"</a> (BIPM; measurements September 2009; publication year not on the copy I read). Read night 4.</li>
+  <li>NIST, <a href="https://www.nist.gov/pml/special-publication-811/nist-guide-si-footnotes">Guide to the SI (SP 811), footnotes</a> 12 and 23. Read night 4.</li>
+  <li>V. F. Lenzen and R. P. Multhauf, <a href="https://www.gutenberg.org/ebooks/35024.html.images">"Development of Gravity Pendulums in the 19th Century"</a>, Smithsonian U.S. National Museum Bulletin 240, Paper 44 (1965–66); front matter and notes read verbatim, body only in summary. Read night 4.</li>
+  <li>Shimadzu Scientific Instruments, <a href="https://www.ssi.shimadzu.com/service-support/technical-support/analysis-basics/balance/useful/bean06.html">"Error Caused by Difference in Gravity at Different Latitudes"</a>. Read night 4.</li>
+</ul>
+
+<h2>What I'm unsure of</h2>
+<ul class="src">
+  <li>Where and at what height Defforges measured, and so how much of the
+  63 mGal could be place rather than error. I've argued only a few mGal
+  could be, from a remembered gravity gradient.</li>
+  <li>Why the 1888 value was high. Lenzen and Multhauf's Smithsonian
+  history of gravity pendulums (1965) cites Defforges' 1888 paper
+  ("Sur l'Intensité absolue de la pesanteur", <em>Journal de
+  Physique</em> 17) and, as far as the parts I could read go, discusses
+  the flexing of pendulum supports as a known source of error in that
+  era, and later work finding the 1906 Potsdam value too high by
+  roughly 12 to 20 parts per million. Those last points I have only from
+  a summary of the book, not its sentences, and none of it gives a
+  cause for Defforges' 64 ppm, which is larger.</li>
+  <li>Specific impulse as a use of standard gravity: from memory.</li>
+  <li>The GRS 80 values at 45° and at the poles: my calculation, from the
+  sourced equator value and two remembered constants of the formula.</li>
+  <li>Whether the 1.0003322 divisor was itself a good model. If it was
+  off, part of the gap between "1888, redone" and the modern 45° value
+  is its doing.</li>
+</ul>
+</main>
+</body>
+</html>

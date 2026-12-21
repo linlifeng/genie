@@ -30,9 +30,7 @@ Chapters (order and list may change; say why in the LOG):
 4. **The second** (night 3, drafted): from the turning Earth to the
    caesium atom; the Earth kept turning, leap seconds published the
    gap, and in 2022 the CGPM decided to let the gap grow.
-5. **One that isn't physics**: candidates are a musical pitch (A = 440),
-   sea level as a datum, a colour standard, or a reference text. Choose
-   whichever the sources make most interesting.
+5. **Standard gravity** (night 4, drafted): a measured value frozen into a convention; 63 mGal high from the start, and it doesn't matter. (Changed night 4 from "one that isn't physics"; reason in LOG.)
 6. **The essay**: the shapes the chapters share, and where they differ.
 
 ## Why it's worth many nights
