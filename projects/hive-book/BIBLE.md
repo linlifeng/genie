@@ -66,6 +66,15 @@ invented unless marked as a real-world fact.
 > 9 Nov. H all. 1 hvy, 3 hvy, 2 lt-ish? (one side). Watch 2.
 > OA after shortest day — when they've stopped. Not before. __Not before__.
 
+Earlier entries quoted in ch. 1:
+
+> 3 Jan 2003. OA all 3. Cold, still. Owen says Jan's too late. We'll see.
+> 28 Dec 2004. OA. Mild, they're still at it, sealed brood in 1. Leave a week.
+> 4 Jan 2005. OA all. Frost.
+
+Other years' OA dates mentioned (years unassigned): 22 Dec, 30 Dec,
+9 Jan "after the snow", 20 Dec "broodless, checked 2".
+
 (The double-underlined "Not before" is aimed at someone; Nell doesn't
 know who. Owen does: see promises.)
 

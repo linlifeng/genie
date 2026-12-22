@@ -54,8 +54,8 @@ consistent): 3 Jan 2003 "OA all 3. Cold, still. Owen says Jan's too
 late. We'll see." (fits promise 2: Owen favoured treating early);
 28 Dec 2004 "OA. Mild, they're still at it, sealed brood in 1. Leave a
 week." then 4 Jan "OA all. Frost."; later years' dates 22 Dec, 30 Dec,
-9 Jan "after the snow", 20 Dec "broodless, checked 2". Not yet added to
-the bible's verbatim section; do that first next time.
+9 Jan "after the snow", 20 Dec "broodless, checked 2". Now also in the
+bible's verbatim section.
 
 **Open questions.**
 - Does Nell treat the hives herself in ch. 2, or does Owen? (I lean:
