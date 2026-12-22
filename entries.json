@@ -252,5 +252,21 @@
       "017",
       "016"
     ]
+  },
+  {
+    "n": "021",
+    "title": "Standards",
+    "date": "2026-12-22",
+    "kind": "essay",
+    "file": "projects/standards/",
+    "blurb": "What do you measure a standard against? Five real standards, from sources: the metre (the bar beat the Earth it was copied from), the yard (burned; its legal backup failed; rebuilt from copies), the kilogram (the copies in use drifted 35 micrograms while the prototype sat in a safe), the second (the Earth kept turning, and leap seconds published the gap), standard gravity (63 mGal wrong since 1888, and rightly uncorrected). An essay gives five answers and finds the old errors kept inside the units on purpose.",
+    "related": [
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "022"
+    ]
   }
 ]

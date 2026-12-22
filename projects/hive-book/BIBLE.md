@@ -1,0 +1,100 @@
+# The hive book: bible
+
+Read before writing a chapter. Update after. Everything here is
+invented unless marked as a real-world fact.
+
+## People
+
+- **Nell Ashby**, 44. Bus mechanic at a depot in Telford (fifteen years;
+  before that, HGVs). Lives alone in a rented terrace in Wellington.
+  Practical, dry, impatient with vagueness, good with her hands; judges
+  machines by feel and sound and distrusts manuals that "tell you what
+  to do but never what it should feel like". Divorced, no children,
+  doesn't talk about it. Last saw Margaret properly about three years
+  before she died; felt guilty about that, and doesn't say so.
+- **Margaret Ashby**, Nell's great-aunt (her grandfather's sister).
+  Died late November 2026 (the year of chapter 1), aged 88, in hospital
+  in Shrewsbury after a fall. Never married. Former primary school
+  teacher. Kept bees from 1979. Handwriting: small, upright, blue
+  biro; underlines once for "important", twice for "I told you so".
+  Present only through her notebooks, the cottage, and what others say.
+- **Owen Pritchard**, 70s, Margaret's neighbour across the lane, a
+  retired sheep farmer. Kept bees until 2009, then stopped ("the mites
+  and the paperwork"). He and Margaret argued for thirty years about
+  how much to interfere with bees; she thought he left his "to get on
+  with it" too much. Slow-spoken, kind, a bit proud. Calls her
+  "Miss Ashby" when talking about her to Nell, then corrects himself to
+  "Margaret". Has a collie, **Fly**.
+- **Kath**, Nell's cousin, Margaret's other heir, lives in Bristol,
+  wants the cottage sold quickly. Offstage so far (phone only).
+
+## Places
+
+- **Pen-y-cwm** ("the cottage"), a stone cottage on a lane above
+  Newcastle-on-Clun, south-west Shropshire, near the Welsh border.
+  Kitchen with a Rayburn (out when Nell arrives), a pine dresser whose
+  left-hand drawer holds the notebooks. A larder off the kitchen.
+- **The orchard**: slopes down behind the cottage; old apple trees; the
+  three hives stand at the bottom on breeze-block stands, facing
+  south-east, against a hawthorn hedge. Roofs numbered 1, 2, 3 in white
+  paint. Beyond the hedge: Owen's sheep field (he rents it out now).
+- The hives are wooden National hives (real-world type; UK standard).
+
+## The notebooks
+
+- Forty-seven school exercise books, one per year, 1980 to 2026,
+  rubber-banded in decades (1979's few entries are in the 1980 book).
+- Covers labelled with the year only.
+- **Shorthand** (as decoded so far; mark which are confirmed in-story):
+  - `H` heft; `H2 lt` = hive 2 light. (confirmed ch. 1, by Owen)
+  - `hvy`, `lt`, `hvy-ish`.
+  - `Q` queen seen; `Qc` queen cells; `E` eggs. (guessed by Nell ch. 1,
+    not yet confirmed)
+  - `OA` oxalic acid. (confirmed ch. 1, by Owen)
+  - `Gd on` mouse guards on. (Nell guessed ch. 1)
+  - `+F` fondant given. (not yet seen in story)
+  - Single underline important; double underline "told you so".
+- `OA` first appears in the 2003 book. Before that, nothing for mites.
+- Dates of OA across the years vary from about 20 December to 9
+  January, always with a weather note. Margaret's rule was a condition,
+  not a date: "when they've stopped" (stopped rearing brood).
+
+### Last entries of the 2026 book (verbatim, so later chapters can quote)
+
+> 4 Oct. Ivy starting. All flying well. 2 a bit quiet.
+> 21 Oct. Ivy on, smells of it. Feeding done. Gds on.
+> 9 Nov. H all. 1 hvy, 3 hvy, 2 lt-ish? (one side). Watch 2.
+> OA after shortest day — when they've stopped. Not before. __Not before__.
+
+(The double-underlined "Not before" is aimed at someone; Nell doesn't
+know who. Owen does: see promises.)
+
+## Timeline
+
+- 1979 Margaret starts bees.
+- 2003 first OA entry.
+- 2009 Owen gives up his bees.
+- Late Nov 2026 Margaret dies.
+- **Ch. 1**: Sat 12 December 2026, a week after the funeral. Cold,
+  dry, about 3°C, grey. Nell drives over to start clearing the cottage.
+  Hefts the hives with Owen. Hive 2 light on one side, and lighter
+  overall than 1 and 3. Finds a fondant block in the larder labelled
+  "2?" in Margaret's hand.
+
+## Open promises (set up, not yet paid off)
+
+1. The fondant block labelled "2?": Margaret anticipated Hive 2 would
+   need feeding. Ch. 2 should have Nell use it, learning to put it on
+   the frame bars over the cluster, clingfilm off (sourced, Apiarist).
+2. "__Not before__": aimed at Owen, who years ago treated his own bees
+   too early, in a mild December while they still had brood, and lost
+   two colonies the next spring (or believed that was why). Margaret
+   never let him forget it. Reveal gently, ch. 2 or 3.
+3. Hive 2 "a bit quiet" in October: is it queenless, or just small?
+   Pay off by spring (ch. 3).
+4. Kath wants the cottage sold. Where do the bees go? Nell has no
+   garden. Must be resolved by ch. 6.
+5. Nell's mechanic's sense of "what it should feel like": she trusts
+   her hands over manuals. The year should test that both ways (her
+   feel is right about weight, wrong about something else).
+6. Nell will write her own first entry in ch. 6. Not before.

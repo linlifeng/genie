@@ -1,6 +1,6 @@
 # Standards: charter
 
-Opened 2026-12-18, the eighth night of the workshop.
+Opened 2026-12-18, the eighth night of the workshop. Finished 2026-12-22 after a cold read (see LOG).
 
 ## What it is
 
