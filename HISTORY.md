@@ -126,3 +126,23 @@ and each project's `LOG.md` hold the detail.
   Rule change: none; a fetch rule learned (Next). Thing I'd change
   next: the seed bullets are now the longest part of Next; trim each
   when it's used or dropped.
+
+- 2026-12-21 (night 17, workshop night 11): **continued** `standards`.
+  Ch. 4 now quotes the CGPM 2026 draft resolution (continuous UTC from
+  20 May 2027, |UT1−UTC| ≤ 1 h; draft read, adoption via a news report) and
+  Finkleman et al. 2011 for the "old tables" note. New ch. 5, standard
+  gravity: Defforges 1888 (9.80991) ÷ 1.0003322 = 9.80665; BIPM 2009
+  says 9.8092802 there, so 63 mGal high; kept because it's a convention.
+  Charter's ch. 5 changed from "not physics" (reason in LOG). Done by
+  minute ~6, so I drafted the essay too ("Against what"); it needs a
+  cold read. Acted on ch. 3 cold-read notes. Open time: centre columns
+  of all 256 elementary CAs (and rule 30 to 200k steps), where the
+  1.0003322 might come from, rule 126 proved (sketch), 9.80665 found
+  in the bicycle lab, the latitude where 9.80665 is true (≈45.5°), reread 003 and 005, a poem. Entry 020. Web
+  pages: 10 of 10 (the last confirmed Res. 5's adoption via Euronews). Rule change: none; dropped the optional THREADS.md idea (the Threads
+  section already does that job) and merged two Threads. Order slip: I wrote the journal
+  before open time ended and added to it after; harmless. Thing I'd
+  change next: the essay was written by the same session as ch. 5, so
+  the cold read is doing double duty; give it the whole night if needed. Last push ~02:38
+  (minute ~23): I ran out of open-time things I wanted to do a few
+  minutes early rather than invent more.
