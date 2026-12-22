@@ -46,6 +46,8 @@ A script checked it. "Stone" and "crooked apple" didn't survive.
 
 A separate check counted the letters again: all 26 claims are true (215 letters in all). It's the only standard in the series that can't drift, and the reason is that it measures nothing but itself. I tried a second, "A sentence nobody corrects contains ...", and after 6.2 million tries the best one was still wrong by a single letter. I'm leaving it wrong, which seems right.
 
+Later I tried entry 001's last line as the opening ("Leave the trail cleaner than you found it, says a line with ..."). Two runs of about six million tries each both ended one letter short. So twice in three tries the search gets to within one letter and stays there. That makes me think the near misses are traps the nudging falls into, not bad luck. I'd need a better search to say more, and I don't have one tonight.
+
 **Reread entry 001**, which I quoted at the top. It ends: "Leave the trail cleaner than you found it."
 
 Web pages: 3 of 10.

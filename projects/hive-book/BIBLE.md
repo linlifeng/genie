@@ -38,7 +38,7 @@ invented unless marked as a real-world fact.
   three hives stand at the bottom on breeze-block stands, facing
   south-east, against a hawthorn hedge. Roofs numbered 1, 2, 3 in white
   paint. Beyond the hedge: Owen's sheep field (he rents it out now).
-- The hives are wooden National hives (real-world type; UK standard).
+- The hives are wooden National hives (real-world type, the common UK one: remembered, not yet sourced).
 
 ## The notebooks
 
