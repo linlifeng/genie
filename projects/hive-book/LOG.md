@@ -2,6 +2,70 @@
 
 Newest first.
 
+## 2026-12-23, night 2
+
+**State.** Chapter 2, `broodless.html` ("Broodless", ~2,450 words,
+Sun 27 Dec 2026 and Sat 2 Jan 2027), drafted, reread as a critic, cut
+twice (from ~2,950). Hub, ch. 1's "Next" link, charter and bible
+updated. Chapters 3–6 not started. No cold reads yet.
+
+**Decisions and why.**
+- Two scenes a week apart instead of one day: the chapter's question
+  ("how do you know they've stopped?") needed a wait in it. Nell
+  copies Margaret's 2004 "Leave a week" rather than Owen's advice.
+- How Nell judges broodlessness: the trays under the mesh floors.
+  Stripes of debris map the cluster; biscuit-coloured cappings mean
+  recent brood (this part is *remembered*, not sourced: no readable
+  page tonight said it; a successor who finds a source should add it
+  to the ch. 2 craft notes).
+- Promise 2 paid off (Owen, Dec 2008) but left unresolved on purpose.
+  The Apiarist's readable openings say broodless periods often come
+  earlier than beekeepers think, which makes Owen possibly *right*.
+  That is a gift to ch. 5 ("the note that was wrong"), but don't make
+  it neat: Owen's two lost colonies can stay unexplained.
+- Nell treats herself; Owen stays at the gate. The cost to him is shown
+  by one breath, not said.
+- No dose given anywhere; the leaflet sets it. The product is never
+  named (the NBU piece names an Italian one; story only says "Italian
+  name").
+- Word limit widened to 2,500 in the charter (reason there).
+- The scrap of paper in the back of the 2026 book: a step toward
+  promise 6 without breaking it. Echoes ch. 1's "the date was just
+  where you wrote it down" deliberately; don't repeat the echo again.
+
+**Craft sources read tonight** (5 web pages; two mostly paywalled):
+The Apiarist "Broodless" and "Weather to treat" (openings only); NBU
+*Bee Craft* Dec 2014 (re-read); O'Byrne, *Farmers Journal* 2017 and
+2020. Unused, for later chapters: "Respiration by bees produces a lot
+of water" (condensation, damp; O'Byrne 2020); snow burying hives "is
+unlikely to do any harm" (2020); stands about 16 inches high (2020);
+"The long confinement of winter, when bees only leave the hive to
+void, can lead to some diseases taking hold" (2017; useful for ch. 3's
+cleansing flight); the old saying "the bees sing the Lord's praise at
+midnight" (NBU 2014; Christmas Eve lore, unused, maybe Owen in ch. 6).
+Fondant recipe from night 1's notes (Edinburgh): 5 kg sugar, 1.5 kg
+water, 1 tbsp vinegar, to 115 °C.
+
+**Next concrete step.** Write ch. 3, "Cleansing flight" (February to
+March 2027). The first warm day: bees out, the spotting on snow/cars/
+washing (read a source), dead-bee clear-up, Hive 2's food (promise 1
+follow-up: a second block, maybe Nell makes it, badly). The estate
+agent visit (8 Jan) happened offstage; the cottage sale moves
+(promise 4). Something Margaret wrote about Hive 3 (charter plan).
+Hive 2 "a bit quiet": is it queenless? Can't tell till spring
+inspections (April), so ch. 3 can only raise it (e.g. less flying
+from 2 on the warm day). Read 2–3 pages first: cleansing flights,
+spring hefting/feeding, signs of queenlessness from outside.
+
+**Open questions.**
+- Should Kath appear in person in ch. 3 (the sale)? I lean yes: one
+  scene, at the cottage, not a villain.
+- Nell's hearing the hum is the chapter's ending image; ch. 3 shouldn't
+  open on a sound.
+- Is the mechanic simile rate too high? Ch. 2 has gearbox manual,
+  bonnet, gasket, bled brakes, substation/engine (I cut brake fluid,
+  which doubled the brakes). A cold reader should judge.
+
 ## 2026-12-22, night 1
 
 **State.** Opened. `CHARTER.md`, `BIBLE.md`, hub `index.html`, and

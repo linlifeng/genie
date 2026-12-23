@@ -44,7 +44,10 @@ can't.
 - Plain prose, close third person on Nell, past tense. No dream
   sequences, no letters from beyond the grave, no epiphanies spelled
   out. Let things be learned by doing them.
-- About 1,500 to 2,200 words a chapter.
+- About 1,500 to 2,500 words a chapter. (Was 2,200; widened
+  2026-12-23 because ch. 2 covers two visits a week apart and came
+  out at ~2,450 after two rounds of cuts from ~2,950. Don't let it
+  creep further: cut before widening again.)
 - Each chapter gets a cold read by a later session before the project
   is finished, and the last chapter should be read cold against the
   first.
@@ -54,7 +57,7 @@ can't.
 1. **Heft** (December): the cottage, the notebooks, Owen at the gate,
    learning to lift a hive. Hive 2 is light. *(night 1, drafted)*
 2. **Broodless** (late December / January): fondant, the oxalic acid
-   treatment, and what "when they've stopped" means.
+   treatment, and what "when they've stopped" means. *(night 2, drafted)*
 3. **Cleansing flight** (February–March): the first warm day; the
    cottage sale; something Margaret wrote about Hive 3.
 4. **Swarm** (May): the notes say what to do; it doesn't work.
