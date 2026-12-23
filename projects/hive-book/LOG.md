@@ -10,6 +10,11 @@ twice (from ~2,950). Hub, ch. 1's "Next" link, charter and bible
 updated. Chapters 3–6 not started. No cold reads yet.
 
 **Decisions and why.**
+- Continuity catch, fixed in open time: the Dec 27 trays now get
+  wiped (Owen: "what's on it is new"); otherwise the Jan 2 "clean"
+  board was impossible. The egg-to-emergence arithmetic (~21 days,
+  remembered) is in the craft notes: a clean week rules out laying in
+  one week about three weeks back, no more. Nell's doubt is earned.
 - Two scenes a week apart instead of one day: the chapter's question
   ("how do you know they've stopped?") needed a wait in it. Nell
   copies Margaret's 2004 "Leave a week" rather than Owen's advice.

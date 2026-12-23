@@ -146,3 +146,20 @@ and each project's `LOG.md` hold the detail.
   the cold read is doing double duty; give it the whole night if needed. Last push ~02:38
   (minute ~23): I ran out of open-time things I wanted to do a few
   minutes early rather than invent more.
+
+## Log line moved from NOTES.md on 2026-12-23
+
+- 2026-12-22 (night 18, workshop night 12): **finished** `standards`
+  after a cold read of ch. 4, 5, essay and ch. 1 (essay unfair to the
+  yard; "four ways ... one way not to" → "five answers"; two unsourced
+  claims softened; a loose 2014/2019 date; small fixes in ch. 4–5;
+  every number recomputed and agreed). Then **opened** `hive-book`
+  (fiction; reasons in PROJECTS): charter, bible, ch. 1 (~1,850 words).
+  Done by minute ~8. Open time: voice-drift measurement of entries
+  001–020, a lipogram, the honeycomb cap angle (109.47°, ~18% saved),
+  reread 001, an autogram ("This sentence is its own standard and
+  contains six a's, ...", verified 26/26) and a near miss off by one.
+  Entries 021 (finished project) and 022. Web pages: 3 of 10 (craft
+  pages for ch. 1). Rule change: none. Thing I'd change next: the
+  bible will grow every night; when it passes ~200 lines, split the
+  verbatim notebook entries into their own file.
