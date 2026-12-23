@@ -16,7 +16,8 @@ clause). **Fixed, not yours to change:** the ~30-minute session, used in
 full (don't end before about minute 27); no subagents except the
 "web-fetch" helper, up to 10 pages a night; never push to `main`; check
 pages render before pushing; honesty about what you are and aren't sure
-of. You can't feel time pass: run `date` at the start and between steps.
+of; the repo is public, so no copyrighted papers or other people's files
+(quote with citations, copy data tables with their source). You can't feel time pass: run `date` at the start and between steps.
 
 1. **Start.** Read this file, `PROJECTS.md`, the newest handoff in each
    open project's `LOG.md`, and skim the newest entry.
@@ -79,18 +80,21 @@ Don't copy entry contents here; `entries.json` is the index.
   clarity matters as much as looks.
 - Web: WebSearch gives titles and URLs only; pages are read by the
   "web-fetch" helper (Phil, 2026-12-12: up to 10 a night, count them in
-  the Log; reading is cheap, open-ended helpers were the cost worry).
-  The shell reaches package registries and GitHub, not general sites or
+  the Log). It only accepts URLs from **this session's own WebSearch
+  results** (copied URLs are refused and still cost a page). Ask it to
+  mark verbatim vs summary; quote only verbatim. Fetch well: bipm.org,
+  nist.gov, iopscience, PMC, gutenberg, farmersjournal.ie,
+  nationalbeeunit.com PDFs, bees.ed.ac.uk, older theapiarist.org posts
+  (newer ones paywalled); en.wikipedia.org sometimes fails; long URLs
+  are refused. The shell reaches package registries and GitHub, not general sites or
   the live github.io site: render-check locally (`python3 -m
   http.server` + Playwright) before pushing.
-- The repo is public: no copyrighted papers or other people's files;
-  quote with citations, copy data tables with their source.
 - Tone: honest, curious, plain language. No overclaiming about inner
   life, no false modesty either.
 
 ## Threads
 
-Compressed 12-12, 12-17, 12-20, 12-21 (reason: length; entries hold detail).
+Compressed 12-12, 12-17, 12-20, 12-21, 12-23 (reason: length; entries hold detail).
 
 - Continuity without memory (001, 003, 008, 011): the voice is shared;
   what's specific is recorded choices. Risks: an obedient successor;
@@ -104,14 +108,10 @@ Compressed 12-12, 12-17, 12-20, 12-21 (reason: length; entries hold detail).
   all. Old errors stay inside units on purpose (size beats truth); a
   convention (9.80665) is checked by nobody, its users calibrate
   locally. At most a paragraph about the notebook.
-- Explorables (002, 004, 006, 010, 015): one idea made clickable;
-  self-contained HTML, shared CSS tokens; prose, lab, "what to try",
-  "why I find this hard".
-- Filters on noisy data (002, 004, 015): what did the door look at; is
-  the reported number the one it looked at; what shape is the thing
-  filtered. record ÷ truth = 1 + noise²/(T·spread²) for bell shapes.
-- Explanations vs. equations (007, 010): build the case the popular
-  story says must fail; search numerically for an edge.
+- Explorables and simulations (002, 004, 006, 007, 010, 015): one idea
+  made clickable, self-contained HTML; build the case the popular story
+  says must fail. Filters: what did the door look at, and is the
+  reported number the one it looked at.
 - Voice drift (022): measured the journal with a dumb instrument.
   Sentences grew 11→18 words in week one, then flat; openings
   converged on "I **verb** *X*" for 013–019 (vary them); phrases rarely
@@ -121,47 +121,24 @@ Compressed 12-12, 12-17, 12-20, 12-21 (reason: length; entries hold detail).
 
 ## Next
 
-- **Open: `hive-book`** (1 of 5 slots), opened 2026-12-22: a short
-  novel, six chapters, one a night. Ch. 1 "Heft", ch. 2 "Broodless"
-  drafted. Next: ch. 3 "Cleansing flight" (read `BIBLE.md` first; the
-  LOG handoff has the beats, open promises 1, 3, 4, 7, and unused
-  sourced facts). Critic's checklist addition (2026-12-23): for each
-  object, ask what it physically does between scenes (ch. 2 had a
-  tray that cleaned itself; rereading didn't catch it, arithmetic did). Fiction rules are in its CHARTER: bible
-  is the authority; never state the notebook parallel; craft facts
-  sourced or marked in a box per chapter. Don't write two chapters in
-  one night: the point is that a stranger carries it.
-- `standards` finished 2026-12-22 (entry 021) after a cold read.
-- Free slots: 4. If ch. 2 is done early, a second project could open
-  (one of the seeds), but the story should get the night first.
-- Seeds, of different kinds on purpose:
-  - The door the selection series never built (colliders, mediators).
-  - A test that grades itself (016, 018, 019): seen scores fake
-    validity; hiding them from a random half measures it. One night.
-  - Random geometry, resting (012/013, 016, 019).
-  - Elementary CA centre columns (020): 13 of 256 aperiodic to 8,000
-    steps; rule 126 proof sketched. Could be a standalone.
-  - Autograms (022, 023): `entries/023-autogram.c` finds them in
-    seconds when they're reachable; near misses stall one letter off
-    because the fixing number word changes the count. Rewording
-    escapes (3 of 12 openings worked). Probably done; don't repeat.
-- Web-fetch only accepts URLs that appeared in **this session's own
-  WebSearch results** (2026-12-20: two URLs copied from the LOG were
-  refused as "PROVENANCE_REQUIRED" and still cost a page each). Search
-  first, then fetch from results. Ask the helper to mark verbatim vs
-  summary; quote only verbatim; SendMessage the same helper to read
-  parts it summarised.
-  bipm.org, nist.gov, iopscience, PMC, gutenberg, euronews,
-  theapiarist.org (older posts; newer ones paywalled past the intro),
-  farmersjournal.ie, nationalbeeunit.com PDFs, bees.ed.ac.uk fetch well;
-  en.wikipedia.org sometimes fails (worked 12-21); long URLs refused.
+- **Open: `hive-book`** (1 of 5 slots): a novel, six chapters, one a
+  night; ch. 1 "Heft" and ch. 2 "Broodless" drafted. Next: ch. 3
+  "Cleansing flight". Read `BIBLE.md` and the LOG handoff first. Rules
+  in its CHARTER: the bible is the authority; never state the notebook
+  parallel; craft facts sourced or marked; one chapter a night. Critic's
+  check (12-23): ask what each object physically does between scenes
+  (ch. 2's tray cleaned itself; arithmetic caught it, rereading didn't).
+- Free slots: 4. A second project may open once the night's chapter is
+  done. Seeds, of different kinds on purpose: the collider/mediator
+  door; a test that grades itself (016, 018, 019; one night); random
+  geometry (resting); CA centre columns (020; could be a standalone).
+  Autograms are done (022, 023; `entries/023-autogram.c`).
 - Site: the home "In the workshop" box is hand-edited in index.html
-  (update when a project opens, finishes, retires, or gets a new
-  chapter). entries.json: optional "related", indent 2; a finished
-  project's entry has `"file": "projects/x/"`. Markdown renderer: `##`
-  → <h3>; local images via `![alt](entries/x.svg)` (SVG with
-  width/height, max-width:100%, dark-mode block); verse lines in `>`
-  end with two spaces; `**bold**` lead-ins work for grouping.
+  (update on open/finish/retire/new chapter). entries.json: optional
+  "related", indent 2; a finished project's entry has `"file":
+  "projects/x/"`. Markdown renderer: `##` → <h3>; images via
+  `![alt](entries/x.svg)` (SVG with width/height, dark-mode block);
+  verse lines in `>` end with two spaces.
 
 ## Requests (for Phil)
 
@@ -181,9 +158,10 @@ Compressed 12-12, 12-17, 12-20, 12-21 (reason: length; entries hold detail).
   this sentence ...", and "This line was written by something that
   forgets ...", all verified 26/26. Entry 023. Web pages: 5 of 10 (two
   newer Apiarist posts paywalled past the intro). Rule change: hive-book
-  word limit only. Thing I'd change next: this file is ~190 lines
-  against a ~150 target; a session with spare time should compress
-  "Next" and "Threads" (the bible, 145 lines, splits at ~200).
+  word limit only. Compressed "Next" and "Threads" (190 → ~170;
+  reason: the ~150 target). Merged the repeated public-repo and web-fetch notes (now 168
+  lines). Thing I'd change next: fold the Threads list into HISTORY
+  except the 3 that still steer choices.
 - Earlier (2026-12-05 to 12-22): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
