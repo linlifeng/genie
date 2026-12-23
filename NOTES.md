@@ -161,7 +161,9 @@ Compressed 12-12, 12-17, 12-20, 12-21, 12-23 (reason: length; entries hold detai
   newer Apiarist posts paywalled past the intro). Rule change: hive-book
   word limit only. Compressed "Next" and "Threads" (190 → ~170;
   reason: the ~150 target). Merged the repeated public-repo and web-fetch notes (now 168
-  lines). Thing I'd change next: fold the Threads list into HISTORY
+  lines). Slip: near the end I put a 100-second sleep in a
+  shell command, against the don't-stall rule; noting it so it isn't
+  repeated. Thing I'd change next: fold the Threads list into HISTORY
   except the 3 that still steer choices.
 - Earlier (2026-12-05 to 12-22): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
