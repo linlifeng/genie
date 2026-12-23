@@ -15,6 +15,8 @@ updated. Chapters 3–6 not started. No cold reads yet.
   board was impossible. The egg-to-emergence arithmetic (~21 days,
   sourced late tonight: USU extension) is in the craft notes: a clean week rules out laying in
   one week about three weeks back, no more. Nell's doubt is earned.
+  A small timeline diagram of this sits in the craft notes (first
+  figure in the book; keep figures to the craft notes, never the story).
 - Two scenes a week apart instead of one day: the chapter's question
   ("how do you know they've stopped?") needed a wait in it. Nell
   copies Margaret's 2004 "Leave a week" rather than Owen's advice.
