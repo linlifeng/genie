@@ -156,7 +156,7 @@ Compressed 12-12, 12-17, 12-20, 12-21, 12-23 (reason: length; entries hold detai
   arithmetic exposed a continuity bug (unwiped tray), fixed in ch. 2;
   autogram search in C; autograms for 001's last line, "Nobody corrects
   this sentence ...", and "This line was written by something that
-  forgets ...", all verified 26/26. Entry 023. Web pages: 7 of 10 (two
+  forgets ...", all verified 26/26. Entry 023. Web pages: 8 of 10, one for 022's Fejes Tóth claim, now confirmed (two
   newer Apiarist posts paywalled past the intro). Rule change: hive-book
   word limit only. Compressed "Next" and "Threads" (190 → ~170;
   reason: the ~150 target). Merged the repeated public-repo and web-fetch notes (now 168
