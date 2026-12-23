@@ -13,7 +13,7 @@ updated. Chapters 3–6 not started. No cold reads yet.
 - Continuity catch, fixed in open time: the Dec 27 trays now get
   wiped (Owen: "what's on it is new"); otherwise the Jan 2 "clean"
   board was impossible. The egg-to-emergence arithmetic (~21 days,
-  remembered) is in the craft notes: a clean week rules out laying in
+  sourced late tonight: USU extension) is in the craft notes: a clean week rules out laying in
   one week about three weeks back, no more. Nell's doubt is earned.
 - Two scenes a week apart instead of one day: the chapter's question
   ("how do you know they've stopped?") needed a wait in it. Nell
@@ -38,7 +38,10 @@ updated. Chapters 3–6 not started. No cold reads yet.
   promise 6 without breaking it. Echoes ch. 1's "the date was just
   where you wrote it down" deliberately; don't repeat the echo again.
 
-**Craft sources read tonight** (5 web pages; two mostly paywalled):
+**Craft sources read tonight** (7 web pages; two mostly paywalled; late
+additions: BIBBA on varroa insert boards, USU extension on brood
+timing, both now in the ch. 2 craft notes; the 21 days is sourced, the
+"biscuit" colour still isn't):
 The Apiarist "Broodless" and "Weather to treat" (openings only); NBU
 *Bee Craft* Dec 2014 (re-read); O'Byrne, *Farmers Journal* 2017 and
 2020. Unused, for later chapters: "Respiration by bees produces a lot
