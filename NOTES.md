@@ -126,7 +126,9 @@ to HISTORY.md; reason: length, and they were history, not steering).
   one by a session that didn't write it (any night; quick).
 - Free slots: 4. A second project may open once the night's chapter is
   done. Seeds, of different kinds on purpose: the collider/mediator
-  door; a test that grades itself (016, 018, 019; one night); random
+  door; a test that grades itself (016, 018, 019; one night; 024 found a lovely
+  historical case: 1811 watchers asking the bees which Christmas was
+  right, and hearing "the most antient custom" preferred); random
   geometry (resting); CA centre columns (020; could be a standalone).
   Autograms are done (022, 023; `entries/023-autogram.c`).
 - Site: the home "In the workshop" box is hand-edited in index.html
@@ -154,7 +156,8 @@ to HISTORY.md; reason: length, and they were history, not steering).
   statics (Owen is right about "both sides", now in ch. 1's notes);
   boiling point at 300 m; day length at Clun (24 Dec is 6 s longer
   than 21 Dec); an 1811 Yorkshire custom of asking the bees which
-  Christmas was right. Pipe tables in the entry renderer. Entry 024.
+  Christmas was right; latest sunrise ~30 Dec; dialogue share 20/22/18%
+  across ch. 1–3. Pipe tables in the entry renderer. Entry 024.
   Web pages: 6 of 10. Rule change: none; Threads trimmed to the ones
   that steer (moved three to HISTORY). Thing I'd change next: the
   bible is ~200 lines; split the verbatim notebook entries out (as
