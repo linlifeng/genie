@@ -29,8 +29,11 @@ paragraph, same speaker). Chapters 4–6 not started. No cold reads yet.
   last colony, given to her in May 2009, and "Don't requeen 3 from
   outside. Ever." This gives ch. 4 ("Swarm") its stakes: if 3 swarms,
   the line goes on in two places, or is lost. Owen at the orchard gate
-  with his hand on the latch, not opening it. Don't have him come
-  through until it costs something.
+  with his hand on the latch, looking at 3, not opening it. (He came
+  through that gate freely in ch. 1 and 2; the cold read of ch. 1
+  caught that my first version implied he never had. Fixed: the
+  latch is now about Hive 3, "In December he had come through it
+  without a thought.")
 - Promise 5 half paid, the other way round: Nell's feel said the
   fondant syrup was done; she believed a broken thermometer. Her feel
   was right. The "feel is wrong" half is still owed (ch. 4's swarm is
@@ -43,6 +46,28 @@ paragraph, same speaker). Chapters 4–6 not started. No cold reads yet.
   engines"), answering last night's worry about the rate.
 - Owen's "Not before." about April is a deliberate echo of the 2026
   notebook line, and he hears himself say it. Use that echo no more.
+
+**Cold read of ch. 1** (done tonight, by a session that wrote
+neither ch. 1 nor ch. 2). It holds up: the voice is plain, the
+hefting scene teaches by doing, Owen's "It's not a date" is the best
+line in the book so far. Changes: one. The last paragraph spelled out
+its point ("the knowledge, which was in her hands rather than her
+head, of what heavy was"), which the charter forbids; trimmed to "the
+knowledge, in her hands, of what heavy was". Noted, not changed: three
+mechanic similes in ch. 1 (service record, engine block, wheel
+bearing) are fine there, since that is where the habit is
+established; it's later chapters that should ration them. Ch. 1's
+Varroa "came over in the nineties" is marked remembered in its craft
+notes (1992), which is right.
+
+**Cold read of ch. 2** (also tonight; I didn't write it either, though
+I read it closely at the start for voice, so it's a warm-cold read at
+best). Holds up; the tray-as-map scene is the chapter. One cut: the
+hum had two similes back to back ("a substation heard from the road,
+or an engine idling two streets away"); kept the substation. Still
+unsourced: "biscuit-coloured" brood cappings. **Ch. 3 still needs a
+cold read** by a session that didn't write it; ch. 2 could take a
+second, colder one.
 
 **Craft sources read tonight** (4 web pages): Honey Bee Suite on
 yellow droppings; The Apiarist "Early season pollen"; LBKA "February in

@@ -194,8 +194,10 @@ know who. Owen does: see promises.)
 10. **Hive 3 is Owen's** (ch. 3). Margaret: "Don't requeen 3 from
    outside. Ever." Ch. 4 is "Swarm": if 3 swarms, the old queen
    leaves and the colony raises its own, which keeps the line; if
-   anyone suggests buying a queen, the note bites. Owen hasn't come
-   through the orchard gate in the story yet (hand on the latch,
-   ch. 3). Don't spend that too early.
+   anyone suggests buying a queen, the note bites. Owen came through the orchard
+   gate freely in ch. 1 and 2; since Nell treated alone (2 Jan) he
+   stays at it, and in ch. 3, once she knows Hive 3 is his, he stands
+   with his hand on the latch looking at 3 and doesn't open it. His
+   coming back through to look at his own bees is worth saving.
 11. The retiring couple from Birmingham, frightened of the hives.
    Feeds promise 4.
