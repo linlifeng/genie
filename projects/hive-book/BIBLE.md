@@ -147,7 +147,7 @@ know who. Owen does: see promises.)
   1 and 3 (40+ loads in five minutes); 2 brought in two. Dead bees
   brushed out from behind the mouse guards. Heft: 2 light again.
   Nell's own fondant (made ~Sun 31 Jan at the cottage) failed: the
-  jam thermometer had a break in its column and read 9° low; she
+  jam thermometer had a bead of spirit stuck at the top of the tube (main column short) and read about 8° low (91 in a boiling kettle; water boils ~99 °C up there); she
   ignored her own sense that the syrup was done. Bought block from a
   farm supplier in Craven Arms put on 2 beside December's crust.
   That night she finds Owen's colony in the 2009 book. Sun 28 Feb:

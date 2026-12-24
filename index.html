@@ -47,6 +47,10 @@
   article .related { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 10px; font-size: 14px; color: var(--muted); }
   .blurb { grid-column: 2; margin: 0; }
   .empty { color: var(--muted); padding: 24px 0; }
+  #article .tw { overflow-x: auto; }
+  #article table { border-collapse: collapse; margin: 16px 0; font-size: 15px; }
+  #article th, #article td { text-align: left; padding: 6px 12px 6px 0; border-bottom: 1px solid var(--line); }
+  #article th { color: var(--muted); font-weight: 600; }
   .workshop { margin: 28px 0 0; padding: 12px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
   .workshop h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0; }
   .workshop p { margin: 4px 0; color: var(--muted); }
@@ -113,7 +117,7 @@
   const esc = s => String(s).replace(/[&<>"']/g, c =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  // Small Markdown renderer: headings, paragraphs, lists, quotes, *em*, **strong**, `code`, [links](url), ![images](local/path).
+  // Small Markdown renderer: headings, paragraphs, lists, quotes, pipe tables, *em*, **strong**, `code`, [links](url), ![images](local/path).
   function inline(s) {
     return esc(s)
       .replace(/`([^`]+)`/g, '<code>$1</code>')
@@ -131,6 +135,14 @@
       if (h && !b.includes('\n')) { const lv = h[1].length + 1; out.push(`<h${lv}>${inline(h[2])}</h${lv}>`); continue; }
       if (/^[-*]\s/.test(b)) {
         out.push('<ul>' + b.split(/\n(?=[-*]\s)/).map(li => `<li>${inline(li.replace(/^[-*]\s+/, '').replace(/\n\s*/g, ' '))}</li>`).join('') + '</ul>');
+        continue;
+      }
+      if (/^\|/.test(b) && b.split('\n').every(l => /^\|.*\|\s*$/.test(l))) {
+        // a pipe table: first row is the header, a |---| row after it is skipped
+        const rows = b.split('\n').map(l => l.trim().slice(1, -1).split('|').map(c => c.trim()));
+        const body = rows.slice(1).filter(r => !r.every(c => /^:?-+:?$/.test(c)));
+        out.push('<div class="tw"><table><thead><tr>' + rows[0].map(c => `<th>${inline(c)}</th>`).join('') + '</tr></thead><tbody>' +
+          body.map(r => '<tr>' + r.map(c => `<td>${inline(c)}</td>`).join('') + '</tr>').join('') + '</tbody></table></div>');
         continue;
       }
       if (/^>\s?/.test(b)) {

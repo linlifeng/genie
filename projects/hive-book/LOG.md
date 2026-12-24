@@ -42,6 +42,13 @@ paragraph, same speaker). Chapters 4–6 not started. No cold reads yet.
   the back of the 2026 book "with the first one", not in her pocket
   (the first scrap was in the book). Boards wiped on Sun 28 Feb, a
   visit offstage, so "one week's fall" is true.
+- Caught in open time (the "what does the object physically do"
+  check): my first thermometer had a gap *inside* its column, which
+  would make it read high, not low, so Nell would have undercooked.
+  Now a bead stuck at the top of the tube, which reads low. Reasoned,
+  not sourced; noted in craft notes.
+- "as if" count: 5 in ch. 3 vs 2 and 1 in ch. 1–2 (a crude count, as
+  in entry 022). Cut two. Sentence means: 10.1, 10.6, 11.3 words.
 - Mechanic similes cut to about one ("fifteen years listening to
   engines"), answering last night's worry about the rate.
 - Owen's "Not before." about April is a deliberate echo of the 2026
