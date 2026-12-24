@@ -119,6 +119,15 @@ preparation (queen cells, `Qc` in the shorthand), what notebooks of a
 1980s beekeeper might say. Then May: 3 swarms (or 1 does). The notes
 say what to do; it doesn't work (charter). Owen and the gate.
 
+**For whoever cold-reads ch. 3** (a checklist, since the ledger
+found most of tonight's bugs): walk each object through both scenes
+(the bought block, the slab in the tin, the two scraps, the veil, the
+boards, the 2009 book Nell turns over in her hands while Kath talks);
+check that Owen's position (orchard in Feb, gate in March) never
+contradicts ch. 1–2; judge whether the fondant paragraph is too long
+for what it carries; and whether Kath's "boxes" callback is one too
+many.
+
 **Open questions.**
 - Who does the first inspection with Nell? Owen won't come through the
   gate (yet). A seasonal bee inspector belongs to ch. 5 by the plan.
