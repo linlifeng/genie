@@ -47,6 +47,11 @@ paragraph, same speaker). Chapters 4–6 not started. No cold reads yet.
   would make it read high, not low, so Nell would have undercooked.
   Now a bead stuck at the top of the tube, which reads low. Reasoned,
   not sourced; noted in craft notes.
+- Object ledger pass (open time): walked every object through ch.
+  1–3 (Rayburn, fondant blocks, trays, scraps, veil, larder,
+  thermometer, guards). Two fixes: Nell now wears the veil to lift the
+  crownboard on a flying day; she hefts "back and both sides" (the
+  statics note now in ch. 1's craft notes says why that matters).
 - "as if" count: 5 in ch. 3 vs 2 and 1 in ch. 1–2 (a crude count, as
   in entry 022). Cut two. Sentence means: 10.1, 10.6, 11.3 words.
 - Mechanic similes cut to about one ("fifteen years listening to
@@ -86,7 +91,13 @@ board" and a "droning tone that slowly tapers off" when you rap the
 hive (one writer's lore; could be Owen's or Margaret's, marked);
 "clouds of bees spiraling slowly in front of the hive" (orientation
 flights, ch. 4–5). Nothing read gave a temperature for cleansing
-flights.
+flights. In open time, for interest: an 1811 letter to *The Gentleman's
+Magazine* (quoted at sacred-texts.com/neu/eng/osc/osc69.htm) on a
+Yorkshire custom of watching hives at midnight on both new and old
+Christmas Eve, after the 1752 calendar change, to judge the "right"
+Christmas by the humming; "the oracle ... always prefers the most
+antient custom." Possible for ch. 6 (December), Owen's lore; marked,
+unused.
 
 **Next concrete step.** Write ch. 4, "Swarm" (April to May 2027).
 Open with the first inspection of Hive 2, on a warm April day: pay off
