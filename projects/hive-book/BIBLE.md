@@ -25,8 +25,13 @@ invented unless marked as a real-world fact.
   with it" too much. Slow-spoken, kind, a bit proud. Calls her
   "Miss Ashby" when talking about her to Nell, then corrects himself to
   "Margaret". Has a collie, **Fly**.
-- **Kath**, Nell's cousin, Margaret's other heir, lives in Bristol,
-  wants the cottage sold quickly. Offstage so far (phone only).
+- **Kath** (Katherine), Nell's cousin, two years younger (42),
+  Margaret's other heir, lives in Bristol. Three children, a job in
+  insurance she calls "fine"; sorts things into boxes as she talks.
+  Wants the cottage sold, but not cruelly: "I just can't do this every
+  month for a year." At about twelve she screamed at a bee on the
+  cottage patio; Margaret: "They can tell when you're frightened,
+  Katherine. So can I." First appears in person ch. 3 (6 Mar 2027).
 
 ## Places
 
@@ -43,6 +48,11 @@ invented unless marked as a real-world fact.
   in from the back; mouse guards across the entrances. Hive 2's
   cluster sits on the right (four seams, late Dec); Hive 1 five
   seams; Hive 3 four.
+- Nell's home: rented terrace in Wellington, back yard four metres of
+  concrete and the bins; neighbour runs a pressure washer at seven on
+  Sundays. No room for bees.
+- **The larder** was cleared in ch. 3 (estate agent's advice). Nell's
+  failed fondant slab is in a biscuit tin there.
 - **The shed**: above the lawnmower, the oxalic kit (a licensed
   product, "a carton with an Italian name", use-by 2028; never
   named), syringe, jug, stiff gloves.
@@ -64,6 +74,11 @@ invented unless marked as a real-world fact.
   - `+F` fondant given; `+F 2, film off, over clstr` appears in two
     Januaries (read by Nell ch. 2). `clstr` cluster.
   - `Q seen 3` (ch. 2, Nell's reading; still unconfirmed by anyone).
+  - `O's` Owen's. `cross` defensive bees (ch. 3, Nell infers).
+  - Mite counts: columns of numbers in the back of every book from
+    2003 (Nell works this out by ch. 3).
+  - Recipe inside the front cover of the 2011 book, boxed:
+    `5k sug, 1.5 water, tbsp vin. 115. Beat as it cools.`
   - Single underline important; double underline "told you so".
 - `OA` first appears in the 2003 book. Before that, nothing for mites.
 - Dates of OA across the years vary from about 20 December to 9
@@ -83,6 +98,15 @@ Earlier entries quoted in ch. 1:
 > 28 Dec 2004. OA. Mild, they're still at it, sealed brood in 1. Leave a week.
 > 4 Jan 2005. OA all. Frost.
 
+Hive 3 entries quoted in ch. 3:
+
+> 14 May [2009]. O's last colony (the dark one) into 3. Hvy, cross. He wouldn't watch.
+
+Later years (unassigned except the last): `3 cross again.` `3, best
+honey, worst manners.` `3 — still his lot, whatever he says.` 2019, in
+a margin with an arrow: `Don't requeen 3 from outside. Ever.`
+(underlined once).
+
 Other years' OA dates mentioned (years unassigned): 22 Dec, 30 Dec,
 9 Jan "after the snow", 20 Dec "broodless, checked 2".
 
@@ -96,7 +120,10 @@ know who. Owen does: see promises.)
 - Dec 2008 Owen treats his six colonies on the 15th, mild, against
   Margaret's advice; loses two by March 2009. Neither he nor anyone
   knows if that was why.
-- 2009 Owen gives up his bees ("not just for that").
+- 2009 Owen gives up his bees ("not just for that"). **14 May 2009**
+  he gives Margaret his last colony, the only one that "came through
+  that spring any good"; it becomes Hive 3. He "couldn't look at
+  them after".
 - Late Nov 2026 Margaret dies.
 - **Ch. 1**: Sat 12 December 2026, a week after the funeral. Cold,
   dry, about 3°C, grey. Nell drives over to start clearing the cottage.
@@ -115,6 +142,23 @@ know who. Owen does: see promises.)
   tucks a scrap-paper note of the day into the back of the 2026 book
   ("not an entry"). She has lit the Rayburn.
 
+- **Ch. 3**: Sat 13 Feb 2027, sunny, 11°C, first cleansing flight:
+  yellow spots on Nell's car and Owen's Land Rover. Hazel pollen in
+  1 and 3 (40+ loads in five minutes); 2 brought in two. Dead bees
+  brushed out from behind the mouse guards. Heft: 2 light again.
+  Nell's own fondant (made ~Sun 31 Jan at the cottage) failed: the
+  jam thermometer had a break in its column and read 9° low; she
+  ignored her own sense that the syrup was done. Bought block from a
+  farm supplier in Craven Arms put on 2 beside December's crust.
+  That night she finds Owen's colony in the 2009 book. Sun 28 Feb:
+  she wipes the boards. **Sat 6 Mar 2027**, first sun after a week of
+  sleet: Kath visits; sale board up at the lane end; a retiring couple
+  from Birmingham asked whether the hives would stay. Kath's car gets
+  spotted; she laughs. Mite counts: a handful on 1, fewer on 3, two on
+  2 (second scrap into the back of the 2026 book). Hive 2: six pollen
+  loads in five minutes. Owen at the orchard gate, hand on the latch,
+  doesn't open it. He expects 3 still to be "cross", almost pleased.
+
 ## Open promises (set up, not yet paid off)
 
 1. ~~The fondant block "2?"~~ **Paid off ch. 2.** But Hive 2 will
@@ -127,10 +171,13 @@ know who. Owen does: see promises.)
    beekeepers think (see ch. 2 craft notes), so ch. 5's "note that was
    wrong" could, but needn't, be this one. Owen still can't tell.
 3. Hive 2 "a bit quiet" in October: is it queenless, or just small?
-   Pay off by spring (ch. 3).
+   Raised ch. 3 (2 pollen loads in Feb, 6 in March, against 40+; light
+   again). Owen: "small, or bad. You'll not know from out here."
+   **Pay off at the first inspection (April, start of ch. 4).**
 4. Kath wants the cottage sold. Where do the bees go? Nell has no
    garden. Must be resolved by ch. 6.
-5. Nell's mechanic's sense of "what it should feel like": she trusts
+5. (Ch. 3: her feel was *right* about the syrup and she overrode it for
+   a faulty gauge; the "wrong" half is still owed.) Nell's mechanic's sense of "what it should feel like": she trusts
    her hands over manuals. The year should test that both ways (her
    feel is right about weight, wrong about something else).
 6. Nell will write her own first entry in ch. 6. Not before. (Ch. 2's
@@ -138,8 +185,17 @@ know who. Owen does: see promises.)
    it, and explicitly "not an entry". Later chapters may add scraps;
    keep them loose papers until ch. 6.)
 7. Hive 1 was treated after only a week's clean board; was there still
-   brood? Its mite count in spring is a natural thing to check (ch. 3).
+   brood? Ch. 3: March mite drop "a handful" on 1, the most of the three
+   but not alarming; left ambiguous. Can close, or recur in ch. 5.
 8. Margaret's veil was in Owen's porch in October. Why? Small; can stay
    unexplained, or be a quiet ch. 3–4 moment.
 9. "Telling the bees" (ch. 1: nobody had told them). Nell hasn't. Don't
    force it; could happen once, plainly, or never.
+10. **Hive 3 is Owen's** (ch. 3). Margaret: "Don't requeen 3 from
+   outside. Ever." Ch. 4 is "Swarm": if 3 swarms, the old queen
+   leaves and the colony raises its own, which keeps the line; if
+   anyone suggests buying a queen, the note bites. Owen hasn't come
+   through the orchard gate in the story yet (hand on the latch,
+   ch. 3). Don't spend that too early.
+11. The retiring couple from Birmingham, frightened of the hives.
+   Feeds promise 4.

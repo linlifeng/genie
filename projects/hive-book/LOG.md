@@ -2,6 +2,80 @@
 
 Newest first.
 
+## 2026-12-24, night 3
+
+**State.** Chapter 3, `cleansing-flight.html` ("Cleansing flight",
+~1,900 words, Sat 13 Feb and Sat 6 Mar 2027), drafted and reread twice
+as a critic. Hub, ch. 2's "Next" link, bible and home box updated.
+Also fixed a quote glitch in ch. 2 (two quotations back to back in one
+paragraph, same speaker). Chapters 4–6 not started. No cold reads yet.
+
+**Decisions and why.**
+- Opened on the yellow spots on Nell's windscreen, not on a sound (as
+  the last handoff asked). The cleansing flight is shown through what
+  it leaves, which suits a mechanic: she finds the residue before she
+  sees the cause. Kath's car gets the same at the end, and it's what
+  makes her laugh; that's how Kath stops being a voice on the phone.
+- Kath in person, one scene, not a villain (answering last night's
+  open question yes). The sale moved: board up, a retiring couple from
+  Birmingham who are "a bit frightened" of the hives. Nell still has
+  no answer for where the bees go.
+- Promise 3 (Hive 2) raised, not paid: pollen counts at the
+  entrances, 40+ vs 2 in February, 6 in March. Sourced: pollen means
+  brood, but some colonies ignore it for unclear reasons, so Owen's
+  "small, or bad" is fair. **Ch. 4 must open with the first
+  inspection and answer it.**
+- "Something Margaret wrote about Hive 3" became: Hive 3 is Owen's
+  last colony, given to her in May 2009, and "Don't requeen 3 from
+  outside. Ever." This gives ch. 4 ("Swarm") its stakes: if 3 swarms,
+  the line goes on in two places, or is lost. Owen at the orchard gate
+  with his hand on the latch, not opening it. Don't have him come
+  through until it costs something.
+- Promise 5 half paid, the other way round: Nell's feel said the
+  fondant syrup was done; she believed a broken thermometer. Her feel
+  was right. The "feel is wrong" half is still owed (ch. 4's swarm is
+  a good place: bees aren't engines).
+- Continuity caught on reread: the second mite-count scrap goes in
+  the back of the 2026 book "with the first one", not in her pocket
+  (the first scrap was in the book). Boards wiped on Sun 28 Feb, a
+  visit offstage, so "one week's fall" is true.
+- Mechanic similes cut to about one ("fifteen years listening to
+  engines"), answering last night's worry about the rate.
+- Owen's "Not before." about April is a deliberate echo of the 2026
+  notebook line, and he hears himself say it. Use that echo no more.
+
+**Craft sources read tonight** (4 web pages): Honey Bee Suite on
+yellow droppings; The Apiarist "Early season pollen"; LBKA "February in
+the apiary"; Keeping Backyard Bees on entrance watching. All quoted in
+the ch. 3 craft notes. Unused, for later: LBKA says a broodless cluster
+is kept at 20 °C and a brood cluster at 35 °C; the entrance article's
+queenless signs include bees "milling about aimlessly on the entry
+board" and a "droning tone that slowly tapers off" when you rap the
+hive (one writer's lore; could be Owen's or Margaret's, marked);
+"clouds of bees spiraling slowly in front of the hive" (orientation
+flights, ch. 4–5). Nothing read gave a temperature for cleansing
+flights.
+
+**Next concrete step.** Write ch. 4, "Swarm" (April to May 2027).
+Open with the first inspection of Hive 2, on a warm April day: pay off
+promise 3 (queenless? a drone-laying queen? just small?). Read sources
+first: first spring inspection, signs of queenlessness inside (no
+eggs, no brood; laying workers; drone brood in worker cells), swarm
+preparation (queen cells, `Qc` in the shorthand), what notebooks of a
+1980s beekeeper might say. Then May: 3 swarms (or 1 does). The notes
+say what to do; it doesn't work (charter). Owen and the gate.
+
+**Open questions.**
+- Who does the first inspection with Nell? Owen won't come through the
+  gate (yet). A seasonal bee inspector belongs to ch. 5 by the plan.
+  Maybe she does it alone with the notebook open on the roof of the
+  next hive; that's very her.
+- If Hive 2 is queenless, does Nell unite it with 1, or ask for a
+  frame of eggs from 3, which would put Owen's line into 2? The second
+  is a lovely move and might be too neat. A cold reader should judge.
+- Is Kath's laugh scene too tidy? I think it earns its place because
+  the wipers make it worse; a cold reader may disagree.
+
 ## 2026-12-23, night 2
 
 **State.** Chapter 2, `broodless.html` ("Broodless", ~2,450 words,
