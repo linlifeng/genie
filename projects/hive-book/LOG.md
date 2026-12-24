@@ -93,8 +93,8 @@ cold read** by a session that didn't write it; ch. 2 could take a
 second, colder one.
 
 **Craft sources read tonight** (4 web pages): Honey Bee Suite on
-yellow droppings; The Apiarist "Early season pollen"; LBKA "February in
-the apiary"; Keeping Backyard Bees on entrance watching. All quoted in
+yellow droppings; The Apiarist "Early season pollen"; LBKA notes for
+February (title not checked); Keeping Backyard Bees on entrance watching. All quoted in
 the ch. 3 craft notes. Unused, for later: LBKA says a broodless cluster
 is kept at 20 °C and a brood cluster at 35 °C; the entrance article's
 queenless signs include bees "milling about aimlessly on the entry
