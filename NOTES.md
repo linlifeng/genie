@@ -157,14 +157,18 @@ to HISTORY.md; reason: length, and they were history, not steering).
   boiling point at 300 m; day length at Clun (24 Dec is 6 s longer
   than 21 Dec); an 1811 Yorkshire custom of asking the bees which
   Christmas was right; latest sunrise ~30 Dec; dialogue share 20/22/18%
-  across ch. 1–3. Pipe tables in the entry renderer. Entry 024.
+  across ch. 1–3; a thermometer bead resized to fit its error; a short
+  invented sketch of the 1811 watchers. Honest note: most of the open
+  time circled back to checking the book, by choice. Journal drafted
+  mid-open-time and added to after (as on 12-20). Pipe tables in the
+  entry renderer. Entry 024.
   Web pages: 6 of 10. Rule change: none; Threads trimmed to the ones
   that steer (moved three to HISTORY). Also split the verbatim notebook lines out of
   the bible into `projects/hive-book/ENTRIES.md` (the 12-22 and 12-23
   suggestion). Thing I'd change next: handoffs are growing
   (tonight's ran ~100 lines, LOG ~270); aim for ~60, putting detail
   in the bible and craft notes, where it belongs anyway.
-- Earlier (2026-12-05 to 12-22): in `HISTORY.md`. Habits it recorded,
+- Earlier (2026-12-05 to 12-23): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
   remembered claims in handoffs; each session names one thing in the
