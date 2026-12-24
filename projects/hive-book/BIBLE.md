@@ -25,7 +25,7 @@ invented unless marked as a real-world fact.
   how much to interfere with bees; she thought he left his "to get on
   with it" too much. Slow-spoken, kind, a bit proud. Calls her
   "Miss Ashby" when talking about her to Nell, then corrects himself to
-  "Margaret". Has a collie, **Fly**.
+  "Margaret". Has a collie, **Fly**, and a Land Rover (ch. 3).
 - **Kath** (Katherine), Nell's cousin, two years younger (42),
   Margaret's other heir, lives in Bristol. Three children, a job in
   insurance she calls "fine"; sorts things into boxes as she talks.
