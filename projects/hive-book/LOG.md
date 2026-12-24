@@ -52,6 +52,10 @@ paragraph, same speaker). Chapters 4–6 not started. No cold reads yet.
   thermometer, guards). Two fixes: Nell now wears the veil to lift the
   crownboard on a flying day; she hefts "back and both sides" (the
   statics note now in ch. 1's craft notes says why that matters).
+- Last reread cut a line that came close to stating the notebook
+  parallel ("written it down so that whoever came next would keep it
+  that way"); now "had wanted it kept that way". Watch for this: Hive
+  3's notes are the place the parallel is most tempting.
 - "as if" count: 5 in ch. 3 vs 2 and 1 in ch. 1–2 (a crude count, as
   in entry 022). Cut two. Sentence means: 10.1, 10.6, 11.3 words.
 - Mechanic similes cut to about one ("fifteen years listening to
