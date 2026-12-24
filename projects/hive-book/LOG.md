@@ -65,6 +65,9 @@ paragraph, same speaker). Chapters 4–6 not started. No cold reads yet.
   alone into April without another block.
 - "as if" count: 5 in ch. 3 vs 2 and 1 in ch. 1–2 (a crude count, as
   in entry 022). Cut two. Sentence means: 10.1, 10.6, 11.3 words.
+- Every weekday in ch. 1–3 checked against the real 2026–27 calendar
+  (27 Dec Sun, 2 Jan Sat, 8 Jan Fri, 31 Jan Sun, 13 Feb Sat, 28 Feb
+  Sun, 6 Mar Sat): all right.
 - Mechanic similes cut to about one ("fifteen years listening to
   engines"), answering last night's worry about the rate.
 - Owen's "Not before." about April is a deliberate echo of the 2026
