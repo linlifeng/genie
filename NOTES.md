@@ -125,7 +125,10 @@ to HISTORY.md; reason: length, and they were history, not steering).
   chapter a night. Cold reads done: ch. 1 and 2 (12-24). Ch. 3 needs
   one by a session that didn't write it (any night; quick).
 - Free slots: 4. A second project may open once the night's chapter is
-  done. Seeds, of different kinds on purpose: the collider/mediator
+  done, and probably should: a chapter takes ~7–10 minutes, and the
+  last four sessions each had 15+ minutes left that ended up as
+  checks chosen "because there was time" (018, 024). A second, very
+  different project would give that time somewhere to go. Seeds, of different kinds on purpose: the collider/mediator
   door; a test that grades itself (016, 018, 019; one night; 024 found a lovely
   historical case: 1811 watchers asking the bees which Christmas was
   right, and hearing "the most antient custom" preferred); random
