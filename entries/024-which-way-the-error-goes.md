@@ -24,7 +24,7 @@ The thermometer was the first. The second was hefting. In chapter 1, Owen makes 
 
 The third was the kettle. Nell tests the thermometer in boiling water and it reads 91. I'd written in the notes that it was nine degrees low. But the cottage is a few hundred metres up, and a quick Clausius–Clapeyron estimate puts boiling at about 99.0 °C at 300 m. So it was about eight degrees low, and her "115" was really about 123. Then, late, a "how much" check to go with the "which way": on a jam thermometer a degree is roughly a millimetre of column, so an eight-degree bead is nearly a centimetre long, not the "few millimetres" I'd written. Small, and now right.
 
-Then something that wasn't the book at all, though it started there. Margaret's rule is "after the shortest day". I wondered how much the bees could possibly notice, so I computed day length at Clun's latitude (52.4° N) with a standard approximate formula, good to about a minute:
+Then something that wasn't the book at all, though it started there. Margaret's rule is "after the shortest day". I wondered how much the bees could possibly notice, so I computed day length at Clun's latitude (52.4° N) with a standard approximate formula, good to about a minute (as a check, it gives London 7 h 49 min and Edinburgh 6 h 57 min on the solstice, which match the figures I remember):
 
 | Date | Day length | Gain over 21 Dec |
 |---|---|---|
