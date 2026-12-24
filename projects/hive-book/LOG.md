@@ -56,6 +56,13 @@ paragraph, same speaker). Chapters 4–6 not started. No cold reads yet.
   parallel ("written it down so that whoever came next would keep it
   that way"); now "had wanted it kept that way". Watch for this: Hive
   3's notes are the place the parallel is most tempting.
+- Food arithmetic (open time, rough): ch. 1's sources give ~1 kg a
+  week in maintenance mode and fondant blocks of 1–5 kg as "2–3 weeks'
+  food". Ch. 1's block (hardback-book size, call it ~2 kg) going on
+  27 Dec and being a thin rind by 13 Feb (7 weeks) is fine *only*
+  because Hive 2 still had some stores on the right; say so if a later
+  chapter leans on it. Ch. 4 should not have 2 surviving on fondant
+  alone into April without another block.
 - "as if" count: 5 in ch. 3 vs 2 and 1 in ch. 1–2 (a crude count, as
   in entry 022). Cut two. Sentence means: 10.1, 10.6, 11.3 words.
 - Mechanic similes cut to about one ("fifteen years listening to

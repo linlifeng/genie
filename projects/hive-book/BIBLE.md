@@ -1,6 +1,7 @@
 # The hive book: bible
 
-Read before writing a chapter. Update after. Everything here is
+Read before writing a chapter (and `ENTRIES.md`, the notebook lines
+already quoted). Update both after. Everything here is
 invented unless marked as a real-world fact.
 
 ## People
@@ -85,33 +86,11 @@ invented unless marked as a real-world fact.
   January, always with a weather note. Margaret's rule was a condition,
   not a date: "when they've stopped" (stopped rearing brood).
 
-### Last entries of the 2026 book (verbatim, so later chapters can quote)
+### Quoted entries
 
-> 4 Oct. Ivy starting. All flying well. 2 a bit quiet.
-> 21 Oct. Ivy on, smells of it. Feeding done. Gds on.
-> 9 Nov. H all. 1 hvy, 3 hvy, 2 lt-ish? (one side). Watch 2.
-> OA after shortest day — when they've stopped. Not before. __Not before__.
-
-Earlier entries quoted in ch. 1:
-
-> 3 Jan 2003. OA all 3. Cold, still. Owen says Jan's too late. We'll see.
-> 28 Dec 2004. OA. Mild, they're still at it, sealed brood in 1. Leave a week.
-> 4 Jan 2005. OA all. Frost.
-
-Hive 3 entries quoted in ch. 3:
-
-> 14 May [2009]. O's last colony (the dark one) into 3. Hvy, cross. He wouldn't watch.
-
-Later years (unassigned except the last): `3 cross again.` `3, best
-honey, worst manners.` `3 — still his lot, whatever he says.` 2019, in
-a margin with an arrow: `Don't requeen 3 from outside. Ever.`
-(underlined once).
-
-Other years' OA dates mentioned (years unassigned): 22 Dec, 30 Dec,
-9 Jan "after the snow", 20 Dec "broodless, checked 2".
-
-(The double-underlined "Not before" is aimed at someone; Nell doesn't
-know who. Owen does: see promises.)
+Moved to `ENTRIES.md` (2026-12-24, to keep this file short). Every
+notebook line already quoted in a chapter is there, verbatim; quote
+from it, and add any new one there.
 
 ## Timeline
 
