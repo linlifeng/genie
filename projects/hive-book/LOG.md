@@ -45,6 +45,9 @@ Ch. 5–6 not started.
   slowly); Nell "at work since six" on a Saturday she'd swapped off
   (now: on nights all week); "first Saturday off in fifteen years",
   though all her winter visits were Saturdays (now: swapped two shifts).
+- Openings: ch. 1, 3 and (first draft) 4 all began "The [object] ...";
+  ch. 4 now opens "It took her three goes to light the smoker." Vary
+  ch. 5 again (the Threads note on converging openings).
 - Kath absent. Promise 4 (where do the bees go) untouched; ch. 5 or 6
   must take it up. Owen's line now being in two hives makes "Owen
   could have them" (Kath, ch. 3) a live option, and he has his field.

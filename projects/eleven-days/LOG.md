@@ -19,7 +19,10 @@ absorbed here; drop it from the seeds list. Ends on the sprig now cut
 for the monarch each 25 December (modern custom from 1929). **Needs a
 cold read**, and verbatim text for two paraphrased points (Quainton's
 refusal to go to church; the neighbouring ministers' notice, which
-oddly sides with Old Style: check what it actually says). Not read:
+oddly sides with Old Style: check what it actually says). On reread, the "grades itself" paragraph overclaimed (both results
+pointed the same way, which is consistent, not self-grading); now it
+only says the test was *at risk* of grading itself, since nobody
+knows how a 25 Dec bloom would have been read. Not read:
 Poole's later pages on Old Style festivals (ch. 3–4 material).
 
 ## 2026-12-25, night 1

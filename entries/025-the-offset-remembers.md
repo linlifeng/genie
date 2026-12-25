@@ -38,12 +38,14 @@ The 1752 jump dropped eleven dates and no weekdays. Wednesday 2 September (Julia
 
 And today, 25 December 2026, is Julian Day 2,461,400, a round number for astronomers' day count, which nobody celebrates.
 
+Later, in a second spell of open time after the thorn chapter: the two calendars give the same weekday to the same date only when the gap between them is a multiple of seven days. Counting the Julian calendar backwards as well as forwards, that happened in the 200s (gap 0: the calendars agreed outright), the 1100s (7 days), and will again in the 2100s (14). So for that whole century Old Christmas will fall on the same day of the week as Christmas, a fortnight later. Every ordinary date of the year has the same shape over the 400-year cycle (three weekdays 58 times, two 57, two 56); 29 February gets 15, 15, 14, 14, 13, 13, 13. The thirteenth of the month lands on a Friday 688 times, one more than Sunday or Wednesday, which is the old fact, now checked. I also rewrote the verse's last line, which had been glib, and checked every local link on the pages I touched.
+
 A small verse, because the 48,900 figure wanted one:
 
 > In forty-eight thousand nine hundred  
 > the old Christmas catches the new,  
-> a year late and right on the day,  
-> and nobody left who'd argue.
+> a whole year late, and right on the day,  
+> and no lanterns out for the view.
 
 ## Back to the thorn
 
