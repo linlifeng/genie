@@ -16,7 +16,7 @@ gap kept growing (churches that never changed: Julian Christmas is now
 trusted more (in January 1753, crowds with lanterns watched thorn trees
 at Quainton and Glastonbury to see which Christmas they blossomed on).
 And one famous reaction, the "give us our eleven days" riots, seems
-**never to have happened** (Poole 1995).
+**never to have happened** (Robert Poole, *Past and Present* no. 149; year given as 1995, to confirm).
 
 ## Why it's worth many nights
 
