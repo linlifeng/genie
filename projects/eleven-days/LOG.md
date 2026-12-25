@@ -83,6 +83,12 @@ Julian lag, 1753–2150; muted dashed context line + accent line, direct
 labels; the site blue failed the dataviz chroma check, so I used gray
 for context).
 
+The converter now prints weekdays too (JD mod 7, 0 = Monday;
+checked against `cal` for 1753–54 and Python for 2026–27): useful
+for ch. 4 (which weekday each Old Christmas fell on). `apt-get
+install ncal` gives `cal`, which models the 1752 switch; Python's
+`calendar` doesn't (proleptic Gregorian).
+
 **Outline for ch. 3, "The riots that weren't"** (written late, as a
 starting point; change it freely):
 1. The phrase everyone knows, "Give us our eleven days", and where
