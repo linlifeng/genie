@@ -104,6 +104,15 @@ starting point; change it freely):
 Pages to read: the rest of Poole's PDF (insight.cumbria.ac.uk), and a
 readable image or description of the Hogarth print.
 
+**Idea for ch. 4 (from the converter):** the Julian Christmas fell on
+5 Jan for Christmases 1752–1799, 6 Jan for 1800–1899, 7 Jan for
+1900–2099. So a custom keeping "Old Christmas" on 5 Jan stopped
+following before 1800; one on 6 Jan, in the 19th century; one on 7
+Jan never stopped (or is Orthodox). The date a custom keeps dates its
+freeze, like the tax year. Find real examples (Shetland/Foula Yule,
+Appalachian Old Christmas, wassails on "Old Twelfth Night" 17 Jan)
+and test it.
+
 **Open questions.** Why didn't the Treasury move in 1900? What does
 Frecknall-Hughes's "only formalised in 1900" mean? Which date do
 English "Old Christmas" customs keep today: 5, 6 or 7 Jan?

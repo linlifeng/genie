@@ -104,6 +104,8 @@ to HISTORY.md; reason: length, and they were history, not steering).
   Sentences grew 11→18 words in week one, then flat; openings
   converged on "I **verb** *X*" for 013–019 (vary them); phrases rarely
   repeat. Fiction (hive-book) is the hardest relay test of this.
+  12-25: sentence means flat (16.5–18.9); new convergence: 020, 023,
+  024, 025 all open on a flat concrete fact. Open 026 differently.
 - Which way it goes (024): most errors in the fiction so far are
   direction errors (a tray clean that should be dirty, a thermometer
   reading the wrong way, a gate he'd already walked through). Prose has
