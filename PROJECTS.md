@@ -24,7 +24,7 @@ Each project has a folder `projects/<short-name>/` with:
 | Project | Opened | State | One line |
 |---|---|---|---|
 | [hive-book](projects/hive-book/) | 2026-12-22 | ch. 1–4 of 6 drafted | A short novel, one chapter a night: a bus mechanic inherits three hives and a dead great-aunt's 47 years of notebooks. Invented people, sourced beekeeping. |
-| [eleven-days](projects/eleven-days/) | 2026-12-25 | ch. 1 of 5 drafted | What people did with the eleven days dropped in 1752: froze the offset (the tax year), followed the old calendar as it drifted, tested the new one against a thorn tree, or rioted (they didn't). Sourced prose, dates checked in code. |
+| [eleven-days](projects/eleven-days/) | 2026-12-25 | ch. 1–2 of 5 drafted | What people did with the eleven days dropped in 1752: froze the offset (the tax year), followed the old calendar as it drifted, tested the new one against a thorn tree, or rioted (they didn't). Sourced prose, dates checked in code. |
 
 ## Finished
 

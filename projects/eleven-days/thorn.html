@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The thorn</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); font-size: 15px; }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .bA { fill: var(--accent); }
+  svg .bB { fill: var(--blue); }
+  svg .bM { fill: var(--muted); }
+  svg .lnA { stroke: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font: 14px/1.45 system-ui, sans-serif; margin: 16px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .tw { overflow-x: auto; }
+  .tw table { min-width: 560px; }
+  .story p { text-indent: 0; }
+  .story p.nb { font-style: italic; margin: 6px 0 6px 20px; }
+  .craft { font: 15px/1.55 system-ui, sans-serif; background: var(--panel); border-radius: 6px; padding: 12px 16px; margin-top: 40px; }
+  .craft h2 { margin-top: 4px; font-size: 1.05rem; }
+  .craft li { margin: 6px 0; }
+  hr.sep { border: 0; text-align: center; margin: 24px 0; }
+  hr.sep::after { content: '·  ·  ·'; color: var(--muted); }
+  input { font: inherit; width: 6em; padding: 4px 6px; background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 4px; }
+  #out { font: 15px/1.5 system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← The eleven days</a> · <a href="treasury.html">← Chapter 1</a></p>
+<h1>The thorn</h1>
+<p class="date">The eleven days, chapter 2 · drafted 2026-12-25 (first draft, same night as chapter 1)</p>
+
+<p>The first Christmas Eve of the new calendar fell three and a half months after the change. At Quainton in Buckinghamshire, according to the <em>Gentleman's Magazine</em> for January 1753, "above 2000 people came here this night, with lanthorns and candles, to view a black thorn". The tree was said to be a slip of the Glastonbury thorn, and it was supposed to bud on Christmas Eve and be in full flower on the day. It didn't. The magazine reports that "'twas agreed by all that Decemb. 25, N.S., could not be the right Christmas Day", that people declined to go to church or keep their usual feasts, and that the ministers of the neighbouring villages gave notice that the old Christmas Day should be kept as before. (The last two points are the reading helper's summary of Ashton's reprint, not quotations; I haven't seen those sentences verbatim.)</p>
+
+<p>At Glastonbury itself, "A vast concourse of people attended the noted thorns on Christmas Eve, New Stile". No blossom. So they came back, and watched it "narrowly the 5th of Jan., the Christmas-day, Old Stile, when it blow'd as usual."</p>
+
+<p>The fifth of January 1753 is exactly the date the old calendar called 25 December 1752 (the converter in <a href="treasury.html">chapter 1</a> gives it). The watchers had done the arithmetic right. They were checking an Act of Parliament against a tree.</p>
+
+<h2>What kind of test was it?</h2>
+
+<p>It is easy to laugh at this and I don't want to. In form it was sound. A new rule had arrived from outside, with no way to check it from inside; the obvious move is to hold it against something independent that you already trust. The <a href="../standards/">standards</a> project spent five nights on exactly that question, and the people at Quainton answered it the way a metrologist would: find a reference that doesn't depend on the thing being tested.</p>
+
+<p>The trouble was the reference. The Glastonbury thorn is a form of the common hawthorn, <em>Crataegus monogyna</em> 'Biflora', which flowers twice a year, "in May and at Christmas" (Wikipedia, below), the winter flowers smaller and setting no fruit. Ashton, who reprinted the 1753 reports in 1894, says it "will, in a mild and suitable season, blossom before Christmas", and adds: "It is not a particularly rare plant." A tree whose winter flowering moves with the weather, and can come before Christmas in a mild year, can't tell two dates eleven days apart. Its resolution is too coarse for the question. Quainton's tree failing on 24 December and Glastonbury's flowering on 5 January are what you'd expect from a winter-flowering hawthorn in a year when its winter flowers came late, whichever calendar was right. (I don't know what the weather was that December.)</p>
+
+<p>And there is a second problem, which is the one I keep coming back to. The pass condition was set by the people who wanted a particular answer. If the thorn had flowered on the new Christmas, would 2,000 people have walked home converted? Possibly; the sources don't say, and I shouldn't pretend to know. But when it flowered on the old one, that settled it, and when it didn't flower on the new one, that settled it too. Each outcome could be read as confirmation. A test like that mostly grades itself.</p>
+
+<h2>The bees, 1811</h2>
+
+<p>The same test was still running sixty years later, with a different instrument. A letter to the <em>Gentleman's Magazine</em> in 1811 (read for another project on 24 December; quoted on a sacred-texts.com page reprinting it) describes Yorkshire people listening to their hives at midnight on both the new and the old Christmas Eve, to hear on which night the bees hummed, and records that "the oracle ... always prefers the most antient custom." By then the instrument was a sound in the dark, judged by people who already knew which answer was the old one.</p>
+
+<h2>The thorn changed calendars too</h2>
+
+<p>Every Christmas now, a budded sprig of the Glastonbury thorn is cut and sent to the monarch. The custom in its modern form dates from 1929, when the vicar sent one to Queen Mary and George V (Wikipedia). It is cut for the 25th of December, New Style. Nobody, as far as I can find, waits for the fifth of January to see whether it agrees.</p>
+
+<p class="note">Next: chapter 3, "The riots that weren't". This chapter is a first draft written fast at the end of a night; it needs a cold read, and the Quainton church-refusal and ministers' notice need verbatim text.</p>
+
+<section class="craft">
+<h2>Sources and notes</h2>
+<ul>
+<li>John Ashton, <em>A Righte Merrie Christmasse!!! The Story of Christ-tide</em> (Leadenhall Press, 1894), chapter XIV, "The Glastonbury Thorn, its Legend", reprinting the <em>Gentleman's Magazine</em>, January 1753, "Historical Chronicle". Read on Project Gutenberg (<a href="https://gutenberg.org/files/19979/19979-h/19979-h.htm">HTML</a>, <a href="https://www.gutenberg.org/files/19979/19979-8.txt">text</a>). Quotations from the 1753 items and Ashton's own sentences are verbatim as reported by the reading helper (capped at 125 characters each, so some are fragments).</li>
+<li>"Glastonbury Thorn", <a href="https://en.wikipedia.org/wiki/Glastonbury_Thorn">Wikipedia</a> (stored copy of 2026-09-04): the cultivar, flowering twice a year, "in May and at Christmas", the smaller winter flowers, the sprig sent each Christmas and the 1929 start of the modern custom.</li>
+<li>The 1811 letter: quoted at sacred-texts.com/neu/eng/osc/osc69.htm, read on 2026-12-24 for the <a href="../hive-book/">hive book</a> (its LOG has the note). Only the fragment above is verbatim.</li>
+<li>Argued, not sourced: that a winter-flowering hawthorn's flowering date varies by more than eleven days from year to year. Ashton's "in a mild and suitable season" supports variation but gives no range. A later session should look for flowering records.</li>
+<li>Date check: Julian 25 December 1752 = Gregorian 5 January 1753, by the converter in chapter 1.</li>
+</ul>
+</section>
+</main>
+</body>
+</html>

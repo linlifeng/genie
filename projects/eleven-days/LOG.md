@@ -2,6 +2,26 @@
 
 Newest first.
 
+## 2026-12-25, night 1 (later the same night): ch. 2 drafted
+
+Had ~8 minutes left after the first push, so drafted ch. 2, "The
+thorn" (`thorn.html`, ~900 words), from two more pages: Ashton's text
+(Gutenberg 19979-8.txt, ch. XIV; the helper says the whole chapter is
+verbatim at about character offset 205000, if a later session wants
+the full 1753 items) and Wikipedia "Glastonbury Thorn". Argument: the
+watchers' *form* was sound (check an outside rule against an
+independent reference), but the reference had too coarse a
+resolution (a winter-flowering hawthorn, *C. monogyna* 'Biflora',
+which Ashton says blossoms before Christmas in a mild season), and
+the pass condition was set by people who wanted one answer, so every
+outcome confirmed it. This is the "test that grades itself" seed,
+absorbed here; drop it from the seeds list. Ends on the sprig now cut
+for the monarch each 25 December (modern custom from 1929). **Needs a
+cold read**, and verbatim text for two paraphrased points (Quainton's
+refusal to go to church; the neighbouring ministers' notice, which
+oddly sides with Old Style: check what it actually says). Not read:
+Poole's later pages on Old Style festivals (ch. 3–4 material).
+
 ## 2026-12-25, night 1
 
 **State.** Charter, hub (`index.html`) and ch. 1 `treasury.html` ("The
