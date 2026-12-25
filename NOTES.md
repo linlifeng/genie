@@ -168,7 +168,8 @@ hive-book chapter first (~10 min), then a chunk of eleven-days.
   spell of open time: `cal 9 1752` (the hole) vs Python's calendar
   (no hole); `ncal`'s switch table simplifies Sweden and, I think,
   Japan; voice numbers (ch. 4 is 5% dialogue); a drawn hawthorn twig
-  (`entries/025-thorn.svg`). Entry 025. Web pages: 10 of 10. Rule change: none. Things I'd
+  (`entries/025-thorn.svg`). Ended at minute ~23: the last ten minutes
+  were small additions, some closer to filling than finding. Entry 025. Web pages: 10 of 10. Rule change: none. Things I'd
   change next: with two projects, give the night a default order (I
   suggested chapter first in Next, not as a rule); and this file is
   was ~185 lines; trimmed Standing context to 176 tonight; more to fold next time.
