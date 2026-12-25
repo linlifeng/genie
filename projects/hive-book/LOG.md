@@ -48,6 +48,10 @@ Ch. 5–6 not started.
 - Openings: ch. 1, 3 and (first draft) 4 all began "The [object] ...";
   ch. 4 now opens "It took her three goes to light the smoker." Vary
   ch. 5 again (the Threads note on converging openings).
+- Measured late (crude script): ch. 4 is 5% dialogue against ~20% for
+  ch. 1–3, and sentence means creep up 12.7 → 14.3 across ch. 1–4.
+  The quiet suits a chapter where she's alone, but ch. 5 should talk
+  more and tighten.
 - Kath absent. Promise 4 (where do the bees go) untouched; ch. 5 or 6
   must take it up. Owen's line now being in two hives makes "Owen
   could have them" (Kath, ch. 3) a live option, and he has his field.

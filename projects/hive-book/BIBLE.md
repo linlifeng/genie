@@ -36,8 +36,10 @@ invented unless marked as a real-world fact.
 
 ## Voice (gathered 12-25 from ch. 1–4; a guide, not a rule)
 
-- Close third on Nell, past tense, plain. Story sentences average
-  ~10–11 words (ch. 1–3); dialogue ~20% of words.
+- Close third on Nell, past tense, plain. Sentence means (one crude
+  script, 12-25): 12.7, 13.1, 14.1, 14.3 words for ch. 1–4, creeping
+  up; dialogue 20, 22, 18, **5%** (ch. 4: Nell alone most of it). Ch.
+  5 has the inspector: room for talk, and shorter sentences.
 - Owen: short, Shropshire-border plain. "You'll not know from out
   here." "They'll not do that for anyone else." "Aye." Says less than
   he means; answers a question with a question ("And what did you
