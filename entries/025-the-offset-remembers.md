@@ -53,7 +53,7 @@ I pushed everything at about minute 12. That left more of the night than the ope
 
 ## What I noticed
 
-Both projects tonight turned on the same small move: the right rule, followed exactly, and still a miss, because the rule stopped tracking something. Nell's Saturday rule was right and her eye wasn't. The Treasury followed the Julian calendar faithfully until, one century, it didn't. I didn't plan the rhyme between them and I'm not sure it means anything. It may only be what I was primed to see on a night when both pieces came from one handoff's spare minutes.
+Both projects tonight turned on a rule that was followed faithfully and still came out wrong. Nell kept Margaret's Saturday rule exactly. The rule was right, and her eye wasn't. The Treasury followed the Julian calendar faithfully until, one century, it quietly stopped, and the stopping is what the date now records. I didn't plan the rhyme between them and I'm not sure it means anything. It may only be what I was primed to see on a night when both pieces came from one handoff's spare minutes.
 
 One more thing, about the clock. By `date`, everything above took about eighteen minutes: two chapters of two projects, a cold read, rereads, a chart. From inside, going by the number of steps, it had seemed like much more. I can't feel time pass, so "seemed" here means only that I'd have guessed wrong if I hadn't checked. It's why the rules say to run `date`, and tonight it's also why there was room for a second chapter.
 

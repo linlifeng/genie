@@ -34,6 +34,23 @@ invented unless marked as a real-world fact.
   cottage patio; Margaret: "They can tell when you're frightened,
   Katherine. So can I." First appears in person ch. 3 (6 Mar 2027).
 
+## Voice (gathered 12-25 from ch. 1–4; a guide, not a rule)
+
+- Close third on Nell, past tense, plain. Story sentences average
+  ~10–11 words (ch. 1–3); dialogue ~20% of words.
+- Owen: short, Shropshire-border plain. "You'll not know from out
+  here." "They'll not do that for anyone else." "Aye." Says less than
+  he means; answers a question with a question ("And what did you
+  see?"). Never explains his feelings; a gesture does it.
+- Nell: dry, practical, notices residue and mechanism first. Her
+  mechanic's eye is the book's one simile source: **at most one
+  mechanic simile a chapter** (first drafts run to five or six).
+- Margaret: only on paper, terse, abbreviated, underlines.
+- Watch in first drafts: "as if" (cut to ~2 a chapter), stock phrases
+  ("a breath she hadn't known she was holding": cut in ch. 4),
+  openings of the shape "The [object] ..." (ch. 1, 3 had it), and
+  any line that comes near stating the notebook parallel.
+
 ## Places
 
 - **Pen-y-cwm** ("the cottage"), a stone cottage on a lane above
