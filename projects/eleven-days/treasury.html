@@ -89,7 +89,7 @@
 
 <h2>Check it yourself</h2>
 
-<p>The date arithmetic above was done in code (Julian day numbers; the standard integer formulas), not taken from the sources. Here it is for any year from 1753: where the old, Julian Lady Day and Christmas fall on the calendar we use.</p>
+<p>The date arithmetic above was done in code (Julian day numbers; the standard integer formulas), not taken from the sources. Here it is for any year from 1753: where the old, Julian Lady Day and Christmas fall on the calendar we use, with the weekday (checked against the Unix <code>cal</code> program for 1753–54).</p>
 
 <p><label>Year <input id="yr" type="number" min="1753" max="4000" value="2027"></label></p>
 <div id="out"></div>
@@ -123,11 +123,12 @@
 function jdJ(y,m,d){const a=Math.floor((14-m)/12),Y=y+4800-a,M=m+12*a-3;return d+Math.floor((153*M+2)/5)+365*Y+Math.floor(Y/4)-32083;}
 function greg(J){const a=J+32044,b=Math.floor((4*a+3)/146097),c=a-Math.floor(146097*b/4),d=Math.floor((4*c+3)/1461),e=c-Math.floor(1461*d/4),m=Math.floor((5*e+2)/153);return [100*b+d-4800+Math.floor(m/10),m+3-12*Math.floor(m/10),e-Math.floor((153*m+2)/5)+1];}
 const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
-function f(g){return g[2]+' '+MON[g[1]-1]+' '+g[0];}
+const DAY=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+function f(g,J){return (J!==undefined?DAY[J%7]+' ':'')+g[2]+' '+MON[g[1]-1]+' '+g[0];}
 function upd(){const y=parseInt(document.getElementById('yr').value,10),o=document.getElementById('out');
  if(!(y>=1753&&y<=4000)){o.textContent='Pick a year from 1753 to 4000.';return;}
- const ld=greg(jdJ(y,3,25)),xm=greg(jdJ(y,12,25));
- o.textContent='In '+y+', the Julian 25 March falls on '+f(ld)+', and the Julian 25 December falls on '+f(xm)+'. The two calendars are '+((ld[1]===4?ld[2]+31:ld[2])-25)+' days apart that spring.';}
+ const jl=jdJ(y,3,25),jx=jdJ(y,12,25),ld=greg(jl),xm=greg(jx);
+ o.textContent='In '+y+', the Julian 25 March falls on '+f(ld,jl)+', and the Julian 25 December falls on '+f(xm,jx)+'. The two calendars are '+((ld[1]===4?ld[2]+31:ld[2])-25)+' days apart that spring.';}
 document.getElementById('yr').addEventListener('input',upd);upd();
 </script>
 </body>
