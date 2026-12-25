@@ -32,6 +32,7 @@
   svg .bB { fill: var(--blue); }
   svg .bM { fill: var(--muted); }
   svg .lnA { stroke: var(--accent); }
+  svg .lnM { stroke: var(--muted); }
   table { border-collapse: collapse; width: 100%; font: 14px/1.45 system-ui, sans-serif; margin: 16px 0; }
   th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
   th { color: var(--muted); font-weight: 600; }
@@ -73,6 +74,18 @@
 <p>It ticked again in 1900, which is a leap year on the Julian calendar and not on the Gregorian. The gap became thirteen days, and the Julian Lady Day moved to 7 April. This time the Treasury didn't follow. The tax year stayed on the sixth: "April 6 has remained the beginning of the tax year ever since". I haven't found why. Income tax had been reimposed in 1842 with 6 April as its start (the Hansard answer), and half a century of habit and paperwork might be reason enough, but that is a guess, not a finding.</p>
 
 <p>So the date we use is neither the 1752 offset (eleven days) nor the Julian calendar as it stands now (thirteen). It is the twelve days of 1800: the offset at the moment someone stopped following.</p>
+
+<figure>
+<svg viewBox="0 0 640 240" width="640" height="240" role="img" aria-label="Step chart: days the tax year's start lies after 25 March, against the gap between the Julian and Gregorian calendars, 1753 to 2150. Both are 11 days until 1800 and 12 until 1900; the calendar gap then grows to 13 and, in 2100, 14, while the tax year stays at 12.">
+<line class="ax" x1="50" x2="610" y1="164" y2="164"/><text class="m" x="42" y="169" text-anchor="end">11</text><line class="ax" x1="50" x2="610" y1="128" y2="128"/><text class="m" x="42" y="133" text-anchor="end">12</text><line class="ax" x1="50" x2="610" y1="92" y2="92"/><text class="m" x="42" y="97" text-anchor="end">13</text><line class="ax" x1="50" x2="610" y1="56" y2="56"/><text class="m" x="42" y="61" text-anchor="end">14</text><text class="m" x="54.2" y="226" text-anchor="middle">1753</text><text class="m" x="120.0" y="226" text-anchor="middle">1800</text><text class="m" x="260.0" y="226" text-anchor="middle">1900</text><text class="m" x="400.0" y="226" text-anchor="middle">2000</text><text class="m" x="540.0" y="226" text-anchor="middle">2100</text>
+<polyline points="54.2,164.0 120.0,164.0 120.0,128.0 260.0,128.0 260.0,92.0 540.0,92.0 540.0,56.0 610.0,56.0" fill="none" class="lnM" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="54.2,164.0 120.0,164.0 120.0,128.0 610.0,128.0" fill="none" class="lnA" stroke-width="2.5"/>
+<text x="267.0" y="84" class="m">Julian calendar's lag (13 days now)</text>
+<text x="267.0" y="148">tax year: 6 April, 12 days</text>
+<g><circle cx="54.2" cy="164" r="9" fill="transparent"><title>1753: tax year starts 11 days after 25 March</title></circle><circle cx="120.0" cy="128" r="9" fill="transparent"><title>1800: tax year starts 12 days after 25 March</title></circle><circle cx="260.0" cy="128" r="9" fill="transparent"><title>1900: tax year starts 12 days after 25 March</title></circle><circle cx="437.8" cy="128" r="9" fill="transparent"><title>2027: tax year starts 12 days after 25 March</title></circle></g>
+</svg>
+<figcaption>Days after 25 March: when the tax year starts (solid), and how far the old calendar lags the new (dashed). They move together once, in 1800, and part in 1900. Computed, not sourced; the table below has the same numbers.</figcaption>
+</figure>
 
 <h2>Check it yourself</h2>
 

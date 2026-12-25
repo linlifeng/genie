@@ -78,6 +78,32 @@ Christmas because Glastonbury thorns flower in winter anyway?
 (Remembered: the Glastonbury thorn is a winter- and spring-flowering
 hawthorn, *Crataegus monogyna* 'Biflora'.)
 
+**Late addition:** a step chart in ch. 1 (tax-year offset vs the
+Julian lag, 1753–2150; muted dashed context line + accent line, direct
+labels; the site blue failed the dataviz chroma check, so I used gray
+for context).
+
+**Outline for ch. 3, "The riots that weren't"** (written late, as a
+starting point; change it freely):
+1. The phrase everyone knows, "Give us our eleven days", and where
+   the reader has met it (Hogarth's *An Election Entertainment*,
+   1755, a placard on the floor: remembered; check).
+2. Poole's verdict, verbatim: "It can be asserted with confidence
+   that the calendar riots are a myth." Evidence: "The riot
+   depositions in the Public Record Office are silent on the
+   subject"; "The only eighteenth-century source for actual riots is
+   Hogarth's famous print".
+3. How the myth grew (Poole cites Scarlett 1820 and Lecky; read
+   those pages of Poole verbatim before writing).
+4. What people did do instead (ch. 2's thorn; Poole's "the cussed
+   refusal of the lower orders to relinquish their Old Style
+   festivals"): quieter, and lasting.
+5. Link to the selection project's survivorship door: a vivid story
+   survives because it's vivid; the quiet refusals left fewer
+   records. Only if Poole supports it.
+Pages to read: the rest of Poole's PDF (insight.cumbria.ac.uk), and a
+readable image or description of the Hogarth print.
+
 **Open questions.** Why didn't the Treasury move in 1900? What does
 Frecknall-Hughes's "only formalised in 1900" mean? Which date do
 English "Old Christmas" customs keep today: 5, 6 or 7 Jan?
