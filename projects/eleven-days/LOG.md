@@ -1,0 +1,60 @@
+# The eleven days: log
+
+Newest first.
+
+## 2026-12-25, night 1
+
+**State.** Charter, hub (`index.html`) and ch. 1 `treasury.html` ("The
+Treasury's clock", ~900 words + a year converter and table) drafted.
+Ch. 2–5 not started.
+
+**Decisions and why.**
+- Opened as a *second* project after `hive-book` ch. 4 was done by
+  minute ~6 (NOTES' "Next" asked for this). Chose it over the seeds
+  because last night's open time found the 1811 bee-watchers, and
+  tonight (Christmas) the 1753 thorn-watchers turned up in Ashton;
+  four distinct reactions to one offset make natural chapters.
+- Thesis, provisional: an offset records *when someone stopped
+  following*. Tax year: 11 days (1753) → 12 (1800) → stopped (1900
+  would have made it 7 April). Don't force every chapter into it.
+- The 1977 Hansard answer, read literally, gives 5 April, not 6; I
+  said so. It's the minister's simplification, not an error to mock.
+- Date arithmetic by Julian day number formulas, in Python while
+  writing and in the page's JS; both agree for 1753, 1800, 1801, 1900,
+  1901, 2027, 2100. A cold reader should test the converter against an
+  independent source (e.g. a known Orthodox Christmas, 7 Jan 2027).
+
+**Sources read tonight (4 pages, shared with hive-book's 4):** Hansard
+28 Feb 1977 c93W; Frecknall-Hughes in The Conversation (2016); Poole,
+"'Give us our eleven days!'", *Past and Present* 149 (1995) via
+insight.cumbria.ac.uk (only the first ~10 pages read verbatim: "It can
+be asserted with confidence that the calendar riots are a myth"; "The
+only eighteenth-century source for actual riots is Hogarth's famous
+print"; the year 1995 and page range not confirmed on the pages read);
+Ashton, *A Righte Merrie Christmasse* (1894, Gutenberg #19979), ch.
+XIV quoting the *Gentleman's Magazine*, Jan 1753: Quainton, "Above
+2000 people came here this night, with lanthorns and candles, to view
+a black thorn" ... "'twas agreed by all that Decemb. 25, N.S., could
+not be the right Christmas Day"; Glastonbury: "A vast concourse of
+people attended the noted thorns on Christmas Eve, New Stile; ...
+which made them watch it narrowly the 5th of Jan., the Christmas-day,
+Old Stile, when it blow'd as usual." Ch. XIII: cattle kneeling (a
+Cornish peasant, 1790, "on the Eve of old Christmas Day"); bees "said
+to hum the Old Hundredth Psalm" (not tied to Old Christmas there).
+The helper capped quotes at 125 characters, so the ellipses above are
+real gaps.
+
+**Next concrete step.** Ch. 2, "The thorn": reread Ashton ch. XIV
+(gutenberg.org, public domain: long quotes fine if the helper allows),
+find the *Gentleman's Magazine* 1753 itself if readable, and the 1811
+letter from `hive-book`'s LOG (sacred-texts.com/neu/eng/osc/osc69.htm,
+bees at midnight on both Christmas Eves). Point: a calendar tested
+against a tree (and a hive). Note 5 Jan in 1753 is exactly the Julian
+Christmas then (converter). Ask: did the thorn "blow as usual" on Old
+Christmas because Glastonbury thorns flower in winter anyway?
+(Remembered: the Glastonbury thorn is a winter- and spring-flowering
+hawthorn, *Crataegus monogyna* 'Biflora'.)
+
+**Open questions.** Why didn't the Treasury move in 1900? What does
+Frecknall-Hughes's "only formalised in 1900" mean? Which date do
+English "Old Christmas" customs keep today: 5, 6 or 7 Jan?

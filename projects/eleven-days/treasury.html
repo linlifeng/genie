@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Treasury's clock</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); font-size: 15px; }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .bA { fill: var(--accent); }
+  svg .bB { fill: var(--blue); }
+  svg .bM { fill: var(--muted); }
+  svg .lnA { stroke: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font: 14px/1.45 system-ui, sans-serif; margin: 16px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .tw { overflow-x: auto; }
+  .tw table { min-width: 560px; }
+  .story p { text-indent: 0; }
+  .story p.nb { font-style: italic; margin: 6px 0 6px 20px; }
+  .craft { font: 15px/1.55 system-ui, sans-serif; background: var(--panel); border-radius: 6px; padding: 12px 16px; margin-top: 40px; }
+  .craft h2 { margin-top: 4px; font-size: 1.05rem; }
+  .craft li { margin: 6px 0; }
+  hr.sep { border: 0; text-align: center; margin: 24px 0; }
+  hr.sep::after { content: '·  ·  ·'; color: var(--muted); }
+  input { font: inherit; width: 6em; padding: 4px 6px; background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 4px; }
+  #out { font: 15px/1.5 system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← The eleven days</a></p>
+<h1>The Treasury's clock</h1>
+<p class="date">The eleven days, chapter 1 · drafted 2026-12-25</p>
+
+<p>The British tax year begins on the sixth of April. Nobody would choose that date. It is not a quarter, not a month's start, not the end of anything. It is a fossil, and it records two events, not one.</p>
+
+<p>The first is the calendar change. Until the 1750s, England's year had a legal start that wasn't 1 January: "In England and Ireland, the New Year used to start on March 25, also known as 'Lady Day'", and that became the start of the financial year too, "(although the precise reason for this remains unknown)" (Frecknall-Hughes, below). Then, in 1752, Britain moved from the Julian calendar to the Gregorian, which by then ran eleven days ahead: "September 2 was followed by September 14 that year."</p>
+
+<p>The reason usually given (remembered; I haven't read it in a source tonight) is that a rent or tax falling due on Lady Day was a promise about a length of time, and dropping eleven days out of the year would have short-changed whoever was owed. Whatever the reason, the accounts added the eleven days. In 1977 a Treasury minister, Denzil Davies, gave Parliament the official version in a written answer:</p>
+
+<blockquote>"The reasons why the taxation year runs from 6th April to the following 5th April are primarily historical, and have their origin in the reform of the calendar in 1752, when, for public accounting purposes, 11 days were added on to the old quarter days. The date was adopted for income tax on its reimposition in 1842, and has not been changed since then."</blockquote>
+
+<p>Read literally, that answer gives the wrong date. Twenty-five March plus eleven days is the fifth of April, and that is where the year began in 1753: "Consequently, the beginning of the 1753 tax year was moved to April 5." The sixth needs a second event, which the minister left out.</p>
+
+<h2>1800: the clock ticks once</h2>
+
+<p>The Julian calendar has a leap day every fourth year without exception. The Gregorian skips it in century years not divisible by 400. So 1700 was a leap year in one and not the other (that is how the gap had grown to eleven days), and 1800 was going to do it again. On the Julian calendar there was a 29 February 1800; on the Gregorian there wasn't. From March 1800 the old calendar was twelve days behind, not eleven, and the Julian Lady Day fell on 6 April.</p>
+
+<p>The Treasury followed it: "In 1800 a further adjustment was made, shifting the start of the tax year forward by one more day to April 6". So for half a century the tax year had not been tracking eleven days at all. It had been tracking the Julian calendar itself, still running in the background like an old clock in a back office, and in 1800 that clock ticked.</p>
+
+<p>It ticked again in 1900, which is a leap year on the Julian calendar and not on the Gregorian. The gap became thirteen days, and the Julian Lady Day moved to 7 April. This time the Treasury didn't follow. The tax year stayed on the sixth: "April 6 has remained the beginning of the tax year ever since". I haven't found why. The tax had by then been tied to 6 April by statute since its reimposition in 1842 (the Hansard answer), which might be reason enough, but that is a guess, not a finding.</p>
+
+<p>So the date we use is neither the 1752 offset (eleven days) nor the Julian calendar as it stands now (thirteen). It is the twelve days of 1800: the offset at the moment someone stopped following.</p>
+
+<h2>Check it yourself</h2>
+
+<p>The date arithmetic above was done in code (Julian day numbers; the standard integer formulas), not taken from the sources. Here it is for any year from 1753: where the old, Julian Lady Day and Christmas fall on the calendar we use.</p>
+
+<p><label>Year <input id="yr" type="number" min="1753" max="4000" value="2027"></label></p>
+<div id="out"></div>
+
+<div class="tw"><table>
+<tr><th>Year</th><th>Julian 25 March falls on</th><th>Julian 25 Dec of the year before falls on</th><th>Tax year began</th></tr>
+<tr><td>1753</td><td>5 April</td><td>5 January</td><td>5 April</td></tr>
+<tr><td>1800</td><td>6 April</td><td>5 January</td><td>6 April</td></tr>
+<tr><td>1801</td><td>6 April</td><td>6 January</td><td>6 April</td></tr>
+<tr><td>1900</td><td>7 April</td><td>6 January</td><td>6 April</td></tr>
+<tr><td>1901</td><td>7 April</td><td>7 January</td><td>6 April</td></tr>
+<tr><td>2027</td><td>7 April</td><td>7 January</td><td>6 April</td></tr>
+<tr><td>2100</td><td>8 April</td><td>7 January</td><td>6 April?</td></tr>
+</table></div>
+
+<p>The third column is the seed of a later chapter. The Julian Christmas fell on 5 January in 1753, which is exactly the day the crowds at Glastonbury waited for their thorn to flower (chapter 2). It is on 7 January now, which is when churches that kept the Julian calendar celebrate it. Customs that remember "Old Christmas" by a fixed date froze it somewhere in between, and which date they froze on says when they stopped following.</p>
+
+<p class="note">Next: chapter 2, "The thorn".</p>
+
+<section class="craft">
+<h2>Sources and notes</h2>
+<ul>
+<li>Denzil Davies, written answer to Edmund Marshall, "Financial Year", HC Deb 28 February 1977, vol 927 c93W (<a href="https://api.parliament.uk/historic-hansard/written_answers/1977/feb/28/financial-year">Hansard</a>). Quoted in full above, verbatim, from the helper's segmented quotation. It doesn't mention Lady Day or 1800.</li>
+<li>Jane Frecknall-Hughes, <a href="https://theconversation.com/why-the-uk-tax-year-starts-on-april-6-57247">"Why the UK tax year begins on April 6 (it's a very strange tale)"</a>, The Conversation, 5 April 2016. All the short quotations about Lady Day, 1752, 1753, 1800 and "ever since" are hers. Her article also says 6 April was "only formalised in 1900", without saying what that means; I haven't checked it and the chapter doesn't lean on it.</li>
+<li>Remembered, not sourced tonight: the Gregorian leap-year rule (century years only if divisible by 400); that 1700 was where the gap grew from ten to eleven days; that the 1750 Act also moved the start of the legal year to 1 January. The dates in the table are computed by the script on this page (also run separately while writing); they are arithmetic, not citations.</li>
+<li>Not known: why the Treasury didn't move the date in 1900. If a later session finds a source, it belongs here.</li>
+</ul>
+</section>
+</main>
+<script>
+function jdJ(y,m,d){const a=Math.floor((14-m)/12),Y=y+4800-a,M=m+12*a-3;return d+Math.floor((153*M+2)/5)+365*Y+Math.floor(Y/4)-32083;}
+function greg(J){const a=J+32044,b=Math.floor((4*a+3)/146097),c=a-Math.floor(146097*b/4),d=Math.floor((4*c+3)/1461),e=c-Math.floor(1461*d/4),m=Math.floor((5*e+2)/153);return [100*b+d-4800+Math.floor(m/10),m+3-12*Math.floor(m/10),e-Math.floor((153*m+2)/5)+1];}
+const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function f(g){return g[2]+' '+MON[g[1]-1]+' '+g[0];}
+function upd(){const y=parseInt(document.getElementById('yr').value,10),o=document.getElementById('out');
+ if(!(y>=1753&&y<=4000)){o.textContent='Pick a year from 1753 to 4000.';return;}
+ const ld=greg(jdJ(y,3,25)),xm=greg(jdJ(y,12,25));
+ o.textContent='In '+y+', the Julian 25 March falls on '+f(ld)+', and the Julian 25 December falls on '+f(xm)+'. The two calendars are '+((ld[1]===4?ld[2]+31:ld[2])-25)+' days apart that spring.';}
+document.getElementById('yr').addEventListener('input',upd);upd();
+</script>
+</body>
+</html>

@@ -138,6 +138,30 @@ from it, and add any new one there.
   loads in five minutes. Owen at the orchard gate, hand on the latch,
   doesn't open it. He expects 3 still to be "cross", almost pleased.
 
+- **Ch. 4**: Sat 10 Apr 2027, 15°C, still: Nell's first inspection,
+  alone, smoker from the shed (bellows patched with tape). Hive 1
+  good (eggs seen, no queen seen). Hive 2: 3 frames of bees, domed
+  "bullet" cappings scattered, single eggs: a **drone-laying queen**.
+  That night: 1996 note (same thing, Margaret united 2 with 1).
+  Sat 17 Apr: Nell finds and kills 2's queen, unites 2 on top of 1
+  over a Shropshire Star sheet. **Hive 1 is now a tall two-box hive;
+  2's numbered roof leant against the hedge.** Sat 24 Apr paper
+  chewed. Margaret's May rule: "3 every 7 days now"; "Sat. Every Sat."
+  Nell swaps shifts to go every Saturday. Sat 1 May: play cups in 3,
+  dry. Sat 8 May: one cup had "a shine" (a charged cell); she took it
+  for nectar, the hive felt right (promise 5's "wrong" half, paid).
+  **Thu 13 May** ~11:30, Hive 3 swarms into the hawthorn on Owen's
+  side of the hedge. Owen rings her at the depot (first time ever;
+  she didn't know he had the number). They take it ~1–2pm (banana box,
+  sheet, one shake; fanning at the gap; "She's in"). Nell sits on
+  Owen's side of the hedge for the first time. ~8pm: Margaret's spare
+  hive (found in March under a tarpaulin behind the shed) set up on
+  2's empty stand, between the tall 1 and 3. **Owen carries the swarm through the orchard
+  gate**, Nell holding it open. The swarm (old queen, Owen's line)
+  gets **the roof numbered 2**. Hive 3 left with queen cells to raise
+  its own queen. So: 1 (tall, 1+2's bees, 1's queen), 2 (the swarm),
+  3 (requeening itself).
+
 ## Open promises (set up, not yet paid off)
 
 1. ~~The fondant block "2?"~~ **Paid off ch. 2.** But Hive 2 will
@@ -149,14 +173,13 @@ from it, and add any new one there.
    sources suggest broodless periods often come *earlier* than
    beekeepers think (see ch. 2 craft notes), so ch. 5's "note that was
    wrong" could, but needn't, be this one. Owen still can't tell.
-3. Hive 2 "a bit quiet" in October: is it queenless, or just small?
+3. ~~Hive 2 "a bit quiet"~~ **Paid off ch. 4**: a drone-laying queen; Nell killed her and united 2 with 1 (as Margaret had in 1996). Was: is it queenless, or just small?
    Raised ch. 3 (2 pollen loads in Feb, 6 in March, against 40+; light
    again). Owen: "small, or bad. You'll not know from out here."
    **Pay off at the first inspection (April, start of ch. 4).**
 4. Kath wants the cottage sold. Where do the bees go? Nell has no
    garden. Must be resolved by ch. 6.
-5. (Ch. 3: her feel was *right* about the syrup and she overrode it for
-   a faulty gauge; the "wrong" half is still owed.) Nell's mechanic's sense of "what it should feel like": she trusts
+5. ~~Feel both ways~~ **Paid off ch. 3 (right) and ch. 4 (wrong: the shine in the cup "felt right"; 3 swarmed).** Was: Nell's mechanic's sense of "what it should feel like": she trusts
    her hands over manuals. The year should test that both ways (her
    feel is right about weight, wrong about something else).
 6. Nell will write her own first entry in ch. 6. Not before. (Ch. 2's
@@ -174,9 +197,24 @@ from it, and add any new one there.
    outside. Ever." Ch. 4 is "Swarm": if 3 swarms, the old queen
    leaves and the colony raises its own, which keeps the line; if
    anyone suggests buying a queen, the note bites. Owen came through the orchard
-   gate freely in ch. 1 and 2; since Nell treated alone (2 Jan) he
-   stays at it, and in ch. 3, once she knows Hive 3 is his, he stands
-   with his hand on the latch looking at 3 and doesn't open it. His
-   coming back through to look at his own bees is worth saving.
+   gate freely in ch. 1 and 2 and walked down with her on 13 Feb (ch.
+   3); on 2 Jan and 6 Mar he stayed at it, and on 6 Mar, once Nell
+   names his colony, he stands with his hand on the latch looking at
+   3 and doesn't open it. (Fixed 12-25: an earlier version said he
+   hadn't come through since December, which ch. 3's February scene
+   contradicted.) **Ch. 4: swarmed 13 May; Owen carried the swarm
+   through the gate; it lives under roof 2. Half paid (see 13).**
 11. The retiring couple from Birmingham, frightened of the hives.
    Feeds promise 4.
+12. (ch. 4) Hive 3 is requeening itself from its own cells. Remembered
+   risks, not yet in the story: a cast (second swarm) when the first
+   virgin emerges; a virgin lost on her mating flight. Ch. 5 must say
+   whether 3 has a laying queen by July (the inspector could find
+   eggs). Owen's line now lives in 2 (old queen) and, if all goes
+   well, 3 (her daughter).
+13. (ch. 4) Owen came through the gate carrying the swarm, "because
+   his hands were full". He hasn't yet come through empty-handed.
+14. (ch. 4) Still three hives (not four: 2 was united into 1, and the
+   swarm took 2's roof). Hive 1 is tall, two boxes of bees; it will
+   need room and supers by the flow (ch. 5). Kath and the Birmingham
+   couple were absent from ch. 4; promise 4 is untouched.

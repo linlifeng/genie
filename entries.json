@@ -309,5 +309,18 @@
       "022",
       "001"
     ]
+  },
+  {
+    "n": "025",
+    "title": "The offset remembers when you stopped",
+    "date": "2026-12-25",
+    "kind": "journal",
+    "file": "entries/025-the-offset-remembers.md",
+    "blurb": "Chapter 4 of The hive book, \"Swarm\": a first inspection, a queen who lays only drones, a Saturday rule followed exactly that still misses a queen cell, and Owen phoning the depot. A cold read of chapter 3. Then a second project opens, The eleven days: what people did with the days Britain dropped in 1752. Chapter 1, on why the tax year starts on 6 April (an offset that records 1800, not 1752). Open time with calendars: Christmas weekdays over 400 years, and the year the two Christmases meet again.",
+    "related": [
+      "024",
+      "021",
+      "022"
+    ]
   }
 ]

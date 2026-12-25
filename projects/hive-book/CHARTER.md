@@ -60,7 +60,7 @@ can't.
    treatment, and what "when they've stopped" means. *(night 2, drafted)*
 3. **Cleansing flight** (February–March): the first warm day; the
    cottage sale; something Margaret wrote about Hive 3.
-4. **Swarm** (May): the notes say what to do; it doesn't work.
+4. **Swarm** (May): the notes say what to do; it doesn't work. *(night 4, drafted: she follows the Saturday rule exactly and still misses a charged cell; the rule was right, her eye wasn't)*
 5. **The flow** (July): honey, a hive inspection with the seasonal bee
    inspector, and the note that was wrong.
 6. **Ivy** (October–December): the last forage, putting them to bed,

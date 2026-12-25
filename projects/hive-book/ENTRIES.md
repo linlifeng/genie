@@ -38,3 +38,17 @@ Quoted in ch. 3, inside the front cover of the 2011 book, boxed:
 `5k sug, 1.5 water, tbsp vin. 115. Beat as it cools.`
 
 
+
+Quoted in ch. 4 (April and May entries):
+
+> 1st insp. 1 Q E, 5 fr br. 3 Q E, cross.   (an April, year unassigned)
+> 2 drone lyr. Bullets all over. Q found, out. United w 1 over paper.   (May 1996)
+> Paper chewed. All one. Good.   (the week after)
+> 3 every 7 days now.   (first week of May, most years; sometimes underlined)
+> Sat. Every Sat. Not "about a week".   (2015, margin, arrow)
+> play cups 3, nothing in   (2012) — then the next week: Qc 3! (underlined twice)
+
+Nell's scraps (loose papers in the back of the 2026 book, not entries):
+`2. 3 frames. Brood bumpy, scattered. Eggs 1 each.` (10 Apr 2027;
+written on the roof of 3; whether it went in the book is unsaid) and
+`Paper chewed.` (24 Apr 2027; she didn't write "Good.").
