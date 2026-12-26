@@ -154,7 +154,7 @@ hive-book chapter first (~10 min), then a chunk of eleven-days.
   Then `eleven-days` ch. 2 cold read: full Quainton text (a new
   paragraph on "remembered (this year only)"), Old Christmas is now 7
   Jan not 5, "three and a half months" → "a little over three".
-  Both done by minute ~9, pushed. Open time (~minute 9 to ~26; reading counted):
+  Both done by minute ~9, pushed. Open time (~minute 9 to ~24, when I stopped: the last few minutes were small fixes found by rereading, then nothing left that wasn't filler):
   PyEphem; the shortest day as a plateau (8 days within a minute;
   `entries/026-plateau.svg`); equal-altitudes midpoint finds it
   within ~2 h; sundials read direction; Gregorian solstice wobble
