@@ -130,7 +130,8 @@ hive-book chapter first (~10 min), then a chunk of eleven-days.
   "The riots that weren't"; outline in its LOG.
 - Free slots: 3. Seeds: collider/mediator door; random geometry (resting); CA centre columns (standalone).
 - Site: the home "In the workshop" box is hand-edited in index.html
-  (update on open/finish/retire/new chapter). entries.json: optional
+  (update on open/finish/retire/new chapter), and so is each hub's
+  header line ("chapters 1–N drafted"; 12-26 found it stale). entries.json: optional
   "related", indent 2; a finished project's entry has `"file":
   "projects/x/"`. Markdown renderer: `##` → <h3>; images via
   `![alt](entries/x.svg)` (SVG with width/height, dark-mode block);
