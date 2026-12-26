@@ -34,6 +34,13 @@ invented unless marked as a real-world fact.
   cottage patio; Margaret: "They can tell when you're frightened,
   Katherine. So can I." First appears in person ch. 3 (6 Mar 2027).
 
+- **Deb Morgan** (ch. 5), about 60, Seasonal Bee Inspector, white
+  suit tied at the waist, van parked where Margaret told people not to.
+  Brisk, kind, takes her time on hard questions; knew Margaret ("She
+  always had the kettle on") and guessed Owen once kept bees. Speech:
+  plainer English than Owen's, not his dialect ("I won't ask").
+- **Barry**, Nell's shift manager at the depot (named ch. 5).
+
 ## Voice (gathered 12-25 from ch. 1–4; a guide, not a rule)
 
 - Close third on Nell, past tense, plain. Sentence means (one crude
@@ -181,6 +188,28 @@ from it, and add any new one there.
   its own queen. So: 1 (tall, 1+2's bees, 1's queen), 2 (the swarm),
   3 (requeening itself).
 
+- **Ch. 5**: Fri 9 Jul 2027, hot; lime and bramble flowering. Deb
+  Morgan, inspector, visits (rang Tue 6 Jul; apiary registered under
+  Margaret's name, now Nell's). Owen comes through the orchard gate
+  **empty-handed** (promise 13 paid). Hive 1: two brood boxes + two
+  supers (added June, Owen's advice at the gate), mostly uncapped
+  nectar. Deb shakes every brood frame; all healthy; torch on walls
+  and floor for beetle. Hive 2 (swarm): lively, brood on six frames,
+  old queen seen. Hive 3: Nell last looked **Sat 12 Jun** (nothing;
+  wet start to June); Owen had said leave it till pollen goes in
+  steady. Deb finds eggs, larvae and sealed brood: laying ~3 weeks
+  (from ~18 Jun). Owen looks a long time, "That's them", goes and
+  sits on the bench by the shed, turns his cap round. No cast. Kath
+  texts: the Birmingham couple offered the asking price, cash, want
+  to complete **October**. Apiary record: "Here for now." Tea on the
+  bench: Owen asks Deb whether the 15th is too soon; "Depends on the
+  year ... You wouldn't go by the calendar"; "People lose two of six
+  whatever they do. Some winters." That night Nell reads "Not before"
+  as a date aimed at Owen, and finds **20 Dec 2016 — broodless,
+  checked 2**: Margaret treated one day before her own rule, after
+  checking, and still wrote "Not before" in 2026. Nell leaves the
+  2016 book on top of the dresser. She hasn't shown Owen.
+
 ## Open promises (set up, not yet paid off)
 
 1. ~~The fondant block "2?"~~ **Paid off ch. 2.** But Hive 2 will
@@ -225,15 +254,27 @@ from it, and add any new one there.
    through the gate; it lives under roof 2. Half paid (see 13).**
 11. The retiring couple from Birmingham, frightened of the hives.
    Feeds promise 4.
-12. (ch. 4) Hive 3 is requeening itself from its own cells. Remembered
+12. ~~(ch. 4) Hive 3 requeening~~ **Paid ch. 5**: laying queen found by
+   Deb on 9 Jul; no cast. Was: Hive 3 is requeening itself from its own cells. Remembered
    risks, not yet in the story: a cast (second swarm) when the first
    virgin emerges; a virgin lost on her mating flight. Ch. 5 must say
    whether 3 has a laying queen by July (the inspector could find
    eggs). Owen's line now lives in 2 (old queen) and, if all goes
    well, 3 (her daughter).
-13. (ch. 4) Owen came through the gate carrying the swarm, "because
+13. ~~Empty-handed~~ **Paid ch. 5**: Owen comes through the gate
+   empty-handed for the inspection. Was: (ch. 4) Owen came through the gate carrying the swarm, "because
    his hands were full". He hasn't yet come through empty-handed.
 14. (ch. 4) Still three hives (not four: 2 was united into 1, and the
    swarm took 2's roof). Hive 1 is tall, two boxes of bees; it will
    need room and supers by the flow (ch. 5). Kath and the Birmingham
    couple were absent from ch. 4; promise 4 is untouched.
+15. (ch. 5) The 2016 book on the dresser: Margaret broke "Not
+   before" once, after checking, and never said. Does Nell show Owen?
+   She doesn't know if it's hers to decide. Ch. 6 should answer, or
+   decide deliberately not to (it would be fine for her to choose not
+   to; it would not be fine for it to be forgotten).
+16. (ch. 5) Completion in October. The bees can't move in the flow;
+   the apiary is "here for now". Promise 4 now has a deadline inside
+   ch. 6. Owen's field (rented out) is across the hedge; Nell's
+   terrace has no room. Don't make it easy. Honey: two supers on 1,
+   uncapped on 9 Jul; Deb: "You'll want somewhere to spin it."

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The flow</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); font-size: 15px; }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .bA { fill: var(--accent); }
+  svg .bB { fill: var(--blue); }
+  svg .bM { fill: var(--muted); }
+  svg .lnA { stroke: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font: 14px/1.45 system-ui, sans-serif; margin: 16px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .tw { overflow-x: auto; }
+  .tw table { min-width: 560px; }
+  .story p { text-indent: 0; }
+  .story p.nb { font-style: italic; margin: 6px 0 6px 20px; }
+  .craft { font: 15px/1.55 system-ui, sans-serif; background: var(--panel); border-radius: 6px; padding: 12px 16px; margin-top: 40px; }
+  .craft h2 { margin-top: 4px; font-size: 1.05rem; }
+  .craft li { margin: 6px 0; }
+  hr.sep { border: 0; text-align: center; margin: 24px 0; }
+  hr.sep::after { content: '·  ·  ·'; color: var(--muted); }
+</style>
+</head>
+<body>
+<body>
+<main class="story">
+<p class="back"><a href="index.html">← The hive book</a> · <a href="swarm.html">← Chapter 4</a></p>
+<h1>The flow</h1>
+<p class="date">The hive book, chapter 5 · July · drafted 2026-12-26</p>
+
+<p>"You'll be the niece," the woman said.</p>
+
+<p>"Great-niece."</p>
+
+<p>"Great-niece. Sorry. Deb Morgan." She held up the card on her lanyard, which had a crown on it and a photograph of her looking surprised. "Bee inspector. We spoke Tuesday."</p>
+
+<p>She was about sixty, short, in a white suit already unzipped to the waist with the arms tied round her middle, and she had parked her van half on the verge at the top of the lane, where Margaret had always told people not to. In the back were plastic crates, a smoker, a blowtorch, a stack of clean gloves still in their packet, and a grey box with a clip on it.</p>
+
+<p>It was Friday the ninth of July, and hot. Nell had taken a day's holiday, which at the depot meant asking a man called Barry, who had asked her twice what for.</p>
+
+<p>The phone call had come on Tuesday evening. The apiary was on a register, Deb had said, under Margaret's name, and the inspectors went round the registered ones in turn; this one was due. Nell had asked whether she had to be there. "You don't have to," Deb had said. "I'd rather you were. And I'm sorry about Margaret. She always had the kettle on."</p>
+
+<p>Owen was at the orchard gate when they came round the side of the cottage. Fly lay in the shade of the wall with her chin on her paws.</p>
+
+<p>"Mr Pritchard," Deb said. "You've not got bees now."</p>
+
+<p>"No."</p>
+
+<p>"You coming down, then?"</p>
+
+<p>He lifted the latch and came through, and shut it behind him. Nell saw that his hands were empty. If he saw it too, he didn't let on.</p>
+
+<hr class="sep">
+
+<p>The orchard smelled different in July. In May it had been hawthorn, thick and slightly rotten. Now there was something sweeter over everything, and the air near the hives was loud with it, a steady roar that didn't rise or fall.</p>
+
+<p>"Lime's in," Deb said, lifting her face to it. "And the bramble. Smell that."</p>
+
+<p>Hive 1 came up to Nell's chest now. Two brood boxes, from the uniting in April, and on top of those two shallower boxes she had added in June, the first when Owen said at the gate that they'd want room, the second a fortnight later when the first was full of bees. The supers, Margaret's books called them. Nell lifted the top one off for Deb and nearly put it down again. Nothing that size had a right to be so heavy.</p>
+
+<p>"That's honey," Deb said. "Most of it not capped yet. Tip a frame."</p>
+
+<p>Nell eased one out and tilted it towards the light, and a few drops ran out of the open cells and fell shining onto the grass. Thin, clear, almost like water.</p>
+
+<p>"Nectar," Deb said. "They've not finished with it. Don't take it off like that or it'll ferment in the jar. When it's capped." She was already setting the supers aside on an upturned roof. "It's the brood I want."</p>
+
+<p>She went through the bottom box frame by frame, and she did something Nell had never seen and would not have dared. She lifted each frame of brood clear, held it over the open box, and gave it one sharp shake downwards. The bees fell off in a sheet. What was left was the bare comb, and Deb held it up to the sun and looked at it, close, turning it, the way the old fitters at the depot used to read a spark plug: not the whole thing, just the colour and the shape of what was on it.</p>
+
+<p>"You can't see brood through bees," she said. "Look. This is what you want. Cappings all the one colour, biscuit, see. Domed a bit. Hardly any gaps." She tipped the frame. "And the open ones. White, shiny, curled like a C. You can see the rings on them. That's healthy."</p>
+
+<p>"What would unhealthy look like?"</p>
+
+<p>"Cappings gone dark, or sunk in. Little holes in them. Grubs lying wrong, stretched out or slumped, gone a yellowy brown." She put the frame back and took out the next. "If I saw that I'd open the grey box."</p>
+
+<p>"What's in the grey box?"</p>
+
+<p>"Tests. For the foulbroods. You squash a grub in a bottle and it tells you, like a pregnancy test." She shook the next frame. "Then I'd give you a piece of paper that says nothing leaves this apiary. Not a bee, not a box, not a jar of honey. Till I say."</p>
+
+<p>Nell thought of the board at the end of the lane. <em>For Sale.</em> Nothing leaves.</p>
+
+<p>"Have you ever had to?" she said. "Here?"</p>
+
+<p>"Not here." Deb got down on one knee and shone a torch along the inside walls of the empty brood box and into the corners of the floor. "That's for something we haven't got," she said, before Nell could ask. "Beetle. I look anyway."</p>
+
+<hr class="sep">
+
+<p>The swarm in the hive with the white 2 on its roof came up dark and quick and boiling over the top bars, and two of them found the gap at Nell's wrist inside a minute.</p>
+
+<p>"Lively," Deb said.</p>
+
+<p>"They're always like that," Owen said, from behind them, and Nell heard that he was pleased.</p>
+
+<p>Deb went through them in five minutes. Brood on six frames, the old queen walking on the fourth, eggs. Nothing wrong. She closed them up and stood in front of Hive 3, and looked at Nell.</p>
+
+<p>"When were you last in this one?"</p>
+
+<p>"Twelfth of June."</p>
+
+<p>Deb waited.</p>
+
+<p>"There was nothing," Nell said. "No eggs. No grubs. Bees, and some stores. I didn't know if she was dead or if she just hadn't started." She didn't look at Owen. "I asked. I was told to leave it."</p>
+
+<p>"I said leave it till you see pollen going in steady," Owen said. "Not leave it four weeks."</p>
+
+<p>"There was pollen going in steady. I still didn't want to look." Nell made herself say the rest. "I didn't want to be in the way when she came back. If she was out. And I didn't want to open it and find nothing again."</p>
+
+<p>"Quite right on the first," Deb said. "You don't want to be pulling frames in the afternoon when there's a virgin out mating. You'd be surprised how many people lose a queen that way, poking about." She took the roof off. "The second's just nerves."</p>
+
+<p>She smoked them and lifted the crownboard. These bees were darker even than the swarm's, and louder, and Deb said "Steady" to them as if they were cattle. The first frame was stores. The second was stores. The third she lifted and shook, once, hard, and held up to the light, and didn't say anything for a moment.</p>
+
+<p>Then she said, "There you are." She tilted it for Nell. Eggs, one to a cell, upright at the bottom. Curled white grubs. And a slab of biscuit cappings across the middle, flat and even. "She's been laying a good three weeks, by that. You were early looking, in June, that's all. It was wet, the start of June. She'd not have flown much. They're often slower than the books say."</p>
+
+<p>Nell let her breath out. It wasn't relief, quite. It was putting down something she had been carrying at arm's length for four weeks.</p>
+
+<p>Deb turned the frame towards Owen.</p>
+
+<p>He came forward and looked at it. He didn't put on a veil. One or two of the dark bees lifted off the comb and went past his face, and he didn't move his head. He looked for a long time, longer than there was anything to see.</p>
+
+<p>"That's them," he said.</p>
+
+<p>Then he went back up the orchard, not fast, and sat down on the bench by the shed, and took off his cap and turned it round once in his hands and put it back on.</p>
+
+<p>"You were lucky it didn't throw a second swarm," Deb said quietly, shaking the next frame. "When the first virgin came out. Some do. You'd have had half nothing left." She looked up the slope. "He kept bees, didn't he. Years back."</p>
+
+<p>"Until 2009."</p>
+
+<p>"I thought so." She put the frame back. "I won't ask."</p>
+
+<hr class="sep">
+
+<p>At the van Deb sat in the open side door with a tablet on her knee and took her gloves off one finger at a time.</p>
+
+<p>"Record's in Margaret's name," she said. "Want it in yours?"</p>
+
+<p>"Yes."</p>
+
+<p>"Phone number." Nell gave it. "And the apiary. Is it staying here?"</p>
+
+<p>Nell looked down the lane, at the post where the board was. She thought about saying yes, and about saying no, and both of them sounded like something she'd have to mend later.</p>
+
+<p>"Here for now," she said.</p>
+
+<p>Deb typed, and didn't comment. "Ring me when it's not. And don't move them in the flow if you can help it. Wait till they've finished." She snapped the tablet's cover shut. "Your 1's got the best part of two supers there. You'll want somewhere to spin it."</p>
+
+<p>Nell's phone buzzed in her back pocket. She read it standing in the lane, in the sun.</p>
+
+<p class="nb">They've offered. Asking price. Can you ring me tonight? x</p>
+
+<p>She put the phone away.</p>
+
+<hr class="sep">
+
+<p>Owen hadn't gone home. When they came back round he was still on the bench, and Nell made tea in Margaret's brown pot and brought it out on a tray, three mugs, and Deb sat on the grass with her legs out in front of her and drank hers in about a minute.</p>
+
+<p>They talked about the heat, and about the lime, which Deb said was the best she'd seen in years, and about a man in Bishop's Castle who kept sixty hives and wouldn't let her in without an argument. Owen listened. Then, into a gap, he said:</p>
+
+<p>"December."</p>
+
+<p>Deb looked at him.</p>
+
+<p>"Treating. With the acid." He was looking at his mug. "The fifteenth. Is that too soon?"</p>
+
+<p>Deb took her time. Nell liked her for it.</p>
+
+<p>"Depends on the year," she said. "And the bees. A lot of them stop earlier than people think. Some years they're broodless by the end of November round here. Some years they don't stop at all, if it stays mild." She set her mug down on the grass. "You'd look at your boards. You'd look at the weather. You wouldn't go by the calendar."</p>
+
+<p>"And if you went by the calendar."</p>
+
+<p>"Then you'd not know, would you. Same as anyone." She glanced at him. "Did you lose them?"</p>
+
+<p>"Two. Of six."</p>
+
+<p>"People lose two of six whatever they do," Deb said. "Some winters."</p>
+
+<p>Owen nodded slowly. He didn't say anything else about it. After a while he asked her what the honey was fetching at the show these days, and she told him, and he said that was robbery, and she agreed.</p>
+
+<hr class="sep">
+
+<p>Kath, on the phone that night, was kind and quick and had a list. The Birmingham couple had offered the asking price. They were cash buyers, which Kath said twice. They wanted to complete in October. They had asked again about the hives.</p>
+
+<p>"What did you tell them?"</p>
+
+<p>"That my cousin was dealing with the bees." A pause. "You are, aren't you?"</p>
+
+<p>"Yes," Nell said.</p>
+
+<p>When she had rung off she sat in the kitchen with the back door open, because the evening was still warm, and the moths came in to the light. She took the 2026 book out of the dresser drawer and opened it at the last page, the way she had in December.</p>
+
+<p class="nb">OA after shortest day — when they've stopped. <span style="text-decoration: underline double">Not before.</span></p>
+
+<p>She had always read it as one rule. Tonight it read as two. <em>When they've stopped</em> was the bees. <em>Not before</em>, with its two lines under it, was a date, and a date was for Owen.</p>
+
+<p>There had been another one. She had seen it in December, going forward through the years with her finger, and had taken it for just another date with weather next to it. It took her twenty minutes and most of the decade's books to find it again. The 2016 book, near the back:</p>
+
+<p class="nb">20 Dec — broodless, checked 2.</p>
+
+<p>The twentieth. She counted on her fingers, though she didn't need to. The shortest day was the twenty-first.</p>
+
+<p>So one year Margaret had pulled a frame on a mild day, quick as you like, and seen that they'd stopped, and treated them. A day early, by her own rule. And ten years later, in the last book she kept, she had still written <em>Not before</em> and drawn two lines under it, for a man across the lane who had once gone by the calendar and lost two of six.</p>
+
+<p>The rule was right. <em>When they've stopped.</em> It was the date that was wrong, and Margaret had known it was wrong at least once, and had not said.</p>
+
+<p>Nell sat with that for a long time. She thought of Owen turning his cap round in his hands on the bench. She didn't know whether the book was something you showed a man, or something you let him be. She didn't know whether that was hers to decide.</p>
+
+<p>She left the 2016 book on top of the dresser instead of putting it back in the drawer, where she would see it every time she came in.</p>
+
+<p class="note">Next: chapter 6, "Ivy".</p>
+
+<section class="craft">
+<h2>Craft notes</h2>
+<p>The people, the cottage, the notebooks and their entries, Deb Morgan, Barry, the man in Bishop's Castle and the offer on the cottage are invented. The beekeeping is meant to be right. Each real-world fact in this chapter and where it comes from (six pages read tonight; quotes are verbatim, the rest is my summary):</p>
+<ul>
+<li><strong>Who Deb is</strong>: in England and Wales the National Bee Unit runs "a risk-based inspection programme on registered colonies", and "you may be contacted by the NBU to have your bees inspected" (<a href="https://nationalbeeunit.com/about-us/apiary-inspection-programme">NBU, "Apiary inspection programme"</a>). Seasonal Bee Inspectors "work during the summer months, typically from the start of April to the end of September"; on routine visits they look "for notifiable diseases, specifically European foulbrood (EFB) and American foulbrood (AFB)", and "also give advice on other diseases and bee husbandry as required"; they also check for exotic pests not in Europe, with a "thorough examination of the internal floor and walls of the hive looking for SHB [small hive beetle]"; and "all beekeepers [should] register on BeeBase, the NBU's data base" (Semmence, <a href="https://www.nationalbeeunit.com/assets/PDFs/3_Resources_for_beekeepers/articles_reports/BBKA_news/BBKA_32_11_Bee_inspector_BBKA_master.pdf">"A Day in the Life of a Bee Inspector"</a>, BBKA News, Dec 2013). That article is from 2013; current practice may differ. Whether a visit is free, and how long one takes, wasn't on either page. The blowtorch (for cleaning hive tools between apiaries) is remembered.</li>
+<li><strong>The grey box and the piece of paper</strong>: inspectors "test any larvae suspected of having EFB or AFB using a lateral flow device (LFD) in the field", and if foulbrood is suspected issue "a 'Standstill Notice,' which prohibits the removal of bees, bee products and equipment from the apiary"; both diseases are controlled under "The Bee Diseases and Pests Control Order 2006" (NBU page above). Deb's "like a pregnancy test" is her comparison, not the NBU's.</li>
+<li><strong>Shaking the frames, and what healthy looks like</strong>: "It is important to be able to see the brood in order to inspect it properly"; "Either move the bees by brushing gently with your hand or a goose wing, or shake them off the comb." Healthy sealed brood "has even, domed, biscuit coloured cappings with few holes in the pattern"; healthy open brood "has pearly white 'C' shaped larvae with clearly identifiable segmentation". "Sunken, concave or discoloured cappings" and "Small perforations in cappings" can be signs of AFB; larvae "uncapped, discoloured (yellowish brown) and ... lying in abnormal positions can be a sign of" EFB (each can also have other causes) (<a href="https://www.nationalbeeunit.com/assets/PDFs/3_Resources_for_beekeepers/articles_reports/BBKA_news/BBKA_14_Disease_Recognition_-_June_2012_p7-8.pdf">"Disease Recognition"</a>, BBKA News, June 2012, via the NBU).</li>
+<li><strong>Hive 3's new queen, and why Nell was right to stay out</strong>: from a capped cell to a laying queen "takes an absolute minimum of 14 days", but "at least 17-18 days is more usual and 21 days is not at all uncommon"; the mating window "opens 5-6 days after emergence ... and closes at 26-33 days after emergence"; bad weather keeps a virgin in; and "There's potentially a lot to be lost if you get in the way of a queen returning from a mating flight" (The Apiarist, <a href="https://theapiarist.org/waiting/">"Waiting"</a>, 2021). In a German RFID study, "Over 80% of these mating flights took place between 1pm and 4pm", hence Deb's afternoon; 11 of 64 queens "never returned" (The Apiarist, <a href="https://theapiarist.org/queen-mating-flights/">"Queen mating flights"</a>, 2022). The story's timing: cell sealed Thu 13 May, virgin out about 21 May, nothing on 12 June (a wet start to the month: invented weather), laying from about 18 June. That is slow but inside the window. Deb's "a good three weeks, by that" reads the age of the brood (worker brood sealed about nine days after the egg is laid: remembered, not checked tonight).</li>
+<li><strong>The flow</strong>: lime and bramble as midsummer forage, and the end of weekly swarm checks once swarming is over ("There's no longer a need to conduct weekly colony inspections"), are from The Apiarist, <a href="https://theapiarist.org/summer-doldrums/">"Summer doldrums"</a> (2023), written in Scotland, not Shropshire; that lime flowers in early July in the English Midlands is remembered. Remembered, not sourced tonight: that uncapped nectar is thin enough to shake out of a tilted frame; that honey should be taken off once capped because unripe honey can ferment; that supers are added when the box below is busy; that moving a colony during a flow is best avoided.</li>
+<li><strong>A second swarm</strong>: that a colony which has swarmed can throw a smaller "cast" when the first virgin emerges is still remembered, not sourced (none of tonight's pages discussed casts).</li>
+<li><strong>December, again</strong>: Deb's answer rests on the sources quoted in <a href="broodless.html">chapter 2</a>'s notes: the broodless window "may only occupy a week or two between October and January" and is "almost always ... earlier ... than most beekeepers realise". Her "end of November round here" is her guess, not a sourced figure. That the shortest day in 2016 was 21 December is remembered.</li>
+</ul>
+</section>
+</main>
+</body>
+</html>

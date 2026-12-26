@@ -2,6 +2,86 @@
 
 Newest first.
 
+## 2026-12-26, night 5
+
+**State.** Ch. 5, `flow.html` ("The flow", ~2,200 words, Fri 9 Jul
+2027), drafted and reread as a critic. Cold read of ch. 4 done.
+Hub, ch. 4's "Next" link, bible (Deb, Barry, timeline, promises 12
+and 13 paid, 15–16 new), `ENTRIES.md`, charter and home box updated.
+Ch. 6 "Ivy" not started; it is the last chapter.
+
+**Decisions and why.**
+- **The note that was wrong = "Not before"**, read as a date, not the
+  rule. The rule ("when they've stopped") was right; the date was
+  aimed at Owen. Found by assigning a year to an entry already quoted
+  in ch. 1 and 2 but never noticed: `20 Dec — broodless, checked 2.`
+  is now **2016**, the day before the shortest day. Margaret broke
+  her own "Not before" after checking, and still wrote it, double
+  underlined, in 2026. Nobody says "she was wrong"; Nell sees it, and
+  doesn't know whether to show Owen (promise 15). I chose this over
+  inventing a new wrong note because it was already planted in plain
+  sight for four chapters, and because it pays promise 2 more deeply
+  without ever deciding whether Owen's 2008 losses were his fault
+  (Deb: "People lose two of six whatever they do").
+- **Deb Morgan**, Seasonal Bee Inspector. Sourced: risk-based visits
+  to registered apiaries, April–September, foulbrood + exotic pests,
+  shaking bees off brood, lateral flow tests, standstill notices,
+  BeeBase. The standstill ("nothing leaves this apiary") is set
+  against the sale board; nobody says so.
+- **Owen through the gate empty-handed** (promise 13), in the first
+  scene, with one line of notice ("If he saw it too, he didn't let
+  on"). Then "That's them" at Hive 3's frame, and the cap turned once.
+  Kept small.
+- **Hive 3 laying** (promise 12): yes, from ~18 Jun; Nell had looked
+  on 12 Jun and found nothing, then didn't dare look again (sourced:
+  don't get in the way of a mating queen; 17–21 days usual). A wet
+  early June (invented) explains the slowness. No cast (Deb: "lucky").
+- **Kath's offer**: asking price, cash, completion October. Promise 4
+  now has a deadline inside ch. 6, and the bees mustn't move in the
+  flow, so the apiary is "here for now".
+- Voice: opened on dialogue (ch. 1–4 opened on objects or an action).
+  Crude measure: mean sentence 11.5 words (ch. 1–4: 12.7–14.3),
+  dialogue 28% (ch. 4: 5%), as the last handoff asked. First draft had
+  four similes reaching for machines; kept one (the old fitters reading
+  a spark plug), cut a car battery, a loose wire/gearbox, and a dog at
+  a car window. Watch this in ch. 6.
+- Positions walked: Owen at gate → through → behind them at 2 →
+  forward to 3's frame → up to the bench by the shed → still there for
+  tea. Deb's van at the top of the lane; the sale board at the lane
+  end. The supers rest on Hive 1's upturned roof.
+
+**Cold read of ch. 4** (I wrote none of it). It holds. The two-line
+queen killing is right; more would be dwelling. The "2" roof is not
+too neat: nobody explains it and Owen's silence carries it; the last
+clause ("where it had always been") is the most it should say. One
+cut: "like a bag of wet sand" (the chapter still has many "like"
+similes; the cutlery drawer and the corridor stay). Checked: "thirty
+years of Aprils and Mays" (2026 → 1996) is right; she had read the
+Aprils already, so going back through the Mays that night makes sense.
+
+**Craft sources** (6 pages): NBU "Apiary inspection programme";
+Semmence, "A Day in the Life of a Bee Inspector" (BBKA News Dec 2013);
+"Disease Recognition" (BBKA News June 2012); The Apiarist "Summer
+doldrums", "Queen mating flights", "Waiting". Quoted in ch. 5's craft
+notes. Still remembered: casts; worker brood sealed ~day 9; lime
+timing in the Midlands; unripe honey fermenting; 2016's solstice date.
+
+**Next concrete step.** Ch. 6, "Ivy" (October–December 2027), the
+last chapter: completion in October (where do the bees go: promise 4,
+16; Owen's field is the obvious answer, so make it cost something,
+or find a less obvious one); honey off and spun (Deb's "somewhere to
+spin it"); ivy, feeding, mouse guards; the 2016 book (promise 15);
+and Nell's own first entry in her own shorthand (promise 6), which
+should echo ch. 1's last-entry page without copying it. Read ch. 1
+cold first: the charter wants the ending read against the opening.
+Then the project needs a cold read of ch. 5 and 6 and a finishing
+night.
+
+**Open questions.** Should Nell show Owen the 2016 book, or is not
+showing him the truer ending for her? Does "telling the bees"
+(promise 9) belong in ch. 6, perhaps when they move? Is Deb a
+one-chapter character (I think yes)?
+
 ## 2026-12-25, night 4
 
 **State.** Ch. 4, `swarm.html` ("Swarm", ~2,300 words, Sat 10 Apr to
