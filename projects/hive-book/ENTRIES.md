@@ -54,9 +54,9 @@ written on the roof of 3; whether it went in the book is unsaid) and
 `Paper chewed.` (24 Apr 2027; she didn't write "Good.").
 
 Quoted in ch. 5: the 2026 last line again (as in ch. 1), and the
-20 Dec entry, **now assigned to the 2016 book**:
+20 Dec entry, **now assigned to the 2009 book**:
 
-> 20 Dec — broodless, checked 2.   (2016; the shortest day was 21 Dec)
+> 20 Dec — broodless, checked 2.   (2009; the shortest day was 21 Dec. Must be 2006–09: ch. 1 has Nell meet it in the 2000–09 bundle)
 
 (Ch. 1 quoted it as `20 Dec — broodless, checked 2.`; ch. 2 as
 `Broodless, checked 2.` Same entry.)

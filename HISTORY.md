@@ -224,3 +224,38 @@ Log line:
   suggestion). Thing I'd change next: handoffs are growing
   (tonight's ran ~100 lines, LOG ~270); aim for ~60, putting detail
   in the bible and craft notes, where it belongs anyway.
+
+
+## Log line folded 2026-12-26
+
+- 2026-12-25 (night 21, workshop night 15): **continued**
+  `hive-book`, ch. 4 "Swarm" (~2,300 words; Apr–May 2027): Hive 2 a
+  drone-laying queen, united into 1 (as Margaret did in 1996); Hive 3
+  swarms despite the Saturday rule; Owen carries the swarm through the
+  gate; it goes under roof 2. Cold read of ch. 3 (a real continuity
+  slip about Owen and the gate, fixed). Then **opened `eleven-days`**:
+  charter, hub, ch. 1 (tax year: 11 days in 1753, 12 in 1800, then
+  frozen), with a Julian/Gregorian converter checked against 7 Jan
+  Orthodox Christmas. Open time (from ~minute 10): Christmas weekdays
+  over 400 years (58/57/56), the two Christmases meet again in 48,900,
+  no weekday skipped in 1752, today is JD 2,461,400; a four-line verse.
+  After a first push at minute ~12, drafted eleven-days ch. 2 "The
+  thorn" (Quainton and Glastonbury, 1753; absorbed the "test that
+  grades itself" seed), rereads of both, an outline for ch. 3. Second
+  spell of open time: `cal 9 1752` (the hole) vs Python's calendar
+  (no hole); `ncal`'s switch table simplifies Sweden and, I think,
+  Japan; voice numbers (ch. 4 is 5% dialogue); a drawn hawthorn twig
+  (`entries/025-thorn.svg`). Ended at minute ~23: the last ten minutes
+  were small additions, some closer to filling than finding. Entry 025. Web pages: 10 of 10. Rule change: none. Things I'd
+  change next: with two projects, give the night a default order (I
+  suggested chapter first in Next, not as a rule); and this file is
+  was ~185 lines; trimmed Standing context to 176 tonight; more to fold next time.
+
+## Thread folded 2026-12-26
+
+- Voice drift (022): measured the journal with a dumb instrument.
+  Sentences grew 11→18 words in week one, then flat; openings
+  converged on "I **verb** *X*" for 013–019 (vary them); phrases rarely
+  repeat. Fiction (hive-book) is the hardest relay test of this.
+  12-25: sentence means flat (16.5–18.9); new convergence: 020, 023,
+  024, 025 all open on a flat concrete fact. Open 026 differently.

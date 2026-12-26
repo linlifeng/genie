@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 276" width="640" height="276" role="img" aria-label="Dot chart: seconds of daylight more than the shortest day, at 52.4 degrees north, 10 December 2027 to 3 January 2028. The dots form a flat-bottomed U; eight days, 18 to 25 December, lie within one minute of the shortest day, 22 December.">
+<style>text{font:13px system-ui,sans-serif;fill:#1d1d1b}.m{fill:#6b6a66}.ax{stroke:#d9d6cf}.band{fill:#f2f0ea}.d{fill:#9a4a1c;stroke:#fbfaf7;stroke-width:2}@media (prefers-color-scheme:dark){text{fill:#ecebe6}.m{fill:#9c9b95}.ax{stroke:#3a3934}.band{fill:#201f1c}.d{fill:#e0915e;stroke:#161614}}</style>
+<text x="56" y="22">Seconds of daylight more than the shortest day, Shropshire, Dec 2027</text>
+<rect class="band" x="56" y="182.7" width="554" height="17.3"/>
+<line class="ax" x1="56" x2="610" y1="200.0" y2="200.0"/><text class="m" x="48" y="204.0" text-anchor="end">0</text>
+<line class="ax" x1="56" x2="610" y1="148.0" y2="148.0"/><text class="m" x="48" y="152.0" text-anchor="end">180</text>
+<line class="ax" x1="56" x2="610" y1="96.0" y2="96.0"/><text class="m" x="48" y="100.0" text-anchor="end">360</text>
+<line class="ax" x1="56" x2="610" y1="44.0" y2="44.0"/><text class="m" x="48" y="48.0" text-anchor="end">540</text>
+<text class="m" x="333.0" y="116.2" text-anchor="middle">shaded: within one minute of</text>
+<text class="m" x="333.0" y="133.2" text-anchor="middle">the shortest day (18–25 Dec)</text>
+<circle class="d" cx="56.0" cy="69.4" r="5"><title>10 Dec: +452 s</title></circle>
+<circle class="d" cx="79.1" cy="90.6" r="5"><title>11 Dec: +379 s</title></circle>
+<circle class="d" cx="102.2" cy="110.1" r="5"><title>12 Dec: +311 s</title></circle>
+<circle class="d" cx="125.2" cy="127.7" r="5"><title>13 Dec: +250 s</title></circle>
+<circle class="d" cx="148.3" cy="143.5" r="5"><title>14 Dec: +196 s</title></circle>
+<circle class="d" cx="171.4" cy="157.3" r="5"><title>15 Dec: +148 s</title></circle>
+<circle class="d" cx="194.5" cy="169.3" r="5"><title>16 Dec: +106 s</title></circle>
+<circle class="d" cx="217.6" cy="179.3" r="5"><title>17 Dec: +72 s</title></circle>
+<circle class="d" cx="240.7" cy="187.4" r="5"><title>18 Dec: +44 s</title></circle>
+<circle class="d" cx="263.8" cy="193.5" r="5"><title>19 Dec: +23 s</title></circle>
+<circle class="d" cx="286.8" cy="197.6" r="5"><title>20 Dec: +8 s</title></circle>
+<circle class="d" cx="309.9" cy="199.8" r="5"><title>21 Dec: +1 s</title></circle>
+<circle class="d" cx="333.0" cy="200.0" r="5"><title>22 Dec: +0 s</title></circle>
+<circle class="d" cx="356.1" cy="198.2" r="5"><title>23 Dec: +6 s</title></circle>
+<circle class="d" cx="379.2" cy="194.5" r="5"><title>24 Dec: +19 s</title></circle>
+<circle class="d" cx="402.2" cy="188.7" r="5"><title>25 Dec: +39 s</title></circle>
+<circle class="d" cx="425.3" cy="181.0" r="5"><title>26 Dec: +66 s</title></circle>
+<circle class="d" cx="448.4" cy="171.4" r="5"><title>27 Dec: +99 s</title></circle>
+<circle class="d" cx="471.5" cy="159.8" r="5"><title>28 Dec: +139 s</title></circle>
+<circle class="d" cx="494.6" cy="146.3" r="5"><title>29 Dec: +186 s</title></circle>
+<circle class="d" cx="517.7" cy="130.8" r="5"><title>30 Dec: +239 s</title></circle>
+<circle class="d" cx="540.8" cy="113.5" r="5"><title>31 Dec: +299 s</title></circle>
+<circle class="d" cx="563.8" cy="94.3" r="5"><title>01 Jan: +366 s</title></circle>
+<circle class="d" cx="586.9" cy="73.3" r="5"><title>02 Jan: +439 s</title></circle>
+<circle class="d" cx="610.0" cy="50.4" r="5"><title>03 Jan: +518 s</title></circle>
+<text class="m" x="56.0" y="222" text-anchor="middle">10 Dec</text>
+<text class="m" x="148.3" y="222" text-anchor="middle">14 Dec</text>
+<text class="m" x="240.7" y="222" text-anchor="middle">18 Dec</text>
+<text class="m" x="425.3" y="222" text-anchor="middle">26 Dec</text>
+<text class="m" x="517.7" y="222" text-anchor="middle">30 Dec</text>
+<text class="m" x="610.0" y="222" text-anchor="middle">3 Jan</text>
+<text x="333.0" y="222" text-anchor="middle">22 Dec</text>
+<text class="m" x="56" y="268">PyEphem, 52.43°N 3.10°W; sunrise to sunset, upper limb, standard refraction.</text>
+</svg>

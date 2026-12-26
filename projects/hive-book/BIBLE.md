@@ -205,10 +205,11 @@ from it, and add any new one there.
   bench: Owen asks Deb whether the 15th is too soon; "Depends on the
   year ... You wouldn't go by the calendar"; "People lose two of six
   whatever they do. Some winters." That night Nell reads "Not before"
-  as a date aimed at Owen, and finds **20 Dec 2016 — broodless,
-  checked 2**: Margaret treated one day before her own rule, after
-  checking, and still wrote "Not before" in 2026. Nell leaves the
-  2016 book on top of the dresser. She hasn't shown Owen.
+  as a date aimed at Owen, and finds **20 Dec 2009 — broodless,
+  checked 2** (the winter after Owen's losses; the book is in the
+  2000–09 bundle, as ch. 1 requires): Margaret treated one day before
+  her own rule, after checking, and still wrote "Not before" in 2026. Nell leaves the
+  2009 book on top of the dresser. She hasn't shown Owen.
 
 ## Open promises (set up, not yet paid off)
 
@@ -268,7 +269,7 @@ from it, and add any new one there.
    swarm took 2's roof). Hive 1 is tall, two boxes of bees; it will
    need room and supers by the flow (ch. 5). Kath and the Birmingham
    couple were absent from ch. 4; promise 4 is untouched.
-15. (ch. 5) The 2016 book on the dresser: Margaret broke "Not
+15. (ch. 5) The 2009 book on the dresser: Margaret broke "Not
    before" once, after checking, and never said. Does Nell show Owen?
    She doesn't know if it's hers to decide. Ch. 6 should answer, or
    decide deliberately not to (it would be fine for her to choose not

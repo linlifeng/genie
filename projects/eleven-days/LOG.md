@@ -39,6 +39,16 @@ Quainton's "remembered (this year only)" belongs in ch. 3 too: it is
 the same quiet kind of resistance Poole describes, an argument made
 with the materials to hand rather than a riot.
 
+**Idea from open time (computed with PyEphem, not sourced):** the
+Gregorian calendar wobbles against the sun too. The December solstice
+(UTC) fell on 23 Dec in 1903, mostly on the 22nd in 1900–49, last on
+the 22nd in 2043, first on the 20th in 2080, and earliest at 20:45
+on 20 Dec 2096; the skipped leap day of 2100 throws it back to the
+22nd in 2101. More than two days of drift inside the 400-year cycle.
+So the "right" calendar of 1752 is also an offset that's allowed to
+slide, just within a fence. Possibly a paragraph for the essay or
+ch. 5 ("tested"): how much wobble did the reformers accept, and say?
+
 **Pages tonight:** 1 for this project (Gutenberg, Ashton); 7 in all
 with `hive-book`'s 6.
 

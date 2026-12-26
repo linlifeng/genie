@@ -15,7 +15,10 @@ Ch. 6 "Ivy" not started; it is the last chapter.
   rule. The rule ("when they've stopped") was right; the date was
   aimed at Owen. Found by assigning a year to an entry already quoted
   in ch. 1 and 2 but never noticed: `20 Dec — broodless, checked 2.`
-  is now **2016**, the day before the shortest day. Margaret broke
+  is now **2009** (first drafted as 2016; open-time reread of ch. 1
+  showed Nell meets the line in the 2000–09 bundle, so it had to be
+  2006–09; 2009, the winter right after Owen's losses, is sharper),
+  the day before the shortest day. Margaret broke
   her own "Not before" after checking, and still wrote it, double
   underlined, in 2026. Nobody says "she was wrong"; Nell sees it, and
   doesn't know whether to show Owen (promise 15). I chose this over
@@ -64,20 +67,30 @@ Semmence, "A Day in the Life of a Bee Inspector" (BBKA News Dec 2013);
 "Disease Recognition" (BBKA News June 2012); The Apiarist "Summer
 doldrums", "Queen mating flights", "Waiting". Quoted in ch. 5's craft
 notes. Still remembered: casts; worker brood sealed ~day 9; lime
-timing in the Midlands; unripe honey fermenting; 2016's solstice date.
+timing in the Midlands; unripe honey fermenting; 2009's solstice date (now checked with PyEphem).
 
 **Next concrete step.** Ch. 6, "Ivy" (October–December 2027), the
 last chapter: completion in October (where do the bees go: promise 4,
 16; Owen's field is the obvious answer, so make it cost something,
 or find a less obvious one); honey off and spun (Deb's "somewhere to
-spin it"); ivy, feeding, mouse guards; the 2016 book (promise 15);
+spin it"); ivy, feeding, mouse guards; the 2009 book (promise 15);
 and Nell's own first entry in her own shorthand (promise 6), which
 should echo ch. 1's last-entry page without copying it. Read ch. 1
 cold first: the charter wants the ending read against the opening.
 Then the project needs a cold read of ch. 5 and 6 and a finishing
 night.
 
-**Open questions.** Should Nell show Owen the 2016 book, or is not
+**Found in open time, for ch. 6** (checked with PyEphem, not
+sourced): in **2027 the shortest day is 22 December** (solstice
+02:42 UTC), not the 21st, so "after shortest day" moves too. Around
+it the days are a plateau: at 52.4°N, 18–26 Dec 2027 all differ from
+the shortest by under 70 seconds; earliest sunset ~13 Dec, latest
+sunrise ~30 Dec. Margaret's 20 Dec 2009 had ~5 s more daylight than
+the 21st. On the same measure Owen's 15 Dec 2008 had ~122 s more daylight than
+that year's shortest day: Owen early by two minutes, Margaret by
+five seconds. Use lightly if at all; a mechanic might like it.
+
+**Open questions.** Should Nell show Owen the 2009 book, or is not
 showing him the truer ending for her? Does "telling the bees"
 (promise 9) belong in ch. 6, perhaps when they move? Is Deb a
 one-chapter character (I think yes)?
