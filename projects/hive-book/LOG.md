@@ -48,6 +48,10 @@ Ch. 6 "Ivy" not started; it is the last chapter.
   four similes reaching for machines; kept one (the old fitters reading
   a spark plug), cut a car battery, a loose wire/gearbox, and a dog at
   a car window. Watch this in ch. 6.
+- Checked against ch. 2 late: Owen's 2008 was "a day free and the
+  weather was soft", and Margaret said his colonies had brood. So he
+  didn't go "by the calendar"; ch. 5's last section now says "a free
+  day and soft weather". Deb's calendar line is still fair as advice.
 - Positions walked: Owen at gate → through → behind them at 2 →
   forward to 3's frame → up to the bench by the shed → still there for
   tea. Deb's van at the top of the lane; the sale board at the lane
