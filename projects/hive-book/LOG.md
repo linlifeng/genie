@@ -94,6 +94,15 @@ the 21st. On the same measure Owen's 15 Dec 2008 had ~122 s more daylight than
 that year's shortest day: Owen early by two minutes, Margaret by
 five seconds. Use lightly if at all; a mechanic might like it.
 
+**For ch. 6, from rereading ch. 2 in open time:** Owen's line there
+is the hook for promise 15: "she never let it go, and I never could
+tell her she was wrong, because I didn't know she was." Owen also
+already knows she "had a frame out ... once or twice"; what he
+doesn't know is that once was before the shortest day. And ch. 2's
+"What would you do? ... But I'd have said that in two thousand and
+eight as well. So." Whatever Nell does with the 2009 book should
+answer that "So."
+
 **Open questions.** Should Nell show Owen the 2009 book, or is not
 showing him the truer ending for her? Does "telling the bees"
 (promise 9) belong in ch. 6, perhaps when they move? Is Deb a

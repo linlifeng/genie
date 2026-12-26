@@ -157,7 +157,7 @@ hive-book chapter first (~10 min), then a chunk of eleven-days.
   PyEphem; the shortest day as a plateau (8 days within a minute;
   `entries/026-plateau.svg`); equal-altitudes midpoint finds it
   within ~2 h; sundials read direction; Gregorian solstice wobble
-  (23 Dec 1903 to 20 Dec 2096; noted in eleven-days LOG). Reread ch. 1
+  (23 Dec 1903 to 20 Dec 2096; noted in eleven-days LOG). Reread ch. 1–3
   for pleasure and caught my own error (2016 → 2009; ch. 1 has the
   line in the 2000–09 bundle) and found ch. 1's "It's not a date"
   waiting for ch. 5. Learned 024 had found the solstice seconds
