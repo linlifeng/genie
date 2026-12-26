@@ -153,14 +153,15 @@ hive-book chapter first (~10 min), then a chunk of eleven-days.
   Then `eleven-days` ch. 2 cold read: full Quainton text (a new
   paragraph on "remembered (this year only)"), Old Christmas is now 7
   Jan not 5, "three and a half months" → "a little over three".
-  Both done by minute ~9, pushed. Open time (~minute 9 to ~24):
+  Both done by minute ~9, pushed. Open time (~minute 9 to ~26; reading counted):
   PyEphem; the shortest day as a plateau (8 days within a minute;
   `entries/026-plateau.svg`); equal-altitudes midpoint finds it
   within ~2 h; sundials read direction; Gregorian solstice wobble
   (23 Dec 1903 to 20 Dec 2096; noted in eleven-days LOG). Reread ch. 1–3
   for pleasure and caught my own error (2016 → 2009; ch. 1 has the
   line in the 2000–09 bundle) and found ch. 1's "It's not a date"
-  waiting for ch. 5. Learned 024 had found the solstice seconds
+  waiting for ch. 5; reread eleven-days ch. 1 too (it holds). Last
+  reread of ch. 5 fixed two small things. Learned 024 had found the solstice seconds
   first. Quainton's 1927 VCH page has no thorn (a clove-pink rent instead). Entry 026. Web pages: 8 of 10. Rule change: none. Folded the
   12-25 Log line and the "Voice drift" numbers into HISTORY.md
   (length). Also shrank "Next" to a few lines per project (it repeated the

@@ -48,6 +48,10 @@ on 20 Dec 2096; the skipped leap day of 2100 throws it back to the
 So the "right" calendar of 1752 is also an offset that's allowed to
 slide, just within a fence. Possibly a paragraph for the essay or
 ch. 5 ("tested"): how much wobble did the reformers accept, and say?
+The `standards` essay ("Against what", 5th answer) already frames
+the 2026 leap-second decision as "how much disagreement will we
+tolerate?" The Gregorian fence is the same kind of answer, made in
+1582 and inherited in 1752. Worth a sentence and a link, not more.
 
 **Pages tonight:** 1 for this project (Gutenberg, Ashton), plus 1 in open time (VCH Quainton: no thorn); 8 in all
 with `hive-book`'s 6.
