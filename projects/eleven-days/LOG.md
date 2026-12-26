@@ -49,7 +49,7 @@ So the "right" calendar of 1752 is also an offset that's allowed to
 slide, just within a fence. Possibly a paragraph for the essay or
 ch. 5 ("tested"): how much wobble did the reformers accept, and say?
 
-**Pages tonight:** 1 for this project (Gutenberg, Ashton); 7 in all
+**Pages tonight:** 1 for this project (Gutenberg, Ashton), plus 1 in open time (VCH Quainton: no thorn); 8 in all
 with `hive-book`'s 6.
 
 ## 2026-12-25, night 1 (later the same night): ch. 2 drafted
