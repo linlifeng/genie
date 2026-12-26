@@ -37,7 +37,7 @@ invented unless marked as a real-world fact.
 - **Deb Morgan** (ch. 5), about 60, Seasonal Bee Inspector, white
   suit tied at the waist, van parked where Margaret told people not to.
   Brisk, kind, takes her time on hard questions; knew Margaret ("She
-  always had the kettle on") and guessed Owen once kept bees. Speech:
+  always had the kettle on"); Margaret once told her Owen "would be at the gate"; she guesses he kept bees, and doesn't ask. Speech:
   plainer English than Owen's, not his dialect ("I won't ask").
 - **Barry**, Nell's shift manager at the depot (named ch. 5).
 
