@@ -56,7 +56,7 @@ rumour grows as it goes). The calendar-riot chain looks like the
 field kind, not the lab kind: elaboration plus assimilation, and
 assimilation is exactly Poole's point (the story fits its educated
 tellers' presuppositions). Worth one sentence in ch. 3 or the essay,
-cited; not more. Not yet added to the page. Possible epigraph: New
+cited; not more. Added to ch. 3 late the same night (one cited sentence pair, after the table). Possible epigraph: New
 Mexico's motto "Crescit eundo" is Lucretius VI.341 on a thunderbolt
 (Wikipedia, "Seal of New Mexico"): "Denique quod longo venit impete"
 (because it comes from a long way off) it gathers speed.
