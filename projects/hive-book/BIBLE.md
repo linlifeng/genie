@@ -40,6 +40,9 @@ invented unless marked as a real-world fact.
   always had the kettle on"); Margaret once told her Owen "would be at the gate"; she guesses he kept bees, and doesn't ask. Speech:
   plainer English than Owen's, not his dialect ("I won't ask").
 - **Barry**, Nell's shift manager at the depot (named ch. 5).
+- **Gwen**, Owen's sister (ch. 6), a farm at the top of the valley, six
+  miles by road. Dressing gown, wellingtons, torch; says "Well, Owen."
+  Hasn't seen him with a hive since 2009.
 
 ## Voice (gathered 12-25 from ch. 1–4; a guide, not a rule)
 
@@ -211,7 +214,43 @@ from it, and add any new one there.
   her own rule, after checking, and still wrote "Not before" in 2026. Nell leaves the
   2009 book on top of the dresser. She hasn't shown Owen.
 
+- **Ch. 6**: Sat 14 Aug 2027 (roughly; "the middle of August"):
+  honey spun in Owen's back kitchen on his old extractor (in his barn
+  since 2009): 22 capped frames from 1's supers, 41 jars, labelled
+  HONEY + year in Nell's capitals; six to Owen, unopened on his sill.
+  Syrup fed in September. Second week of Oct: ivy. Completion **Fri 29
+  Oct 2027** (Kath's text). Sept: Owen offers "the bottom of mine";
+  "three foot or three mile". **Sat 9 Oct**, after dark: grass + foam
+  in entrances, depot ratchet straps, Land Rover, to **Gwen's** (6 mi
+  by road), behind the silage clamp, on pallets. Sat 23 Oct (the
+  Saturday before completion): notebooks boxed; the 2009 book slid
+  back into the 2000–09 bundle, not shown to Owen; Rayburn left out;
+  key under the third flowerpot. **Sat 6 Nov**: back to **Owen's
+  field**, the other side of the hawthorn, about where the swarm hung;
+  breeze blocks carried through the gate; facing **south-west**, down
+  the field, hedge behind their left; order now **2, 1, 3** with 3 at
+  the far end from the gate. Sat 13 Nov: grass chewed out, orientation
+  flights; Nell **tells the bees** (promise 9), alone. Veil on the hook
+  in Owen's porch. Boards: 27 Nov crumbs under 1, 2; 4 Dec under 1;
+  11 Dec none (after a fortnight of frost). **Sat 18 Dec 2027**, 9°,
+  still: Nell pulls a frame from 3 (broodless) and treats all three,
+  four days before the shortest day (Wed 22 Dec). Owen: "It's not the
+  twenty-second." Nell: "It's not a date." Owen: "No. It's not, is
+  it." All three hefted heavy. Nell's first entry, in a pale green
+  exercise book from a shop in Bishop's Castle, in capitals (see
+  `ENTRIES.md`). No underlining.
+
 ## Open promises (set up, not yet paid off)
+
+**Ch. 6 status (2026-12-27):** 4, 16 paid (Gwen's, then Owen's
+field; the cost is his, unspoken, and two moves of work). 6 paid
+(Nell's entry). 9 paid (told once, plainly, alone). 15 answered: she
+doesn't show him; she puts the book back "where it went", and gives
+him the rule instead, by doing it in front of him. 8 left
+unexplained on purpose (the veil "hung there as if it had before").
+7, 11 closed by events. Nothing should be added now except by a cold
+reader who finds a real gap.
+
 
 1. ~~The fondant block "2?"~~ **Paid off ch. 2.** But Hive 2 will
    need more food before spring: by early Jan the cluster has eaten

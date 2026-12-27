@@ -64,7 +64,7 @@ can't.
 5. **The flow** (July): honey, a hive inspection with the seasonal bee
    inspector, and the note that was wrong. *(night 5, drafted: the wrong note is "Not before" as a date; Margaret broke it herself in 2009, after checking)*
 6. **Ivy** (October–December): the last forage, putting them to bed,
-   and Nell's own first entry, in her own shorthand.
+   and Nell's own first entry, in her own shorthand. *(night 6, drafted: the bees move twice, six miles away and back to Owen's field; Nell treats on 18 Dec, before the shortest day, after checking, with Owen there; she doesn't show him the 2009 book)*
 
 ## What "finished" looks like
 

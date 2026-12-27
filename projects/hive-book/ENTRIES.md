@@ -60,3 +60,13 @@ Quoted in ch. 5: the 2026 last line again (as in ch. 1), and the
 
 (Ch. 1 quoted it as `20 Dec — broodless, checked 2.`; ch. 2 as
 `Broodless, checked 2.` Same entry.)
+
+Ch. 6, Nell's first entry (18 Dec 2027, in capitals, a pale green
+exercise book; no underlining):
+
+> 18 DEC. 3 CHECKED, NO BROOD. BOARDS CLEAN 1 WK+. 9°, STILL.
+> OA ALL 3. O THERE.
+> H ALL. HVY, HVY, HVY. BOTH SIDES.
+
+Also ch. 6: Margaret's `Ivy on, smells of it` (from the 21 Oct 2026
+entry, quoted as in ch. 1). Honey labels: `HONEY` and the year.

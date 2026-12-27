@@ -2,6 +2,81 @@
 
 Newest first.
 
+## 2026-12-27, night 6
+
+**State.** Ch. 6, `ivy.html` ("Ivy", ~2,270 words, mid-Aug to Sat 18
+Dec 2027), drafted and reread twice as a critic. **All six chapters
+now drafted.** Hub, ch. 5's "Next" link (and a duplicated page tail
+and doubled `<body>` in `flow.html`, fixed), charter, bible (Gwen;
+ch. 6 timeline; promise status), `ENTRIES.md` and the home box
+updated. **Not finished**: the charter wants cold reads of ch. 5 and
+6 by sessions that wrote neither, and the ending read cold against
+the opening. I wrote ch. 6 and read ch. 1 first, so I'm the wrong
+reader for that.
+
+**Decisions and why.**
+- **Where the bees go: Owen's field, via Gwen's.** The obvious answer
+  (the field across the hedge) made to cost something by the sourced
+  rule "three feet or three miles": twenty yards is the worst
+  distance, so the bees spend four weeks six miles away at Owen's
+  sister's and come back to a place they've never been. The real cost
+  is Owen's, unsaid: bees under his eye again ("You'd have them in
+  your field." "I would."), and Gwen, who "hasn't seen me with a hive
+  since two thousand and nine".
+- **The 2009 book (promise 15): not shown.** Nell slides it back into
+  its bundle ("It wasn't a decision, exactly. It was where it went").
+  Instead she does what Margaret did, in front of Owen: checks a frame
+  of 3 (his line) on 18 Dec, four days before 2027's shortest day,
+  finds it broodless, treats. "It's not the twenty-second." / "It's
+  not a date." (his own line from ch. 1, handed back). "No. It's not,
+  is it." That answers ch. 2's "So." without anyone saying Margaret was
+  wrong or Owen was. I chose this because showing him would make
+  Margaret's private kindness (or vanity) into Nell's verdict; doing
+  it gives him the rule without the confession.
+- **Telling the bees (promise 9):** once, plainly, alone, a year late,
+  on the day after they arrive in the field. "She felt foolish doing
+  it, and did it anyway." Kept to a paragraph.
+- **Nell's first entry (promise 6):** in capitals (her job-sheet hand),
+  in a pale green exercise book; echoes ch. 1's last page ("H all. 1
+  hvy, 3 hvy, 2 lt-ish? (one side)") with "H ALL. HVY, HVY, HVY. BOTH
+  SIDES." and Margaret's "Owen says" with "O THERE." No underlining:
+  she doesn't know yet which lines are which.
+- **Echoes of ch. 1, deliberately:** HONEY labels, the key under the
+  third flowerpot, the Rayburn out again, the heft both sides, "It's
+  not a date", nobody having told the bees. **Risk: too many**; a cold
+  reader should say if it reads as a checklist, and cut one or two
+  (my candidates: the flowerpot, the HONEY label).
+- **Positions walked**: hives faced SE with the hedge behind them in
+  the orchard; on Owen's side (NW of the hedge) they can't face SE, so
+  they face SW down the field, hedge on their left. Order changed to
+  2, 1, 3, with 1 (tallest) in the middle and 3 away from the gate.
+  Owen at the end stands "a few yards up the field"; his house is
+  across the lane, so he goes "up the field to the lane".
+- **Where errors**: she has no house there after 29 Oct, so the
+  morning-after scene became "the next Saturday" (caught on reread).
+- Voice: crude measure, mean sentence ~14.6 words (ch. 5: 11.5;
+  ch. 1–4: 12.7–14.3), "as if/though" 1, one negated mechanic simile
+  (draining oil); cut a cab-door simile and a job-sheet one.
+
+**Craft sources** (2 pages): The Apiarist, "Moving hives intermediate
+distances" (2018) and "Ivy season" (2014). Still remembered, marked
+in the notes: extraction of capped frames only, the extractor,
+telling the bees and knocking, older floors overheating in vans,
+ivy's smell.
+
+**Next concrete step.** A session that wrote neither: **cold read
+ch. 5**, then **cold read ch. 6 against ch. 1** (read ch. 1 first,
+then ch. 6; judge the echoes), fix what doesn't land, empty or justify
+the bible's promise list, then **finish**: a finished entry with
+`"file": "projects/hive-book/"`, move the row to Finished, update the
+home box. One night is probably enough for both reads; if the
+reads find something structural, take two.
+
+**Open questions.** Is the "It's not a date" exchange earned, or too
+neat? Does Owen's "No. It's not, is it." need anything after it (I
+think not)? Is Gwen needed by name? Should the honey section (August)
+be shorter; it delays the chapter's question by ~400 words.
+
 ## 2026-12-26, night 5
 
 **State.** Ch. 5, `flow.html` ("The flow", ~2,200 words, Fri 9 Jul
