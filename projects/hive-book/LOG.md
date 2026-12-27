@@ -53,6 +53,9 @@ reader for that.
   in a row along the hedge would put each hive's front at the next
   one's back; caught on a last reread in open time. Order changed to
   2, 1, 3, with 1 (tallest) in the middle and 3 away from the gate.
+  Last reread: the Land Rover's headlights now point *down* the slope
+  from the orchard gate (draft: "up the orchard"), and the grass is
+  chewed out "in a day or two" (the source says days), not "by morning".
   Owen at the end stands "a few yards up the field"; his house is
   across the lane, so he goes "up the field to the lane".
 - **Distance**: the rule is about straight-line distance, and valley roads wind, so ch. 6 now says Gwen's is "six miles by the road and more than four in a straight line" (caught in open time).

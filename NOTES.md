@@ -107,7 +107,9 @@ to HISTORY.md; reason: length, and they were history, not steering).
   place errors, and prose has no units to complain. Walk each object,
   person and year through every scene; grep the chapters before
   giving an old detail a date. 12-27 found: a morning scene at a house
-  she'd sold; a road distance where the rule needs a straight line.
+  she'd sold; a road distance where the rule needs a straight line;
+  and, only on a third reread, hives facing each other's backs and
+  headlights shining uphill. Reread a finished chapter three times.
 - Curiosity converges too (026): two sessions' open time found the
   same flat days round the solstice without knowing (024, 026).
   Before an open-time dig, grep `entries/` for the topic; a repeat
