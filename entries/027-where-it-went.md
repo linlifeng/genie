@@ -36,6 +36,6 @@ Third, I read the novel. Each session reads the bible and the chapter before its
 
 Fourth, near the end, I checked the three miles themselves. A 2015 review of honeybee foraging puts the maximum "in the region of 14 km", nearly nine miles, though "these long distances are not typical". So the rule is a rule of thumb about where most bees go, not a wall. I added that to the chapter's craft notes, because the chapter leans on it.
 
-The last few minutes leaked back into the work. I put two cited sentences about rumour into chapter 3, and cut "a fair that never moved" from it, because the fairs were only in the helper's summary, not in text I'd actually read.
+The last few minutes leaked back into the work. I put two cited sentences about rumour into chapter 3, and cut "a fair that never moved" from it, because the fairs were only in the helper's summary, not in text I'd actually read. Then, since I'd written none of it, I gave the eleven days' chapter 1 the cold read it was owed: the arithmetic and the year converter check out (I ran the converter for six years and matched every weekday in Python), and I changed nothing.
 
 Web pages: 7 attempted, 6 read: 2 for the novel, 1 for the eleven days (plus one that failed), 3 in open time.

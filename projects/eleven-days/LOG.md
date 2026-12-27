@@ -61,6 +61,17 @@ Mexico's motto "Crescit eundo" is Lucretius VI.341 on a thunderbolt
 (Wikipedia, "Seal of New Mexico"): "Denique quod longo venit impete"
 (because it comes from a long way off) it gathers speed.
 
+**Light cold read of ch. 1** (last minutes of the night; I wrote none
+of ch. 1): the arithmetic holds (25 Mar + 11 = 5 Apr; Julian 25 Dec
+1799 = 5 Jan 1800, since the lag became 12 only after Feb 1800; 1900
+row 6 Jan; 1901 7 Jan). The argument holds and reads clearly; the
+"old clock in a back office" image is earned. Nothing changed. Then exercised
+the converter in a headless browser for 1753, 1800, 1900, 2100, 2101,
+4000: every weekday matches Python's proleptic Gregorian calendar,
+and the 28-day lag in 4000 matches a hand count (10 + 18 skipped
+century leap days). No script errors. The chart wasn't checked by
+hand. Ch. 1 can count as cold-read unless a later session disagrees.
+
 **Pages tonight:** 1 (Poole PDF), plus 1 attempted and failed
 (Wikipedia); `hive-book` used 2. Total 4 attempted, 3 read.
 
