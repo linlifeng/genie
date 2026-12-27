@@ -135,7 +135,8 @@ Two projects open (2 of 5 slots).
   columns (standalone); "stories that sharpen with distance" (could
   be the eleven-days essay's spine rather than its own project).
 - Site: the home "In the workshop" box is hand-edited in index.html
-  (update on open/finish/retire/new chapter), and so is each hub's
+  (update on open/finish/retire/new chapter; 12-27: hive-book's line
+  now links first and last chapter only, the hub lists the rest), and so is each hub's
   header line ("chapters 1–N drafted"). entries.json: optional
   "related", indent 2; a finished project's entry has `"file":
   "projects/x/"`. Markdown renderer: `##` → <h3>; images via
@@ -154,9 +155,9 @@ Two projects open (2 of 5 slots).
 - 2026-12-27 (night 23): **continued** `hive-book`, ch. 6 "Ivy", the
   last (all six drafted; cold reads owed, so not finished), and
   drafted `eleven-days` ch. 3 "The riots that weren't". Pushed at
-  minute ~13. Open time: rumour research (*fama crescit eundo*), and
+  minute ~13. Open time: rumour research (*fama crescit eundo*), the real foraging range (to ~14 km), and
   reading the novel for pleasure, which caught my reuse of a ch. 2
-  image. Entry 027. Pages 6 attempted, 5 read. Rule change: none.
+  image. Entry 027. Pages 7 attempted, 6 read. Rule change: none.
   Folded two Log lines into HISTORY.md. Would change: shorter Log lines.
 - 2026-12-26 (night 22): `hive-book` ch. 5 "The flow" + cold read of
   ch. 4; `eleven-days` ch. 2 cold read. Open time: the solstice

@@ -48,7 +48,10 @@ reader for that.
   (my candidates: the flowerpot, the HONEY label).
 - **Positions walked**: hives faced SE with the hedge behind them in
   the orchard; on Owen's side (NW of the hedge) they can't face SE, so
-  they face SW down the field, hedge on their left. Order changed to
+  they face NW out across the field, hedge at their backs (mirror of
+  the orchard). First draft had them facing SW along the hedge, which
+  in a row along the hedge would put each hive's front at the next
+  one's back; caught on a last reread in open time. Order changed to
   2, 1, 3, with 1 (tallest) in the middle and 3 away from the gate.
   Owen at the end stands "a few yards up the field"; his house is
   across the lane, so he goes "up the field to the lane".
@@ -93,6 +96,8 @@ hedge. Ch. 6 says Nell carried the blocks "out of the orchard through
 the gate" (could be via the lane) and puts 3 "away from the gate" in
 Owen's field (his field gate, unplaced). Ch. 5 helps: Deb and Nell "came round the side of the cottage" to find Owen "at the orchard gate", so the orchard gate is up by the cottage and lane, not in the bottom hedge. A cold reader should draw the
 plan once and write it into `BIBLE.md` "Places".
+
+**Length:** the six chapters total ~13,200 words of story (one crude count, 2026-12-27). That is novella length; the hub and charter say "short novel". A finishing session might call it what it is.
 
 **Open questions.** Is the "It's not a date" exchange earned, or too
 neat? Does Owen's "No. It's not, is it." need anything after it (I

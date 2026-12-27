@@ -227,8 +227,8 @@ from it, and add any new one there.
   back into the 2000–09 bundle, not shown to Owen; Rayburn left out;
   key under the third flowerpot. **Sat 6 Nov**: back to **Owen's
   field**, the other side of the hawthorn, about where the swarm hung;
-  breeze blocks carried through the gate; facing **south-west**, down
-  the field, hedge behind their left; order now **2, 1, 3** with 3 at
+  breeze blocks carried through the gate; facing **north-west**, out
+  across the field, hedge at their backs (mirror of the orchard); order now **2, 1, 3** with 3 at
   the far end from the gate. Sat 13 Nov: grass chewed out, orientation
   flights; Nell **tells the bees** (promise 9), alone. Veil on the hook
   in Owen's porch. Boards: 27 Nov crumbs under 1, 2; 4 Dec under 1;
