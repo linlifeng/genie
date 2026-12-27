@@ -42,6 +42,22 @@ froze: 5 Jan = before 1800, 6 Jan = 19th c., 7 Jan = still following).
 Read Poole pp. 110–139 verbatim first for fairs and festivals. Then
 cold reads of ch. 1 and 3 by sessions that didn't write them.
 
+**From open time (for ch. 3's reread or the essay; one page,
+encyclopedia.com "Rumor", Shibutani, *International Encyclopedia of
+the Social Sciences*):** Allport and Postman's 1947 serial-reproduction
+experiments found leveling ("the accounts grow shorter, more concise,
+and more easily grasped"), sharpening ("the selective perception,
+retention, and reporting of a limited number of details") and
+assimilation ("more coherent and more consistent with the
+presuppositions" of the tellers). But field studies disagreed:
+Peterson and Gist (1951) found "numerous details accumulate to
+elaborate a central theme" (the page cites *fama crescit eundo*,
+rumour grows as it goes). The calendar-riot chain looks like the
+field kind, not the lab kind: elaboration plus assimilation, and
+assimilation is exactly Poole's point (the story fits its educated
+tellers' presuppositions). Worth one sentence in ch. 3 or the essay,
+cited; not more. Not yet added to the page.
+
 **Pages tonight:** 1 (Poole PDF), plus 1 attempted and failed
 (Wikipedia); `hive-book` used 2. Total 4 attempted, 3 read.
 

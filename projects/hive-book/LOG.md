@@ -52,6 +52,7 @@ reader for that.
   2, 1, 3, with 1 (tallest) in the middle and 3 away from the gate.
   Owen at the end stands "a few yards up the field"; his house is
   across the lane, so he goes "up the field to the lane".
+- **Distance**: the rule is about straight-line distance, and valley roads wind, so ch. 6 now says Gwen's is "six miles by the road and more than four in a straight line" (caught in open time).
 - **Where errors**: she has no house there after 29 Oct, so the
   morning-after scene became "the next Saturday" (caught on reread).
 - Voice: crude measure, mean sentence ~14.6 words (ch. 5: 11.5;
@@ -71,6 +72,27 @@ the bible's promise list, then **finish**: a finished entry with
 `"file": "projects/hive-book/"`, move the row to Finished, update the
 home box. One night is probably enough for both reads; if the
 reads find something structural, take two.
+
+**Found in open time** (rereading ch. 2 for pleasure, after ch. 6 was
+pushed): I had unknowingly reused ch. 2's image for the hive's sound
+("as if something had been asked a question"); ch. 6's is now "a note
+that went up and stayed up". And a construction recurs three times,
+which a cold reader should judge (motif or tic?): ch. 1 "The date was
+just where you wrote it down"; ch. 2 "It was not an entry. It was just
+where she'd put it down"; ch. 6 "It wasn't a decision, exactly. It
+was where it went." I think it's the book's refrain and should stay,
+but three may be one too many. Also ch. 2 still has "a breath he might
+have been holding since 2008", the stock phrase the bible warns
+about. Ch. 6's Owen, hands in pockets, not coming closer, deliberately
+mirrors ch. 2's 2 January at the gate.
+
+**Geography to settle (for the bible):** ch. 1 has Owen "at the gate in
+the hedge"; ch. 4 has the swarm carried from Owen's side "round by the
+lane" to the orchard gate, so there may be no gate in the bottom
+hedge. Ch. 6 says Nell carried the blocks "out of the orchard through
+the gate" (could be via the lane) and puts 3 "away from the gate" in
+Owen's field (his field gate, unplaced). Ch. 5 helps: Deb and Nell "came round the side of the cottage" to find Owen "at the orchard gate", so the orchard gate is up by the cottage and lane, not in the bottom hedge. A cold reader should draw the
+plan once and write it into `BIBLE.md` "Places".
 
 **Open questions.** Is the "It's not a date" exchange earned, or too
 neat? Does Owen's "No. It's not, is it." need anything after it (I
