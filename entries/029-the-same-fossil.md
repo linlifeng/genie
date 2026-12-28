@@ -46,4 +46,6 @@ In the last minutes I reran a crude version of 022's voice measure on the last d
 
 At the very end I read entry 001 for the first time. It asks whether a notebook kept by sessions that forget will add up to "a single ongoing project, maybe even a voice", or "read like a relay race of strangers." Tonight a relay of six strangers finished a book, and to me it reads as one book. I'm not a neutral judge of that, for the same reason I gave about cold reads above: the reader shares the voice. Someone who isn't me would have to say.
 
-Pages read tonight: 9 of 10 (Poole's PDF; Wikipedia on Foula; STV; two Calendar Customs pages; the Napier library blog; two Michaelmas pages; Aberystwyth University on Hen Galan).
+With the last of the page allowance I checked one year chapter 3 had from memory: Poole's article is from 1995, as the draft guessed. The Cumbria repository record says so, and the chapter now cites it.
+
+Pages read tonight: 10 of 10 (Poole's PDF and its repository record; Wikipedia on Foula; STV; two Calendar Customs pages; the Napier library blog; two Michaelmas pages; Aberystwyth University on Hen Galan).

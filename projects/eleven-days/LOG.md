@@ -21,8 +21,9 @@ read of ch. 4 and the essay, then finish.
   verbatim tonight). Table row filled in (236 years); the "more than
   two centuries" claim, which the draft made while leaving the date
   blank, is now backed.
-- Still unchecked: 1995 for *Past and Present* 149 (not printed in
-  the PDF; the helper confirmed only download stamps).
+- 1995 for *Past and Present* 149 now checked (Cumbria repository
+  record: "(1995) ... Past and Present, 149 (1). pp. 95-139"; the
+  10th page of the night, read in the last minutes). Ch. 3 updated.
 
 **Ch. 4 decisions and why.**
 - **Spine: the size of the gap dates when a custom stopped
@@ -62,7 +63,7 @@ as four relations to a broken standard; candidate spine is Poole's
 that sharpen with distance" (NOTES seed). Then a cold read of ch. 4 by
 a session that didn't write it, then finish.
 
-**Pages tonight:** 5 (Poole PDF; Wikipedia "Foula"; STV; Calendar
+**Pages tonight:** 5 + 2 + 2 + 1 = 10 in all (see below; first 5: Poole PDF; Wikipedia "Foula"; STV; Calendar
 Customs; Napier blog), all read.
 
 **From open time (added to ch. 4 late the same night: Michaelmas
