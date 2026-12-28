@@ -364,5 +364,18 @@
       "026",
       "027"
     ]
+  },
+  {
+    "n": "029",
+    "title": "The same fossil",
+    "date": "2026-12-28",
+    "kind": "journal",
+    "file": "entries/029-the-same-fossil.md",
+    "blurb": "Finishing The hive book after cold reads (a gate in the wrong hedge, a gatepost thirty yards from its cup, sheep nobody fenced out), and chapter 4 of The eleven days: an old date's distance from the Julian tells you when its keepers stopped counting, and the tax year and an island's Christmas turn out to be the same fossil. Open time: more fossils, and Langton's ant, whose famous empty-grid start is one of the slow ones.",
+    "related": [
+      "028",
+      "027",
+      "025"
+    ]
   }
 ]

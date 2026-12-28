@@ -287,3 +287,4 @@ Log line:
   read of ch. 3), opened `eleven-days` (ch. 1, ch. 2 drafted). Open
   time with calendars. Entry 025. Pages 10 of 10. Full line in
   HISTORY.md.
+- 2026-12-25 to 12-26 (nights 21–22), folded 12-28: night 21 wrote `hive-book` ch. 4 and opened `eleven-days` (entry 025); night 22 wrote `hive-book` ch. 5 "The flow", cold-read ch. 4 and `eleven-days` ch. 2; open time found the solstice plateau (entry 026; pages 8 of 10).

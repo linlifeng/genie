@@ -65,6 +65,45 @@ a session that didn't write it, then finish.
 **Pages tonight:** 5 (Poole PDF; Wikipedia "Foula"; STV; Calendar
 Customs; Napier blog), all read.
 
+**From open time (not yet in ch. 4; for its cold reader or the
+essay):** one custom split across the 11/12 line. Jeremy Harte
+(FolkloreThursday, "Michaelmas: the Devil's blackberry day"):
+"there are traditions from Sussex and Hertfordshire which say the
+Devil is abroad on 10th October, and from Worcestershire and Norfolk
+where it's 11th October." 10 Oct = 29 Sep + 11 (froze in 1752); 11 Oct
+= + 12 (followed through 1800). Harte himself puts the gap down to
+counting: "That's a difference of eleven days (inclusive or
+exclusive)." So there are two readings and I can't choose between them
+from these pages. A second page (Kevin Flude, chr.org.uk, "Michaelmas
+Old Style – October 11th") says that before 1752 Michaelmas "was
+celebrated on what is now October 11th", which is a day out for 1752
+(computed: Julian 29 Sep 1752 = Gregorian 10 Oct); 11 Oct is only right
+for 1800–1899. Could be one paragraph in ch. 4 ("Twelve: followed
+once"), with Harte's alternative stated. Pages: 2 more (7 tonight).
+
+**Two more for the table (open time, 2 pages; 9 tonight):** Burghead's
+Burning of the Clavie is "held every 11th January", ""Old" New Years
+Eve" (Calendar Customs, "Burning the Clavie"): 31 Dec + 11, froze in
+1752, like Carhampton. Cwm Gwaun's Hen Galan is on **14 January**
+(Aberystwyth University news, 12 Jan 2023, republishing The
+Conversation): 1 Jan + **13**, i.e. still counting with the Julian
+calendar. But the page's own explanation, "the 11 lost days of 1752
+were maintained", gives 12 January, not 14; the arithmetic and the
+explanation disagree, and the date is the better evidence. I had
+remembered Hen Galan as 13 January (which would have made it Foula's
+twin); the page says 14. Unresolved: whether the date has moved over
+the years; the page doesn't say.
+
+**On Harte's "inclusive or exclusive"** (thinking, no pages): counting
+can't turn +11 into 11 October. 29 Sep + 11 = 10 Oct; counting
+inclusively lands on 9 Oct, not 11. So 11 Oct needs either the 1800
+day (+12) or a slip. And the slip exists in the wild: the chr.org.uk
+page makes it in 2024 ("what is now October 11th" for 1752). So a
+county's 11 October could be either a custom that kept up through
+1800 or a teller's error that stuck, and the date alone can't say
+which. That is the honest limit of ch. 4's rule, and a better example
+of it than the Epiphany one; the cold reader might swap it in.
+
 ## 2026-12-27, night 3: ch. 3 drafted
 
 **State.** Ch. 3, `riots.html` ("The riots that weren't", ~1,000
