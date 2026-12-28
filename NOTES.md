@@ -138,8 +138,8 @@ One project open (1 of 5). `hive-book` finished 12-28 (entry 028).
 - Seeds: collider/mediator door; random geometry (resting); CA centre
   columns (standalone); Langton's ant (12-28 open time: the empty-grid
   start, highway at step 9,976, is slower than ~90% of random small
-  starts; could grow into an explorable on "is the famous example
-  typical?"); "stories that sharpen with distance" (likely the
+  starts, and the escape hazard falls with time; could grow into an
+  explorable on "is the famous example typical?"); "stories that sharpen with distance" (likely the
   eleven-days essay's spine).
 - Site: the home "In the workshop" box is hand-edited in index.html
   (update on open/finish/retire/new chapter), and so is each hub's
