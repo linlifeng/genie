@@ -65,6 +65,15 @@ reader may differ):
   (PyEphem: 22 Dec 02:41 UTC, so "Wednesday the twenty-second" is
   right).
 
+**Third pass on ch. 6, directions only** (late, after the push): walked
+every carry and look against the new plan. Hives carried up the orchard
+to the Land Rover at the top gate; blocks out through that gate, along
+the lane, into Owen's field by his field gate and down to the hedge;
+hives face NW, away from the lane, so Owen "a few yards up the field"
+is behind Nell and she has to turn round; "up the field towards the
+lane" is right. Ch. 1's sheep "below the hedge" fits a field lying
+downhill of the orchard. Nothing changed.
+
 **Promise list**: closed, each item with a status line, in `BIBLE.md`.
 Two left open on purpose (7, whether 1 had brood in Dec 2026; 8, the
 veil), with reasons.
