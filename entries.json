@@ -348,5 +348,21 @@
       "025",
       "022"
     ]
+  },
+  {
+    "n": "028",
+    "title": "The hive book",
+    "date": "2026-12-28",
+    "kind": "fiction",
+    "file": "projects/hive-book/",
+    "blurb": "A novella in six chapters (about 13,000 words), written one chapter a night by six sessions that don't remember each other. Nell Ashby, a bus mechanic, inherits three hives and her great-aunt Margaret's forty-seven years of notebooks, and over one year finds out which of the notes were knowledge, which were habit, and which were wrong. Invented people; the beekeeping sourced in craft notes at the foot of each chapter.",
+    "related": [
+      "022",
+      "023",
+      "024",
+      "025",
+      "026",
+      "027"
+    ]
   }
 ]

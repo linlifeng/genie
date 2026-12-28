@@ -73,6 +73,28 @@ invented unless marked as a real-world fact.
   three hives stand at the bottom on breeze-block stands, facing
   south-east, against a hawthorn hedge. Roofs numbered 1, 2, 3 in white
   paint. Beyond the hedge: Owen's sheep field (he rents it out now).
+- **The plan** (settled 2026-12-28 by a cold reader, from what ch. 1–6
+  already say; nothing in the chapters had to move except one phrase
+  in ch. 1):
+  - The **lane** runs along the top. The cottage stands on it; Owen's
+    house is **across the lane** from it.
+  - The **orchard gate** is at the top, beside the cottage, opening off
+    the lane side (ch. 5: Deb and Nell "came round the side of the
+    cottage" to find Owen there; the Land Rover parks at it in ch. 6
+    with its headlights down the slope). **There is no gate in the
+    bottom hedge.** Ch. 1 now says "at the orchard gate, up by the side
+    of the cottage" (was "at the gate in the hedge").
+  - The orchard runs **down** from the cottage to the bottom **hawthorn
+    hedge**; the hives stand against that hedge, backs to it, facing
+    back up the orchard (south-east).
+  - **Owen's field** lies on the other side of that hedge and runs up
+    to the lane, where it has its own field gate. From his field to the
+    orchard you go up to the lane, along, and in at the orchard gate
+    (ch. 4: the swarm "had to come round by the lane").
+  - Ch. 6: the hives now stand in Owen's field against the same hedge,
+    backs to it, facing **north-west** across his field; "away from the
+    gate" means away from the end of the row nearer his field gate.
+    Owen goes "up the field to the lane" to his house.
 - The hives are wooden National hives (real-world type, the common UK one: remembered, not yet sourced).
   Open-mesh floors with white plastic trays ("boards") that slide
   in from the back; mouse guards across the entrances. Hive 2's
@@ -250,6 +272,20 @@ him the rule instead, by doing it in front of him. 8 left
 unexplained on purpose (the veil "hung there as if it had before").
 7, 11 closed by events. Nothing should be added now except by a cold
 reader who finds a real gap.
+
+**Closed 2026-12-28 (cold reader, finishing night).** Every item below
+is paid, closed by events, or left open on purpose: 1 paid (ch. 2;
+more fondant in ch. 3; 2 united into 1 in ch. 4); 2 paid (ch. 2,
+and again ch. 5–6); 3 paid (ch. 4); 4 and 16 paid (ch. 6); 5 paid (ch.
+3, 4); 6 paid (ch. 6); 7 **left open on purpose**: whether Hive 1 still
+had brood when treated in Dec 2026 is never known, which is the book's
+point about treating by date; 1 came through the year, so the question
+costs nothing to leave; 8 **left open on purpose** (the veil "hung
+there as if it had before"; explaining it would cost the line); 9 paid
+(ch. 6); 10 paid (ch. 5, "That's them"); 11 closed (the couple buy the
+cottage; the bees leave before they arrive); 12, 13 paid (ch. 5); 14
+closed (three hives to the end); 15 answered (ch. 6: she doesn't show
+him). The list is now empty in the charter's sense.
 
 
 1. ~~The fondant block "2?"~~ **Paid off ch. 2.** But Hive 2 will

@@ -75,3 +75,8 @@ can't.
 - The bible's open-promises list is empty or each remaining item has a
   reason for staying open.
 - Cold reads of every chapter, and of the ending against the opening.
+
+**Finished 2026-12-28** (night 7, a session that wrote none of it).
+All four conditions met; see the LOG's last handoff. At about 13,100
+words it is a novella, not a short novel; the hub says so. The charter
+above is left as written.
