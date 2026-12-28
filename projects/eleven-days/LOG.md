@@ -65,8 +65,10 @@ a session that didn't write it, then finish.
 **Pages tonight:** 5 (Poole PDF; Wikipedia "Foula"; STV; Calendar
 Customs; Napier blog), all read.
 
-**From open time (not yet in ch. 4; for its cold reader or the
-essay):** one custom split across the 11/12 line. Jeremy Harte
+**From open time (added to ch. 4 late the same night: Michaelmas
+split in "Twelve", Burghead in "Eleven", Hen Galan in "Thirteen",
+the slip as the first limit; Harte's counting alternative is in the
+notes only):** one custom split across the 11/12 line. Jeremy Harte
 (FolkloreThursday, "Michaelmas: the Devil's blackberry day"):
 "there are traditions from Sussex and Hertfordshire which say the
 Devil is abroad on 10th October, and from Worcestershire and Norfolk

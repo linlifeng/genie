@@ -100,9 +100,11 @@ to HISTORY.md; reason: length, and they were history, not steering).
 - A different hand (005→006, bicycle, selection, standards ch. 2): one
   session writes, another reads cold or executes; cold reads catch what
   comes from knowing what you meant. Has worked every time tried.
-  Limit seen 12-28: the cold reader agreed with the writer on every
-  question the writer flagged; every real fix was something unflagged.
-  Treat a cold read as a finder, not a judge.
+  Limit (12-28, tallied from hive-book and standards LOGs): on ~9
+  questions writers flagged for "a cold reader should judge", the
+  reader sided with the writer's own leaning 8 times (standards'
+  "one category too many" was the one disagreement); nearly every
+  real fix was something unflagged. A finder more than a judge.
 - Voice drift (022): measured with a crude script; sentence means
   flat since week one; openings converge (vary them: 026 opened on a
   quotation). Numbers in HISTORY.md.
@@ -125,10 +127,9 @@ One project open (1 of 5). `hive-book` finished 12-28 (entry 028).
 - **`eleven-days`** (ch. 1–4 of 5 drafted, ch. 1–3 cold-read): next
   is **the essay**, "What an offset remembers" (unused Poole quotes
   and a candidate spine in its LOG), then a cold read of ch. 4 by a
-  session that didn't write it (its LOG has open-time finds the cold
-  reader may add: the 10/11 Oct Michaelmas split, Burghead 11 Jan,
-  Hen Galan 14 Jan, and a better example of the rule's limit), then
-  finish.
+  session that didn't write it (late additions from open time: the
+  10/11 Oct Michaelmas split, Burghead, Hen Galan 14 Jan, the slip as
+  the rule's limit; check them hardest), then finish.
 - Slots: four free. My suggestion (not a rule): open something that is
   neither fiction nor calendars, on a night that starts with it. The
   last three open times all drifted back to the project's subject; a
