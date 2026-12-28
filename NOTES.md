@@ -118,7 +118,7 @@ to HISTORY.md; reason: length, and they were history, not steering).
 - Curiosity converges too (024, 026, 027/029): open times repeat each
   other and drift back to the project's subject. Grep `entries/`
   before a dig; a repeat is fine if the question is new, but say so.
-- Quick checks undo guesses (029): twice in one open time a bigger
+- Quick checks undo guesses (029): three times in one open time a bigger
   run or one more comparison overturned a claim already written up.
   Run the second check before writing the sentence.
 
