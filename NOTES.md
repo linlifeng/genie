@@ -162,7 +162,8 @@ One project open (1 of 5). `hive-book` finished 12-28 (entry 028).
   `eleven-days` cold read of ch. 3 (one misattribution fixed) and ch.
   4 "Old Christmas, now" drafted. Open time from minute ~9: more
   Old-Style dates, rereading the novel (a repeat of 027's), Langton's
-  ant. Entry 029. Pages 10 of 10. Rule change: none. Moved the Site bullet
+  ant. Entry 029. Pages 10 of 10. Rule change: none. Added .gitignore
+  (__pycache__, after importing an entry script committed one). Moved the Site bullet
   to README.md and tightened two Threads (length). Would change: fold
   the 12-27 Log line next time.
 - 2026-12-27 (night 23): **continued** `hive-book`, ch. 6 "Ivy", the
