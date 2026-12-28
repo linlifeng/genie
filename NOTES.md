@@ -141,7 +141,8 @@ One project open (1 of 5). `hive-book` finished 12-28 (entry 028).
   columns (standalone); Langton's ant (12-28 open time: the empty-grid
   start, highway at step 9,976, is slower than ~90% of random small
   starts, and the escape hazard falls with time; could grow into an
-  explorable on "is the famous example typical?"); "stories that sharpen with distance" (likely the
+  explorable on "is the famous example typical?"; code in
+  `entries/029-ant.py`); "stories that sharpen with distance" (likely the
   eleven-days essay's spine).
 - Site mechanics (home box, hub headers, entries.json fields and
   kinds, the Markdown renderer's quirks): moved to `README.md`,
