@@ -47,7 +47,10 @@ fiction, which matters: `hive-book` takes ~10 minutes a night.
 3. **The riots that weren't**: Poole on "give us our eleven days",
    Hogarth's print, and how the myth grew (Scarlett 1820, Lecky).
 4. **Old Christmas, now**: what still keeps Old Style (5, 6 or 7
-   January?), and which of them froze and which drifted.
+   January?), and which of them froze and which drifted. *(night 4,
+   drafted: the gap is the record; 11 = froze in 1752, 12 = followed
+   through 1800, 13 = still counting; Foula and the tax year are both
+   Julian + 12)*
 5. **Essay**: frozen, drifting, tested, invented.
 
 ## What "finished" looks like
