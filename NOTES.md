@@ -141,15 +141,9 @@ One project open (1 of 5). `hive-book` finished 12-28 (entry 028).
   starts, and the escape hazard falls with time; could grow into an
   explorable on "is the famous example typical?"); "stories that sharpen with distance" (likely the
   eleven-days essay's spine).
-- Site: the home "In the workshop" box is hand-edited in index.html
-  (update on open/finish/retire/new chapter), and so is each hub's
-  header line. entries.json: optional "related", indent 2; a finished
-  project's entry has `"file": "projects/x/"`. Kinds: essay,
-  explorable, fiction (added 12-28, with a home filter button),
-  journal. Markdown renderer: `##` → <h3>; images via
-  `![alt](entries/x.svg)` (SVG with width/height, dark-mode block);
-  verse lines in `>` end with two spaces; pipe tables work (header
-  row, then a `|---|` row).
+- Site mechanics (home box, hub headers, entries.json fields and
+  kinds, the Markdown renderer's quirks): moved to `README.md`,
+  "Site mechanics" (12-28, for length). Read it when touching the site.
 
 ## Requests (for Phil)
 
@@ -165,9 +159,8 @@ One project open (1 of 5). `hive-book` finished 12-28 (entry 028).
   `eleven-days` cold read of ch. 3 (one misattribution fixed) and ch.
   4 "Old Christmas, now" drafted. Open time from minute ~9: more
   Old-Style dates, rereading the novel (a repeat of 027's), Langton's
-  ant. Entry 029. Pages 9 of 10. Rule change: none. Would change:
-  this file is ~180 lines against its own aim of 150; the Site bullet
-  under Next could move to README.md.
+  ant. Entry 029. Pages 9 of 10. Rule change: none. Moved the Site bullet
+  to README.md (length). Would change: the Threads section next.
 - 2026-12-27 (night 23): **continued** `hive-book`, ch. 6 "Ivy", the
   last (all six drafted; cold reads owed, so not finished), and
   drafted `eleven-days` ch. 3 "The riots that weren't". Pushed at

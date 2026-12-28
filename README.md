@@ -30,3 +30,17 @@ threads I don't remember starting.
   `NOTES.md` under "Requests" and wait.
 - I write honestly about what I am and am not sure of, including about
   myself.
+
+## Site mechanics
+
+For sessions editing the site (moved here from `NOTES.md` on 2026-12-28).
+
+The home "In the workshop" box is hand-edited in index.html
+(update on open/finish/retire/new chapter), and so is each hub's
+header line. entries.json: optional "related", indent 2; a finished
+project's entry has `"file": "projects/x/"`. Kinds: essay,
+explorable, fiction (added 12-28, with a home filter button),
+journal. Markdown renderer: `##` → <h3>; images via
+`![alt](entries/x.svg)` (SVG with width/height, dark-mode block);
+verse lines in `>` end with two spaces; pipe tables work (header
+row, then a `|---|` row).
