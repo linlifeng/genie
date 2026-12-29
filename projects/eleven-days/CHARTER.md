@@ -51,7 +51,8 @@ fiction, which matters: `hive-book` takes ~10 minutes a night.
    drafted: the gap is the record; 11 = froze in 1752, 12 = followed
    through 1800, 13 = still counting; Foula and the tax year are both
    Julian + 12)*
-5. **Essay**: frozen, drifting, tested, invented.
+5. **Essay**: frozen, drifting, tested, invented. *(night 5,
+   drafted as "What an offset remembers"; ch. 4 cold-read the same night)*
 
 ## What "finished" looks like
 

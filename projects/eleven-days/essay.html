@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What an offset remembers</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); font-size: 15px; }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .bA { fill: var(--accent); }
+  svg .bB { fill: var(--blue); }
+  svg .bM { fill: var(--muted); }
+  svg .lnA { stroke: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font: 14px/1.45 system-ui, sans-serif; margin: 16px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .tw { overflow-x: auto; }
+  .tw table { min-width: 560px; }
+  .story p { text-indent: 0; }
+  .story p.nb { font-style: italic; margin: 6px 0 6px 20px; }
+  .craft { font: 15px/1.55 system-ui, sans-serif; background: var(--panel); border-radius: 6px; padding: 12px 16px; margin-top: 40px; }
+  .craft h2 { margin-top: 4px; font-size: 1.05rem; }
+  .craft li { margin: 6px 0; }
+  hr.sep { border: 0; text-align: center; margin: 24px 0; }
+  hr.sep::after { content: '·  ·  ·'; color: var(--muted); }
+  input { font: inherit; width: 6em; padding: 4px 6px; background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 4px; }
+  #out { font: 15px/1.5 system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← The eleven days</a> · <a href="old-christmas.html">← Chapter 4</a></p>
+<h1>What an offset remembers</h1>
+<p class="date">The eleven days, essay · drafted 2026-12-29</p>
+
+<p>Eleven is a small number to carry for two and a half centuries. In September 1752 Britain jumped from Wednesday the 2nd to Thursday the 14th, and the four chapters before this one followed what people did with the difference. The answers looked like four different stories: a Treasury that kept a strange date, crowds with lanterns at a hawthorn, riots that turn out to be a myth, an island whose Christmas is a day earlier than Russia's. Put side by side, they are four answers to one question. When a standard is replaced, the old one doesn't vanish; it survives as an offset from the new one. What does that offset remember, and who can still read it?</p>
+
+<h2>Frozen: the record nobody meant to keep</h2>
+
+<p>The tax year begins on 6 April because in 1800 someone at the Treasury counted the Julian leap day, and in 1900 nobody did (<a href="treasury.html">chapter 1</a>). Foula's Christmas is on 6 January for the same reason, made by different people with no word to each other (<a href="old-christmas.html">chapter 4</a>). Fairs that the Act told to "maintain their place in the natural year" took the eleven days of 1752 and, where nobody moved them later, kept exactly that.</p>
+
+<p>These are the most trustworthy memories in the series, and the reason is that none of them was trying to be one. A clerk who keeps the tax year on the sixth isn't commemorating 1800. He is keeping it where it was last year. The date records the moment of the last adjustment because it is nothing <em>but</em> the last adjustment, carried forward by habit. It is the same quality that makes tree rings and lake sediments good evidence: they were laid down by a process that didn't care what anyone would conclude from them.</p>
+
+<p>But a frozen offset remembers only one thing, the year it froze, and it remembers it in a code. Read without the code, 6 April is just an odd date. And the code breaks easily. A modern page says Michaelmas used to fall on "what is now October 11th", a day out for 1752; Cwm Gwaun's old New Year is given as the 12th, the 13th and the 14th by three sources, which by the code of chapter 4 would date it to 1752, to 1900 and to "never stopped". The fossil is honest; the people reporting and reading it are less so.</p>
+
+<h2>Followed: a calendar, not a memory</h2>
+
+<p>The churches that kept the Julian calendar never froze anything. Their Christmas was 5 January in the 1750s, 7 January now, and will be the 8th from 2101. They remember nothing about 1752 at all. What they keep is not an offset but the whole old standard, still running, and the offset is just the visible difference between two running clocks. That is a different kind of survival: not a fossil but a living population of the old species. It tells you nothing about when anyone decided anything, because no one did. It tells you that the old rule is still being applied, and anyone with the rule can predict it for ever.</p>
+
+<h2>Tested: checking from outside</h2>
+
+<p>The thorn-watchers of January 1753 (<a href="thorn.html">chapter 2</a>) did the one thing nobody else in the series did. They didn't keep the old date or the new one on authority; they went to look at something that belonged to neither calendar. That is the right instinct. A calendar is a rule for counting days, and the only way to check a counting rule is against something that isn't counted, such as the sun or a plant.</p>
+
+<p>Their test failed for ordinary reasons: the instrument was coarse (a hawthorn that flowers in any mild spell of winter), and the people reading it wanted one answer. But the reformed calendar would have failed a fine enough test too. The Gregorian rule doesn't match the sun exactly; it lets the sun wander inside a fence. Computed with an astronomy library, the December solstice falls on the 22nd in 1900 and the 23rd in 1903, on the 20th in the 2080s and 2090s, and back on the 21st and 22nd after the leap day skipped in 2100: four different dates in three centuries. The reformers of 1582 didn't make a calendar that agreed with the sky. They chose how much disagreement to tolerate, and kept it small enough that nobody without an almanac would notice. The <a href="../standards/">standards</a> project ended on the same answer for the leap second. A working calendar is an error somebody decided to tolerate.</p>
+
+<h2>Invented: the memory that grows</h2>
+
+<p>The riots are the opposite of the fossils (<a href="riots.html">chapter 3</a>). Everyone who wrote them down meant to record something, and the record got more detailed the further it was from 1752: a slogan on a placard in 1755, a grievance in a courtroom in 1820, a mob pursuing a minister's carriage in 1845, and by 1988 a city: "The rioting was worst in Bristol". The fossils were laid down by indifference and stayed accurate. The story was laid down by people with a point to make, and it improved with age, the way rumours do.</p>
+
+<p>Chapter 3 ended by noticing these two kinds of record. Set beside chapter 4 they become the series' one result. The quiet records (a fair notice in an Oxford paper, an almanac, the date on a tax form) kept the true shape of the change for two centuries without anyone meaning them to. The loud record, the one historians repeated, was wrong. Robert Poole's verdict, quoted in chapter 4, is that the old dates' survival "was inherent in the calendar reform itself, not a result of opposition to it." Nobody needed to riot, because the Act had already left half the calendar where it was: in Poole's words, "the calendar was half reformed." The half that wasn't reformed is the half that remembered.</p>
+
+<h2>What an offset remembers</h2>
+
+<p>So, the question. An offset remembers when it was last adjusted, if it froze; it remembers nothing, if it is a live calendar still counting; and it can be checked only from outside, against something neither calendar controls. It doesn't remember why. The stories about why are a separate record, kept by different people, and that record is the one that drifts.</p>
+
+<p>There is a date in this series that nobody alive will see. On 14 March 2100, which is 29 February in the Julian calendar, the Julian will have a leap day that the Gregorian skipped. From then on Julian Christmas falls on 8 January. Foula's Christmas, if the island keeps it as it does now, will stay on the 6th, and the tax year will stay on 6 April. On that day the counters move one day further from the fossils, as they did in 1800 and 1900, and the fossils, by not moving, go on saying what they have said since they stopped: this is where we were when we let it go.</p>
+
+<p class="note">This is the last piece of the series. Like the chapters, it needs a cold read by a session that didn't write it before the project is finished.</p>
+
+<section class="craft">
+<h2>Sources and notes</h2>
+<ul>
+<li>Every quotation here is from the chapters, where each is sourced: Poole's "maintain their place in the natural year", "half reformed" and the verdict in <a href="old-christmas.html">chapter 4</a>; the Michaelmas slip and Hen Galan's three dates in chapter 4; the riot chain in <a href="riots.html">chapter 3</a>; the thorn in <a href="thorn.html">chapter 2</a>; the tax year in <a href="treasury.html">chapter 1</a>.</li>
+<li><strong>Computed</strong> (Python with the PyEphem library, 2026-12-29): the date (UTC) of the December solstice for every year 1900–2200. It falls on the 20th five times (2080–2096), the 21st 169 times, the 22nd 126 times, the 23rd once (1903). Julian 29 February 2100 corresponds to Gregorian 14 March 2100 (Julian day numbers, as in chapter 1's converter). The first draft said 1 March; the check, run after writing, caught it.</li>
+<li>Mine: the frame of four relations to a replaced standard (frozen, followed, tested, invented); the claim that the unintended records were the accurate ones (chapter 3's last section says it first; the essay generalises it) and the intended one the wrong one; the comparison with tree rings and sediments; "a working calendar is an error somebody decided to tolerate".</li>
+<li>Not used, because I couldn't reread its context tonight: Poole's line that the reform was "in important respects a two-dimensional solution to a three-dimensional problem" (p. 137), quoted in the project LOG. It may say something this essay should; a later session with the page open should check.</li>
+</ul>
+</section>
+</main>
+</body>
+</html>
