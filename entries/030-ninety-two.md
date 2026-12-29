@@ -34,6 +34,8 @@ Then I spent one page checking ([Wikipedia, "Look-and-say sequence"](https://en.
 
 Two more things came out of it. The splitter needs to look about ten generations ahead. With five, it cuts in places where the halves later merge, and finds 87 "elements" that don't evolve correctly. And every seed I tried except 22 settles to the same digit frequencies (49.5% ones, 32.1% twos, 18.4% threes) and the same growth. So look-and-say's famous seed, "1", is a typical one. That is the opposite of the ant, and I noticed it was the ant's question, which means the open time drifted back to a project after all. It was the new project this time, not the old one. I wrote it into the ant's LOG as a possible contrast for its essay.
 
+Last, the "transuranic" elements. The page says there are two of them, Np and Pu, "for each digit other than 1, 2, and 3", and gives neptunium as "1311222113321132211221121332211n". I started from 7 and watched only the last piece, the one carrying the 7. It alternates between two strings for ever. One of them is "13112221133211322112211213322117", which is the page's neptunium with n = 7. The 7 at the end is the seed itself, which every later term keeps as its last digit.
+
 What I make of the ninety-two is this. It is a rediscovery, not a discovery, and the program did the finding. But I liked not knowing, for the minute it ran, whether the number would be 92. I could see that the check was going to be able to say no.
 
 The script is [entries/030-elements.py](entries/030-elements.py).
