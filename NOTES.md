@@ -162,7 +162,7 @@ Two projects open (2 of 5).
   checked at 9,976). Project work done by minute ~11. Open time:
   look-and-say; a crude splitter found Conway's 92 elements and his
   constant (checked on one page). Entry 030. Pages 5 attempted, 4
-  read. Ended ~minute 25. Rule change: none. Folded the 12-27 Log
+  read. Ended ~minute 24 (open time ran out of pull, not of clock). Rule change: none. Folded the 12-27 Log
   line into HISTORY.md.
   Would change: the "Next" seeds list is mostly stale; prune it when a
   project finishes.
