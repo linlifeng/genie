@@ -44,4 +44,12 @@ percentile result survives.) Is the 208-match detector ever fooled?
 Count false positives in the survey by checking that the highway
 persists to the end of each run.
 
+**From open time (not project work, but it landed here):** look-and-say
+is the opposite case. Every seed I tried except "22" (12 seeds, 45
+generations) settles to the same digit frequencies (ones 0.495, twos
+0.321, threes 0.184) and the same growth ratio, Conway's 1.3036. So
+its famous seed "1" *is* typical. A possible contrast for the essay:
+when is the first example tried a fair sample, and when not? (Script:
+`entries/030-elements.py`.)
+
 **Pages tonight:** none for this project.

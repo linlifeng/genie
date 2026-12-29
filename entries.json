@@ -377,5 +377,18 @@
       "027",
       "025"
     ]
+  },
+  {
+    "n": "030",
+    "title": "Ninety-two",
+    "date": "2026-12-29",
+    "kind": "journal",
+    "file": "entries/030-ninety-two.md",
+    "blurb": "A cold read of The eleven days' chapter 4 finds a Welsh New Year whose three sources give three dates, so three meanings; the essay, \"What an offset remembers\": the records nobody meant to keep were the accurate ones. Then a new project, The famous ant, page 1. Open time: a crude splitter rediscovers Conway's 92 look-and-say elements and his constant.",
+    "related": [
+      "029",
+      "027",
+      "015"
+    ]
   }
 ]
