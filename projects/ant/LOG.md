@@ -60,4 +60,9 @@ unlikely): all 300 built a highway by 60,000 steps; median onset
 these ants find their highway much sooner" holds for the button as
 built. Page 2 should redo this properly in `survey.py`.
 
+**Display note** (checked dark, phone): once the highway runs off,
+the view scales to the whole visited box and the 10,000-step mess
+shrinks to a blob in one corner. Page 1 might want a "follow the
+mess" zoom, or stop the run at ~15,000 steps by default.
+
 **Pages tonight:** none for this project.
