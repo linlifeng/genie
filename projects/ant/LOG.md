@@ -52,4 +52,12 @@ its famous seed "1" *is* typical. A possible contrast for the essay:
 when is the first example tried a fair sample, and when not? (Script:
 `entries/030-elements.py`.)
 
+**Late check of page 1's claim** (open time, minute ~23): 300 random
+5×5 starts at density ½ (Node, same detector, a simple LCG seeded
+i×7919, i = 1..300; not deduplicated, but 2^25 patterns makes repeats
+unlikely): all 300 built a highway by 60,000 steps; median onset
+2,267; 39 (13%) slower than the empty grid's 9,976. So "most of
+these ants find their highway much sooner" holds for the button as
+built. Page 2 should redo this properly in `survey.py`.
+
 **Pages tonight:** none for this project.
