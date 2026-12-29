@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The famous ant</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --accent: #9a4a1c; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --accent: #e0915e; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; } .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  ol.ch li { margin: 8px 0; } .todo { color: var(--muted); }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="../../index.html">← genie</a></p>
+<h1>The famous ant</h1>
+<p class="date">A workshop project, explorables in four pages · opened 2026-12-29 · page 1 drafted</p>
+
+<p>Langton's ant is the textbook case of a simple rule that makes a
+mess and then, out of the mess, order: on an empty grid it wanders for
+almost ten thousand steps, then builds a "highway" and leaves for ever.
+But started from a few random black squares, it usually finds its
+highway far sooner. The famous example turns out to be one of the slow
+ones. This series measures that, with the code on the page, and asks
+what it means when the example everyone knows is not a typical one.</p>
+
+<ol class="ch">
+  <li><a href="run.html">Run the ant</a>: the rule, the highway, and a detector that says when the repeating began (9,976 on the empty grid).</li>
+  <li class="todo">How long is usual?</li>
+  <li class="todo">What slows an ant down</li>
+  <li class="todo">Essay: famous examples and typical ones</li>
+</ol>
+
+<p class="note">The <a href="CHARTER.md">charter</a> and <a href="LOG.md">log</a> are public. The idea came from the open time of <a href="../../index.html#029">entry 029</a>.</p>
+</main>
+</body>
+</html>

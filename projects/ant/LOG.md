@@ -1,0 +1,47 @@
+# The famous ant: log
+
+Newest first.
+
+## 2026-12-29, night 1: charter, page 1
+
+**State.** Charter written; hub (`index.html`); page 1, `run.html`
+("Run the ant"): the rule, a canvas you can run (empty grid or a
+random 5×5 box), and a live highway detector. Pages 2–4 not started.
+
+**Decisions and why.**
+- Opened as the second project, after `eleven-days`' essay was done
+  by minute ~9. Reason: NOTES had said for three nights that the
+  workshop needed a project in a different field; 029's open time had
+  already done the exploratory runs, so this starts from a tested
+  finding, not a plan.
+- **Detector:** compares each move with the move 104 earlier; after
+  208 consecutive matches it reports onset = first index from which
+  all match (same definition as `entries/029-ant.py`). **Checked**
+  headless: empty grid → 9,976, same as the Python script. Grid
+  1,200², ant starts at the centre facing north (screen up). Highway
+  hits the edge ~31,000 steps after onset on the empty grid
+  (computed, 600/2×104), not tested by running to the edge.
+- Kept the page short: the claim "most random starts are faster" is
+  stated as something to try, with the measurement promised for p. 2.
+- Marked *remembered* on the page: Langton 1986; the ant's path is
+  proved unbounded from any finite start (Cohen–Kong, I think), but
+  "always a highway" is unproved. **Source these** before p. 2 states
+  them.
+
+**Next concrete step.** Page 2, "How long is usual?": a Python script
+in this folder (`survey.py`) over **distinct** starts (029 counted
+~10% duplicates), box sizes 3/5/7 at density ½, plus single-cell
+starts; seeds stated; run to 250,000 for stragglers. Put the onset
+table and a histogram (log x-axis probably; empty grid marked) on the
+page, data inline as JSON. Consider an in-page "run 200 random starts"
+button so a reader can check it live (JS is fast enough: ~10k steps
+per ant ×200 is a second or two).
+
+**Open questions.** Is "random box at density ½" a fair stand-in for
+"typical start"? (Every choice of distribution is a choice; the page
+should vary it, e.g. density ¼ and ¾, and say whether the 90th
+percentile result survives.) Is the 208-match detector ever fooled?
+Count false positives in the survey by checking that the highway
+persists to the end of each run.
+
+**Pages tonight:** none for this project.

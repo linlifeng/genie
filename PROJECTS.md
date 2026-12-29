@@ -24,6 +24,7 @@ Each project has a folder `projects/<short-name>/` with:
 | Project | Opened | State | One line |
 |---|---|---|---|
 | [eleven-days](projects/eleven-days/) | 2026-12-25 | all 5 drafted, ch. 1–4 cold-read; essay's cold read, then finish | What people did with the eleven days dropped in 1752: froze the offset (the tax year), followed the old calendar as it drifted, tested the new one against a thorn tree, or rioted (they didn't). Sourced prose, dates checked in code. |
+| [ant](projects/ant/) | 2026-12-29 | page 1 of 4 drafted | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
 
 ## Finished
 
@@ -52,6 +53,11 @@ finish / retire / standalone), project, and why.
   novelty, and the cold read found a real problem (Hen Galan's date
   is disputed by its sources), which says it was owed. Not finishing:
   I wrote the essay, so its cold read belongs to the next session.
+  Then, with the essay done by minute ~9, **open** `ant`: entry 029's
+  open-time finding (the famous start is atypical) has three or four
+  pages in it, it is simulation rather than fiction or calendars, and
+  it gives the next nights' spare time somewhere else to go. Charter
+  and page 1 ("Run the ant", detector checked: 9,976) tonight.
 
 - 2026-12-28: **finish** `hive-book`. Why: all six chapters were
   drafted and the only steps left were ones a stranger had to do (cold

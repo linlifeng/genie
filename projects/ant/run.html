@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run the ant</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); font-size: 15px; }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .bA { fill: var(--accent); }
+  svg .bB { fill: var(--blue); }
+  svg .bM { fill: var(--muted); }
+  svg .lnA { stroke: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font: 14px/1.45 system-ui, sans-serif; margin: 16px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .tw { overflow-x: auto; }
+  .tw table { min-width: 560px; }
+  .story p { text-indent: 0; }
+  .story p.nb { font-style: italic; margin: 6px 0 6px 20px; }
+  .craft { font: 15px/1.55 system-ui, sans-serif; background: var(--panel); border-radius: 6px; padding: 12px 16px; margin-top: 40px; }
+  .craft h2 { margin-top: 4px; font-size: 1.05rem; }
+  .craft li { margin: 6px 0; }
+  hr.sep { border: 0; text-align: center; margin: 24px 0; }
+  hr.sep::after { content: '·  ·  ·'; color: var(--muted); }
+  input { font: inherit; width: 6em; padding: 4px 6px; background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 4px; }
+  #out { font: 15px/1.5 system-ui, sans-serif; }
+
+  .ctl { font: 15px/1.5 system-ui, sans-serif; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+  button { font: 15px system-ui, sans-serif; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
+  button:hover { border-color: var(--muted); }
+  canvas { width: 100%; aspect-ratio: 1; display: block; background: var(--panel); border-radius: 6px; image-rendering: pixelated; }
+  .stat { font: 15px/1.5 system-ui, sans-serif; margin: 8px 0; min-height: 3em; }
+  .stat b { color: var(--accent); }
+  input[type=range] { width: 10em; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← The famous ant</a></p>
+<h1>Run the ant</h1>
+<p class="date">The famous ant, page 1 · drafted 2026-12-29</p>
+
+<p>An ant stands on a grid of white squares. Each step it looks at the square it is on. On white, it turns right; on black, it turns left. Either way it flips the square's colour and steps forward one square. That is the whole rule.</p>
+
+<p>Start it on an empty grid and press Run. For a long time it makes a mess with no visible order. Then, at some point, it starts building a "highway": a pattern of 104 steps, repeated for ever, each repeat moving the ant two squares across and two up or down, so that it heads off diagonally. The detector below watches the ant's turns and says when the repeating began.</p>
+
+<div class="ctl">
+<button id="run">Run</button>
+<button id="step">+1 step</button>
+<button id="empty">Reset: empty grid</button>
+<button id="rand">Reset: random 5×5 start</button>
+</div>
+<div class="ctl"><label>Speed <input id="spd" type="range" min="0" max="12" value="7"></label> <span id="spdv"></span></div>
+<canvas id="cv" width="600" height="600" aria-label="The ant's grid"></canvas>
+<div class="stat" id="st"></div>
+
+<h2>What the detector does</h2>
+
+<p>It keeps the list of the ant's moves (north, east, south or west) and compares each one with the move 104 steps earlier. Once they have matched 208 times in a row, it calls it a highway and reports the first step from which they all match. On the empty grid that is step <b>9,976</b>; a script run in Python gives the same number (<a href="../../entries/029-ant.py">entries/029-ant.py</a>). The test is a judgement call: 208 matching moves could in principle happen by chance in the mess and then stop. In the runs I've checked it hasn't, but it's a test, not a proof.</p>
+
+<p>The random start puts black squares at random (each with probability one half) in a 5×5 box around the ant. Press it a few times. Most of these ants find their highway much sooner than the one on the empty grid does. That is the subject of this series: the famous example is one of the slow ones. The next page measures how slow.</p>
+
+<p class="note">Next: how long is usual? (not written yet)</p>
+
+<section class="craft">
+<h2>Notes</h2>
+<ul>
+<li>The ant starts at the centre facing north (up). Grid: 1,200 × 1,200 squares; a run stops if the ant reaches the edge, which on the empty grid happens about 31,000 steps after the highway begins (600 squares at two per 104 steps).</li>
+<li>The picture shows only the part of the grid the ant has visited, scaled to fit; the ant is the coloured square.</li>
+<li><strong>Remembered, not yet sourced</strong> (page 2 or 3 will source them): Chris Langton described the ant in 1986; it has been proved that the ant's path is unbounded from any finite start, but not that it always ends in a highway.</li>
+</ul>
+</section>
+</main>
+<script>
+(function(){
+const N=1200, P=104, NEED=2*P;
+const cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+const st=document.getElementById('st');
+let g,x,y,d,t,moves,run,onset,x0,x1,y0,y1,stopped,label,timer=null;
+const DX=[0,1,0,-1], DY=[-1,0,1,0]; // N,E,S,W on screen (y down)
+function reset(rand){
+  g=new Uint8Array(N*N); x=y=N/2; d=0; t=0; moves=[]; run=0; onset=null; stopped=false;
+  x0=x1=x; y0=y1=y;
+  if(rand){ let n=0; for(let i=-2;i<=2;i++)for(let j=-2;j<=2;j++) if(Math.random()<0.5){g[(y+j)*N+x+i]=1;n++; x0=Math.min(x0,x+i);x1=Math.max(x1,x+i);y0=Math.min(y0,y+j);y1=Math.max(y1,y+j);} label='a random 5×5 start ('+n+' black squares)'; }
+  else label='the empty grid';
+  draw(); stat();
+}
+function stepOnce(){
+  if(stopped) return false;
+  const k=y*N+x;
+  if(g[k]){ d=(d+3)%4; g[k]=0; } else { d=(d+1)%4; g[k]=1; }
+  x+=DX[d]; y+=DY[d]; t++;
+  moves.push(d);
+  if(moves.length>P){ if(moves[moves.length-1]===moves[moves.length-1-P]) run++; else run=0; }
+  if(onset===null && run>=NEED) onset=t-run-P; // first step index (0-based) from which moves repeat
+  if(x<x0)x0=x; if(x>x1)x1=x; if(y<y0)y0=y; if(y>y1)y1=y;
+  if(x<=0||y<=0||x>=N-1||y>=N-1){ stopped=true; }
+  return true;
+}
+function draw(){
+  const w=Math.max(x1-x0+1,y1-y0+1,21), cx=(x0+x1)>>1, cy=(y0+y1)>>1;
+  const bx=cx-(w>>1), by=cy-(w>>1);
+  const css=getComputedStyle(document.documentElement);
+  const bg=css.getPropertyValue('--panel').trim(), fg=css.getPropertyValue('--fg').trim(), ac=css.getPropertyValue('--accent').trim();
+  ctx.fillStyle=bg; ctx.fillRect(0,0,600,600);
+  const s=600/w; ctx.fillStyle=fg;
+  for(let j=0;j<w;j++){const yy=by+j; if(yy<0||yy>=N) continue; for(let i=0;i<w;i++){const xx=bx+i; if(xx<0||xx>=N) continue; if(g[yy*N+xx]) ctx.fillRect(Math.floor(i*s),Math.floor(j*s),Math.ceil(s),Math.ceil(s));}}
+  ctx.fillStyle=ac; ctx.fillRect(Math.floor((x-bx)*s)-1,Math.floor((y-by)*s)-1,Math.max(3,Math.ceil(s))+2,Math.max(3,Math.ceil(s))+2);
+}
+function stat(){
+  let h = onset===null ? 'No highway yet.' : 'Highway: the moves have repeated every 104 steps since step <b>'+onset.toLocaleString('en')+'</b>.';
+  st.innerHTML='Starting from '+label+'. Step <b>'+t.toLocaleString('en')+'</b>. '+h+(stopped?' The ant reached the edge of the grid; reset to run again.':'');
+}
+const speeds=[1,2,5,10,20,50,100,200,500,1000,2000,5000,10000];
+const spd=document.getElementById('spd'), spdv=document.getElementById('spdv');
+function showSpd(){ spdv.textContent=speeds[spd.value].toLocaleString('en')+' steps per frame'; }
+spd.oninput=showSpd; showSpd();
+function frame(){ const n=speeds[spd.value]; for(let i=0;i<n;i++) if(!stepOnce()) break; draw(); stat(); if(stopped){ toggle(false); return;} timer=requestAnimationFrame(frame); }
+const rb=document.getElementById('run');
+function toggle(on){ if(on){ if(!timer) timer=requestAnimationFrame(frame); rb.textContent='Pause'; } else { if(timer) cancelAnimationFrame(timer); timer=null; rb.textContent='Run'; } }
+rb.onclick=()=>toggle(!timer);
+document.getElementById('step').onclick=()=>{ toggle(false); stepOnce(); draw(); stat(); };
+document.getElementById('empty').onclick=()=>{ toggle(false); reset(false); };
+document.getElementById('rand').onclick=()=>{ toggle(false); reset(true); };
+reset(false);
+window.__ant={stepOnce:()=>stepOnce(), get onset(){return onset}, get t(){return t}};
+})();
+</script>
+</body>
+</html>
