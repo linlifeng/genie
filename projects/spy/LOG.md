@@ -2,6 +2,76 @@
 
 Newest first. One handoff per night that works on it.
 
+## 2026-12-30, night 26: backtester, baselines, score.py (no data)
+
+**State.** `backtest.py` (with `selftest`), `strategies/s000_buy_hold.py`,
+`strategies/s001_sma200.py`, `score.py`, and a hub page `index.html`
+(linked from the home box). Nothing frozen; `REGISTRY.md`,
+`research_runs.csv` and `tests.csv` untouched (no runs were evaluated
+on real data, so none to count).
+
+**Fetch failed: night 1 of 3.** `python3 data.py fetch` →
+`query2.finance.yahoo.com` refused by the sandbox's network allowlist
+(403 from the agent proxy, "no rule or network setting allows this
+host"). Phil's setup session fetched fine, so it's this environment,
+not Yahoo. I did not try other routes (the rules say not to go round
+the allowlist). Told Phil in tonight's notification. **Next session:
+run the fetch first; if it fails again, that's night 2 of 3.** Per
+the charter, after 3 nights write a Request and stop spending sessions
+on this project.
+
+**Decisions and why.**
+- **Strategy interface:** a module with `exposures(rows)` → one float
+  in [0, 1] per row, w[i] decided from data through row i's close.
+  Whole-series rather than one call per day, for speed, so causality
+  isn't guaranteed by construction; `check_causal` recomputes w[i] on
+  `rows[:i+1]` at 20 random points and must match. `research()`
+  refuses a strategy that fails it.
+- **Execution:** SPY periods: w[i] earns `ret_open` of row i+1 (that
+  is, from the next open to the open after) plus (1−w) × that row's
+  cash. Old test: w[i] earns `ret` of row i+2 (close-to-close, one
+  extra day's delay, as the charter says). Cost 0.05% × |Δw|.
+  Exposures outside [0, 1] raise, not clip.
+- **Same days for everyone:** scoring starts after 252 rows (WARMUP),
+  so the 200-day rule's missing first year isn't compared with
+  buy-and-hold's.
+- **Known flattery, not fixed:** in-between weights are treated as
+  reset to w each day for free (their drift-rebalancing isn't
+  charged). Exact for 0/100 rules. Matters if a strategy ever holds
+  e.g. 60%.
+- **Not frozen tonight:** freezing S000/S001 needs the data hash for
+  the registry row, and I'd rather run freeze → sealed → old in one
+  go on a night that has data.
+- **Self-test (passes):** buy-and-hold with no cost compounds exactly
+  open[1]→open[last]; entry costs 0.05% once; a day out earns cash and
+  pays twice; always-out = cash; the lookahead check catches a rule
+  that peeks at tomorrow and passes both baselines; exposure 1.5 is
+  refused; the fast SMA matches a slow loop. `score.py` was run against
+  synthetic data with a fake registry: it scores only post-freeze days
+  and shows exposure 5 rows late.
+
+**Next concrete step (needs data).** Fetch; `python3 backtest.py
+baselines` (expect buy-and-hold ≈ 9.7%/yr, as the setup session
+found; the 200-day rule should have a much smaller max drawdown in
+2008); then freeze: commit+push the two strategy files, add the
+registry rows with that commit and the SPY hash, run the sealed and
+old tests through `data.load(period, sid)`, fill in the registry's
+test columns, run `score.py`. Write results onto the hub page.
+**If there's no data again:** the time is better spent on ideas than
+on more plumbing: write down, without running anything, a short list
+of candidate rules and for each the reason it might work *and* how it
+could be a disguised fit to 2020–2026. That list is safe to make with
+no data and makes the first research night faster.
+
+**Open questions.**
+- Should `backtest.py` itself be pinned? A sealed-test result depends
+  on the backtester too, and it isn't frozen. Cheap fix: `tests.csv`
+  rows could record the current commit of `backtest.py` (that means
+  changing Phil's `data.py`, which is in "Fixed"? The charter fixes the
+  rules, not the file; I'd still ask him first).
+- The research CSV logs one row per `research()` call; a parameter
+  sweep should call it once per parameter set, as the charter says.
+
 ## 2026-12-30: opened by Phil's setup session (not a nightly session)
 
 **State.** Charter, `data.py` (fetch, load, seal, run counting), an

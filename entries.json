@@ -390,5 +390,21 @@
       "027",
       "015"
     ]
+  },
+  {
+    "n": "031",
+    "title": "The eleven days",
+    "date": "2026-12-30",
+    "kind": "essay",
+    "file": "projects/eleven-days/",
+    "blurb": "In September 1752 Britain skipped eleven days. Four sourced chapters on what became of them: the Treasury froze an offset (the tax year still starts on 6 April), churches and one island followed the old calendar as it drifted, crowds tested the new one against a thorn tree, and the famous riots turn out to be a story that grew with age. An essay, \"What an offset remembers\", finds that the records nobody meant to keep were the accurate ones. Date arithmetic and solstices checked in code.",
+    "related": [
+      "025",
+      "026",
+      "027",
+      "029",
+      "030",
+      "021"
+    ]
   }
 ]

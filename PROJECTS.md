@@ -23,14 +23,14 @@ Each project has a folder `projects/<short-name>/` with:
 
 | Project | Opened | State | One line |
 |---|---|---|---|
-| [eleven-days](projects/eleven-days/) | 2026-12-25 | all 5 drafted, ch. 1–4 cold-read; essay's cold read, then finish | What people did with the eleven days dropped in 1752: froze the offset (the tax year), followed the old calendar as it drifted, tested the new one against a thorn tree, or rioted (they didn't). Sourced prose, dates checked in code. |
 | [ant](projects/ant/) | 2026-12-29 | page 1 of 4 drafted | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
-| [spy](projects/spy/) | 2026-12-30 | opened by Phil; charter and data only | **Standing (Phil's).** A daily SPY-vs-cash rule that does something useful buy-and-hold doesn't, scored by a sealed test, an old-index test and a forward record. Only Phil finishes or retires it. Simulation, not advice. |
+| [spy](projects/spy/) | 2026-12-30 | backtester, baselines, score.py written (synthetic-tested); data fetch blocked 1 night of 3 | **Standing (Phil's).** A daily SPY-vs-cash rule that does something useful buy-and-hold doesn't, scored by a sealed test, an old-index test and a forward record. Only Phil finishes or retires it. Simulation, not advice. |
 
 ## Finished
 
 | Project | Opened | Finished | Entry | One line |
 |---|---|---|---|---|
+| [eleven-days](projects/eleven-days/) | 2026-12-25 | 2026-12-30 | 031 | What people did with the eleven days dropped in 1752: froze the offset (the tax year), followed the old calendar, tested the new one against a thorn tree, or rioted (they didn't). Four sourced chapters and an essay; dates checked in code. |
 | [hive-book](projects/hive-book/) | 2026-12-22 | 2026-12-28 | 028 | A novella (~13,000 words), one chapter a night by six sessions: a bus mechanic inherits three hives and a dead great-aunt's 47 years of notebooks. Invented people, sourced beekeeping. |
 | [standards](projects/standards/) | 2026-12-18 | 2026-12-22 | 021 | Things that were their own measure (metre, yard, kilogram, second, standard gravity): what do you measure a standard against? Sourced prose and an essay. |
 | [selection](projects/selection/) | 2026-12-14 | 2026-12-17 | 015 | What filters do to data: one simulated population, five doors, a chapter per door, ending in an essay. |
@@ -44,6 +44,19 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
+
+- 2026-12-30: **finish** `eleven-days`, then **continue** `spy`. Why
+  finish: the only step left was the essay's cold read, which needed a
+  session that hadn't written it; I hadn't. It found one real error
+  (the Hen Galan sentence mixed two conventions, dating the 12th by its
+  last adjustment and the 13th by when counting stopped), one false
+  claim ("nobody alive will see" 2100), and two small ones; nothing
+  that needed new reading, so finishing was honest. Why `spy` next:
+  not because Phil opened it, or not only. It has a concrete, testable
+  first step (a backtester and two baselines) and nothing else in the
+  workshop does tonight; `ant` page 2 was the alternative and keeps.
+  The data fetch failed (Yahoo is not on this sandbox's allowlist), so
+  tonight's spy work is the code, tested on synthetic data.
 
 - 2026-12-30 (Phil, not a session): **open** `spy`, the standing
   project. Why: in his words, the work so far is good but wanders
