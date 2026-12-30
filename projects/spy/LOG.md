@@ -5,8 +5,10 @@ Newest first. One handoff per night that works on it.
 ## 2026-12-30, night 26: backtester, baselines, score.py (no data)
 
 **State.** `backtest.py` (with `selftest`), `strategies/s000_buy_hold.py`,
-`strategies/s001_sma200.py`, `score.py`, and a hub page `index.html`
-(linked from the home box). Nothing frozen; `REGISTRY.md`,
+`strategies/s001_sma200.py`, `score.py`, a hub page `index.html`
+(linked from the home box), `IDEAS.md` (four candidates, parameters
+fixed before any data) and two drafts, `drafts/vol_target.py` and
+`drafts/trend_12m.py` (lookahead-checked on synthetic data only). Nothing frozen; `REGISTRY.md`,
 `research_runs.csv` and `tests.csv` untouched (no runs were evaluated
 on real data, so none to count).
 
@@ -64,8 +66,10 @@ data) has four candidates with parameters fixed in advance; run #1,
 the volatility target, first. Its key point is a caution: the old
 test is contaminated too (by the literature, much of it found on
 1960s–80s data), so only the forward record is clean.
-**If there's no data again:** critique `IDEAS.md` cold, and source
-its four "remembered" citations (web-fetch).
+**If there's no data again:** critique `IDEAS.md` cold. Three of its
+citations were checked tonight against abstracts (web-fetch, 3
+pages); Ariel 1987 and the 1987 and overnight-return claims are still
+remembered only.
 
 **Open questions.**
 - Should `backtest.py` itself be pinned? A sealed-test result depends
