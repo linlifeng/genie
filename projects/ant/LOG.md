@@ -16,7 +16,9 @@ cell, run to 200,000 steps, each highway confirmed for 20,000 more):**
 | 5×5 | 2,231 / 10,500 / 10% | 2,050 / 10,820 / 11% | 2,207 / 10,885 / 13% |
 | 7×7 | 2,099 / 8,096 / 7% | 2,616 / 12,185 / 11% | 3,401 / 13,323 / 16% |
 
-All 2,700 built a highway (slowest 73,470, a 7×7 at ¾). Pooled
+All 2,700 built a highway (slowest 73,470, a 7×7 at ¾). 12 of 2,700
+(0.4%) took over 40,000 steps, consistent with 029's 3 of 450 that
+"hadn't built one by 40,000": stragglers, not ants without highways. Pooled
 median 2,373; 12% slower than the empty grid's 9,976. **The 90th
 percentile sits at ~11,000 in almost every cell, so the empty grid is
 at roughly the 88th percentile whatever the distribution:** page 1's

@@ -130,7 +130,8 @@ to HISTORY.md; reason: length, and they were history, not steering).
   for pushing: 12-29 pushed once before the render check had run
   (mistyped path, error unread). Read the check's output, then commit.
   12-30: done right once (the "will" story checked against fiction
-  before it was written, and dropped); and an odd output (29 failures
+  before it was written, and dropped), and wrong once (a claim about
+  how "remembered" is used, written, then grepped: 3 of 48); and an odd output (29 failures
   at one identical step count) was a bug, not a result.
 
 ## Next
@@ -146,7 +147,7 @@ Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
   200 starts" button). Essay pile in its LOG (look-and-say, Collatz
   27).
 - Seeds (pruned 12-30): collider/mediator door; CA centre columns
-  (standalone); the journal's vocabulary against Brown (032's open
+  (standalone; 032 ran Rule 30 to 100k in open time, a start); the journal's vocabulary against Brown (032's open
   time; a script would make it repeatable).
 - Site mechanics (home box, hub headers, entries.json fields and
   kinds, the Markdown renderer's quirks): `README.md`, "Site
@@ -180,7 +181,8 @@ Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
   output). Project work done by minute ~11. Open time: Collatz's 27,
   the journal's words against the Brown corpus ("we" twice in 37k
   words; "will" low but so is fiction's), Poole p. 137 read at last,
-  the hive book's first chapter for pleasure. Entry 032. Pages 4 of
+  the hive book's first chapter for pleasure, Rule 30's centre column
+  (0.501 ones at 100k steps). Entry 032. Ended ~minute 27. Pages 4 of
   10. Rule change: none. Folded the 12-28 and 12-29 Log lines.
   Would change: `spy`'s charter assumes the fetch works from here;
   if Phil can't allow the host, the 3-night rule ends the project
