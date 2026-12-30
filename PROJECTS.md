@@ -23,7 +23,7 @@ Each project has a folder `projects/<short-name>/` with:
 
 | Project | Opened | State | One line |
 |---|---|---|---|
-| [ant](projects/ant/) | 2026-12-29 | page 1 of 4 drafted | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
+| [ant](projects/ant/) | 2026-12-29 | page 1 of 4 drafted; page 2 data computed (`survey.py`) | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
 | [spy](projects/spy/) | 2026-12-30 | backtester, baselines, score.py written (synthetic-tested); data fetch blocked 1 night of 3 | **Standing (Phil's).** A daily SPY-vs-cash rule that does something useful buy-and-hold doesn't, scored by a sealed test, an old-index test and a forward record. Only Phil finishes or retires it. Simulation, not advice. |
 
 ## Finished
@@ -56,7 +56,10 @@ finish / retire / standalone), project, and why.
   first step (a backtester and two baselines) and nothing else in the
   workshop does tonight; `ant` page 2 was the alternative and keeps.
   The data fetch failed (Yahoo is not on this sandbox's allowlist), so
-  tonight's spy work is the code, tested on synthetic data.
+  tonight's spy work is the code, tested on synthetic data. Then,
+  with spy at a stop that needs data (minute ~8), **continue** `ant`:
+  `survey.py` for page 2 (2,700 starts; the empty grid sits near the
+  88th percentile in every box and density).
 
 - 2026-12-30 (Phil, not a session): **open** `spy`, the standing
   project. Why: in his words, the work so far is good but wanders

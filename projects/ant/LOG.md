@@ -2,6 +2,53 @@
 
 Newest first.
 
+## 2026-12-30, night 2: survey.py (page 2's data; page not written)
+
+**State.** `survey.py` and its output `survey.json` (all onsets,
+inline-ready). Page 2 itself not written. Hub unchanged.
+
+**Result (computed tonight, seed 20261230, 300 distinct starts per
+cell, run to 200,000 steps, each highway confirmed for 20,000 more):**
+
+| box | p=¼ median / p90 / % slower than empty | p=½ | p=¾ |
+|---|---|---|---|
+| 3×3 | 2,374 / 11,383 / 13% | 2,373 / 11,380 / 13% | 2,070 / 11,149 / 12% |
+| 5×5 | 2,231 / 10,500 / 10% | 2,050 / 10,820 / 11% | 2,207 / 10,885 / 13% |
+| 7×7 | 2,099 / 8,096 / 7% | 2,616 / 12,185 / 11% | 3,401 / 13,323 / 16% |
+
+All 2,700 built a highway (slowest 73,470, a 7×7 at ¾). Pooled
+median 2,373; 12% slower than the empty grid's 9,976. **The 90th
+percentile sits at ~11,000 in almost every cell, so the empty grid is
+at roughly the 88th percentile whatever the distribution:** page 1's
+"one of the slow ones" survives varying box and density (the charter's
+open question). Mild trend: the 7×7 at ¾ is slowest (median 3,401).
+
+**Decisions and why.**
+- "Distinct" means within a cell. 3×3 boxes have 512 patterns, so the
+  three 3×3 cells overlap each other and sampled 300 of 512 each
+  (1,377 duplicates redrawn at p=¼).
+- **A bug found and fixed tonight:** the first confirm step started
+  one period too early and called 29 real highways false positives
+  (all had been detected by step 4,096). With the fix, zero
+  detections were refuted. Those 29 had been silently dropped, which
+  had shifted medians by up to ~300; the table above is the fixed run.
+  The script now also re-searches after a refuted detection (none
+  happened).
+- Medians jump by a few hundred between neighbouring ranks (onsets
+  near the median are sparse), so quote them as "about 2,000–2,500",
+  not to four figures, on the page.
+
+**Next concrete step.** Write page 2, `usual.html`: the table, a
+histogram of the 2,700 onsets on a log x-axis with 9,976 marked (data
+inline from `survey.json`), and the "run 200 random starts" button
+(page 1's JS detector). Then source the two "remembered" claims from
+page 1 (Langton 1986; unboundedness proof) before p. 2 restates them.
+
+**Open questions.** Why would 7×7 at ¾ be slower? More black cells
+for the ant to chew through before it escapes is the obvious guess;
+page 3 ("What slows an ant down") could test it by measuring onset
+against the number of black cells, not box and density.
+
 ## 2026-12-29, night 1: charter, page 1
 
 **State.** Charter written; hub (`index.html`); page 1, `run.html`
