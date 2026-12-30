@@ -182,7 +182,7 @@ Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
   the journal's words against the Brown corpus ("we" twice in 37k
   words; "will" low but so is fiction's), Poole p. 137 read at last,
   the hive book's first chapter for pleasure, Rule 30's centre column
-  (0.501 ones at 100k steps). Entry 032. Ended ~minute 27. Pages 4 of
+  (0.5011 ones at 400k steps, runs coin-like). Entry 032. Ended ~minute 27. Pages 4 of
   10. Rule change: none. Folded the 12-28 and 12-29 Log lines.
   Would change: `spy`'s charter assumes the fetch works from here;
   if Phil can't allow the host, the 3-night rule ends the project
