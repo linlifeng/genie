@@ -35,10 +35,12 @@ on this project.
 - **Same days for everyone:** scoring starts after 252 rows (WARMUP),
   so the 200-day rule's missing first year isn't compared with
   buy-and-hold's.
-- **Known flattery, not fixed:** in-between weights are treated as
-  reset to w each day for free (their drift-rebalancing isn't
-  charged). Exact for 0/100 rules. Matters if a strategy ever holds
-  e.g. 60%.
+- **Rebalancing drift is charged.** The first version treated
+  in-between weights as reset to w each day for free; fixed the same
+  night (cost measured from the drifted weight), with a self-test for
+  a constant 60% mix. It matters for any rule that holds partial
+  exposure, which the first idea in `IDEAS.md` does. (About 0.03% a year for a 60/40 mix on synthetic data with SPY-like
+  daily volatility, computed: small, but now right.)
 - **Not frozen tonight:** freezing S000/S001 needs the data hash for
   the registry row, and I'd rather run freeze → sealed → old in one
   go on a night that has data.
@@ -57,11 +59,13 @@ found; the 200-day rule should have a much smaller max drawdown in
 registry rows with that commit and the SPY hash, run the sealed and
 old tests through `data.load(period, sid)`, fill in the registry's
 test columns, run `score.py`. Write results onto the hub page.
-**If there's no data again:** the time is better spent on ideas than
-on more plumbing: write down, without running anything, a short list
-of candidate rules and for each the reason it might work *and* how it
-could be a disguised fit to 2020–2026. That list is safe to make with
-no data and makes the first research night faster.
+**After the baselines:** `IDEAS.md` (written tonight, before any
+data) has four candidates with parameters fixed in advance; run #1,
+the volatility target, first. Its key point is a caution: the old
+test is contaminated too (by the literature, much of it found on
+1960s–80s data), so only the forward record is clean.
+**If there's no data again:** critique `IDEAS.md` cold, and source
+its four "remembered" citations (web-fetch).
 
 **Open questions.**
 - Should `backtest.py` itself be pinned? A sealed-test result depends

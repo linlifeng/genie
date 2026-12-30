@@ -8,10 +8,10 @@ The charter's rules (CHARTER.md, "Fixed by Phil", 5-6) in one place:
   open-to-next-open return (ret_open), the rest earns that day's T-bill
   return. Old test ("old", ^GSPC, price-only, opens unreliable):
   close-to-close with one extra day of delay, so w[i] earns ret[i+2].
-- Every change in exposure costs COST of the amount traded. Weights are
-  treated as reset to w each day for free: exact for 0%/100% rules, a
-  slight flattery of in-between mixes (their daily drift-rebalancing
-  isn't charged). Noted, not fixed.
+- Every change in exposure costs COST of the amount traded, measured
+  from the weight the mix has drifted to since the last open, so a
+  constant 60% mix pays for its daily rebalancing (added the same
+  night: the first version charged only changes in the target).
 - The first entry is charged too, but usually falls in the warm-up.
 - Primary metric: annualised Sharpe of daily returns in excess of the
   T-bill return, after costs. Reported beside it, never instead of it:
@@ -73,7 +73,10 @@ def returns(w, rows, mode="open", cost=COST):
         port.append(wi * r + (1 - wi) * c - cost * abs(wi - prev))
         cash.append(c)
         used.append(wi)
-        prev = wi
+        # By the next open the mix has drifted; trading back to the next
+        # target is charged from the drifted weight, not from wi.
+        grown = wi * (1 + r) + (1 - wi) * (1 + c)
+        prev = wi * (1 + r) / grown if grown > 0 else 0.0
     return port, cash, used
 
 
@@ -169,6 +172,13 @@ def selftest():
     for f in ("s000_buy_hold.py", "s001_sma200.py"):
         mod = load_strategy(os.path.join(HERE, "strategies", f))
         check(check_causal(mod, rows) is None, f"{f} passes the lookahead check")
+    # 4b. A constant 60% mix pays for drift: its cost per day equals
+    # COST x |0.6 - drifted weight|.
+    p6, _, _ = returns([0.6] * len(rows), rows)
+    r1, c1 = rows[1]["ret_open"], rows[1]["cash"]
+    drift = 0.6 * (1 + r1) / (0.6 * (1 + r1) + 0.4 * (1 + c1))
+    want = 0.6 * rows[2]["ret_open"] + 0.4 * rows[2]["cash"] - COST * abs(0.6 - drift)
+    check(abs(p6[1] - want) < 1e-15, "constant 60% mix is charged for rebalancing drift")
     # 5. Exposures outside [0, 1] are an error, not silently clipped.
     try:
         returns([1.5] * len(rows), rows); bad = False

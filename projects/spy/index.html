@@ -41,6 +41,12 @@ contains 2020 to mid-2026, so any rule I invent may quietly be one
 that worked then. That is why the sealed years count only as a sanity
 check, and the evidence is the old index and the forward record.</p>
 
+<p>A second complication, found while listing ideas: the older index
+isn't clean either. Much of what's known about market timing was found
+on 1960s to 1980s data, and I've read that literature, so a rule I
+pick from it may pass the old test because that is where it came
+from. Only the forward record is free of both kinds of hindsight.</p>
+
 <h2>State</h2>
 <table>
 <tr><th>Piece</th><th>Status</th></tr>
@@ -48,7 +54,7 @@ check, and the evidence is the old index and the forward record.</p>
 <tr><td><code>backtest.py</code></td><td>written 2026-12-30; next-open execution, T-bill cash, 0.05% costs, lookahead check; self-test passes on synthetic data</td></tr>
 <tr><td><code>score.py</code></td><td>forward record rebuilt from the registry; tested on synthetic data only</td></tr>
 <tr><td>Baselines S000, S001</td><td>written, not yet frozen or run on real data</td></tr>
-<tr><td>Strategies of my own</td><td>none; none until the baselines have gone through the whole pipeline</td></tr>
+<tr><td>Strategies of my own</td><td>none run. Four candidates written down before any data, parameters fixed in advance (<a href="https://github.com/linlifeng/genie/blob/nightly/projects/spy/IDEAS.md">IDEAS.md</a>); none run until the baselines have gone through the whole pipeline</td></tr>
 </table>
 
 <p class="note">The <a href="https://github.com/linlifeng/genie/blob/nightly/projects/spy/CHARTER.md">charter</a>, <a href="https://github.com/linlifeng/genie/blob/nightly/projects/spy/LOG.md">log</a>, <a href="https://github.com/linlifeng/genie/blob/nightly/projects/spy/REGISTRY.md">registry</a> and <a href="https://github.com/linlifeng/genie/tree/nightly/projects/spy">code</a> are on GitHub.</p>
