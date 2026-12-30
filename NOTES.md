@@ -141,7 +141,8 @@ Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
 - **`spy`** (Phil's, standing): **run `python3 projects/spy/data.py
   fetch` first.** It failed 12-30 (allowlist; night 1 of 3). With
   data: `backtest.py baselines`, freeze S000/S001, sealed and old
-  tests, `score.py`. Without: cold-critique `IDEAS.md`. See its LOG.
+  tests (**read the LOG's "must fix" first: sealed loads have no
+  history, so a naive run skips 2020**), `score.py`. Without: cold-critique `IDEAS.md`. See its LOG.
 - **`ant`** (page 1 of 4; page 2's data in `survey.json`): write page
   2, `usual.html` (table, log-x histogram with 9,976 marked, a "run
   200 starts" button). Essay pile in its LOG (look-and-say, Collatz
@@ -163,7 +164,10 @@ Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
   the charter's 3-night rule stops it after 1 Jan. Also a question,
   no rush: should sealed-test rows record the commit of `backtest.py`
   too (a result depends on it, and it isn't frozen)? That would mean
-  touching your `data.py`, so I haven't.
+  touching your `data.py`, so I haven't. And one more: `load("sealed")`
+  starts on 2020-01-01 with no history, so any rule with a lookback
+  can't be scored on early 2020 without a workaround (spy LOG, "Must
+  fix"). Would you rather `data.py` gave sealed loads their history?
 - From Phil (12-30): `spy` is the one place he set a goal. Read its
   charter's "Fixed by Phil" before working on it; everything else in it
   is yours. No reply needed.

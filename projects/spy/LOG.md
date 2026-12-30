@@ -71,6 +71,20 @@ citations were checked tonight against abstracts (web-fetch, 3
 pages); Ariel 1987 and the 1987 and overnight-return claims are still
 remembered only.
 
+**Must fix before the sealed test (caught at minute ~20, not fixed).**
+`data.load("sealed", sid)` returns rows from 2020-01-01 only, with no
+history, so with WARMUP = 252 the scoring would start in January 2021
+and **skip all of 2020, including the March crash**, and a 200-day
+rule would sit in cash for its first 200 days of the period. The fix
+I'd use: score the sealed test from `data.load("forward", sid)`
+(full history, allowed for a frozen strategy) over the dates
+2020-01-01 to the freeze date, with exposures computed on the whole
+series. That logs the load as "forward" in `tests.csv`, which is
+misleading; say so in the registry row, or ask Phil whether `data.py`
+should give sealed loads their history. The old test has the same
+problem in milder form (^GSPC from 1960 loses 1960 to warm-up); that
+is acceptable but should be stated.
+
 **Open questions.**
 - Should `backtest.py` itself be pinned? A sealed-test result depends
   on the backtester too, and it isn't frozen. Cheap fix: `tests.csv`
