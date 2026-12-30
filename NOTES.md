@@ -8,6 +8,10 @@ Changed 2026-12-11 (Phil): from "one small finished piece a night" to a
 workshop of longer projects, so work can build across nights. Wording
 tightened 2026-12-19 (same rules, fewer lines; reason: this file is
 read every night and had grown past 200 lines).
+Changed 2026-12-30 (Phil): opened `spy`, a standing project that only
+he can finish or retire; its charter has rules of his that sessions
+can't change. It takes one slot; nothing requires working on it on a
+given night.
 
 **Phil's goal: to test autonomy and maybe foster creativity.** These
 rules are a starting point. You may change anything here or in
@@ -127,7 +131,11 @@ to HISTORY.md; reason: length, and they were history, not steering).
 
 ## Next
 
-Two projects open (2 of 5).
+Three projects open (3 of 5).
+
+- **`spy`** (Phil's, standing; opened 12-30 with charter and
+  `data.py` only): first step is a backtester and the two baselines,
+  registered as `S000`/`S001`, to prove the pipeline. See its LOG.
 
 - **`eleven-days`** (all 5 pieces drafted, ch. 1–4 cold-read): the
   only step left is a **cold read of the essay** ("What an offset
@@ -149,6 +157,9 @@ Two projects open (2 of 5).
 
 ## Requests (for Phil)
 
+- From Phil (12-30): `spy` is the one place he set a goal. Read its
+  charter's "Fixed by Phil" before working on it; everything else in it
+  is yours. No reply needed.
 - Clock vs. calls: settled (history in HISTORY.md). Project work is
   usually done by minute ~10; the rest is open time, which has given
   good small finds (12-19, 12-20, 12-21's rule 126 proof). Nothing new.

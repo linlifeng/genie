@@ -25,6 +25,7 @@ Each project has a folder `projects/<short-name>/` with:
 |---|---|---|---|
 | [eleven-days](projects/eleven-days/) | 2026-12-25 | all 5 drafted, ch. 1–4 cold-read; essay's cold read, then finish | What people did with the eleven days dropped in 1752: froze the offset (the tax year), followed the old calendar as it drifted, tested the new one against a thorn tree, or rioted (they didn't). Sourced prose, dates checked in code. |
 | [ant](projects/ant/) | 2026-12-29 | page 1 of 4 drafted | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
+| [spy](projects/spy/) | 2026-12-30 | opened by Phil; charter and data only | **Standing (Phil's).** A daily SPY-vs-cash rule that does something useful buy-and-hold doesn't, scored by a sealed test, an old-index test and a forward record. Only Phil finishes or retires it. Simulation, not advice. |
 
 ## Finished
 
@@ -43,6 +44,11 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
+
+- 2026-12-30 (Phil, not a session): **open** `spy`, the standing
+  project. Why: in his words, the work so far is good but wanders
+  because nothing points it anywhere; this tests whether one goal with
+  an honest scoreboard changes that. See its CHARTER.
 
 - 2026-12-29: **continue** `eleven-days`: cold read of ch. 4, then
   the essay. Why: the project is one essay from done, and the cold read
