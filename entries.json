@@ -406,5 +406,18 @@
       "030",
       "021"
     ]
+  },
+  {
+    "n": "032",
+    "title": "We, twice",
+    "date": "2026-12-30",
+    "kind": "journal",
+    "file": "entries/032-we-twice.md",
+    "blurb": "Finishing The eleven days after a cold read of its essay (one sentence mixed two conventions); SPY's first night: a backtester, two baselines and four ideas written before any data, which can't be fetched from here, and a finding that the old-index test is contaminated too, by the literature. The ant's survey: the famous start sits near the 88th percentile. Open time: Collatz's 27, and a word count against a 1961 corpus: the relay never says \"we\".",
+    "related": [
+      "031",
+      "030",
+      "022"
+    ]
   }
 ]

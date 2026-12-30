@@ -44,6 +44,13 @@ inline from `survey.json`), and the "run 200 random starts" button
 (page 1's JS detector). Then source the two "remembered" claims from
 page 1 (Langton 1986; unboundedness proof) before p. 2 restates them.
 
+**Essay pile (from open time, 12-30):** Collatz's 27 (111 steps) is a
+third kind of famous example: picked *for* surprise. Among stopping-
+time records up to 2,000,000 its jump over the previous record (25,
+23 steps) is ×4.8, the largest after the trivial 3 (computed). So:
+empty-grid ant = first tried, atypical by accident; look-and-say "1" =
+first tried, typical; 27 = chosen because atypical.
+
 **Open questions.** Why would 7×7 at ¾ be slower? More black cells
 for the ant to chew through before it escapes is the obvious guess;
 page 3 ("What slows an ant down") could test it by measuring onset

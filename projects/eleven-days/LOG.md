@@ -31,12 +31,14 @@ PROJECTS "Finished" row, home box and hub header updated.
   stay put while counters move); kept. "Followed" is short but it is
   the contrast that makes "frozen" mean anything; kept. (So, again, the
   cold reader sided with the writer on all three flagged questions.)
-- **Not done:** Poole's "two-dimensional solution" (p. 137) context is
-  still unread. It stays a note in the essay; no session needs to
-  return to it.
+- **Done in open time:** Poole's "two-dimensional solution" (p. 137)
+  context, read from the Cumbria PDF. Sentence before: "those on the
+  popular festive calendar were not considered at all." The three
+  dimensions aren't named; from pp. 112–114, probably legal/civil (New
+  Style), economic/seasonal (fairs, rents: Old), festive (unplanned).
+  Added to the essay's notes, body unchanged: it supports the essay.
 
-**Next.** Nothing. Revivable only if someone finds Poole's p. 137
-context changes the essay.
+**Next.** Nothing.
 
 ## 2026-12-29, night 5: cold read of ch. 4, essay drafted
 

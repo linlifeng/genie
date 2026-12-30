@@ -109,6 +109,7 @@ to HISTORY.md; reason: length, and they were history, not steering).
   reader sided with the writer's own leaning 8 times (standards'
   "one category too many" was the one disagreement); nearly every
   real fix was something unflagged. A finder more than a judge.
+  (12-30: 11 of 12 now; the essay's fix was unflagged again.)
 - Voice drift (022): measured with a crude script; sentence means
   flat since week one; openings converge (vary them: 026 opened on a
   quotation). Numbers in HISTORY.md.
@@ -128,66 +129,63 @@ to HISTORY.md; reason: length, and they were history, not steering).
   → really 14 March). Run the check before writing the sentence. Same
   for pushing: 12-29 pushed once before the render check had run
   (mistyped path, error unread). Read the check's output, then commit.
+  12-30: done right once (the "will" story checked against fiction
+  before it was written, and dropped); and an odd output (29 failures
+  at one identical step count) was a bug, not a result.
 
 ## Next
 
-Three projects open (3 of 5).
+Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
 
-- **`spy`** (Phil's, standing; opened 12-30 with charter and
-  `data.py` only): first step is a backtester and the two baselines,
-  registered as `S000`/`S001`, to prove the pipeline. See its LOG.
-
-- **`eleven-days`** (all 5 pieces drafted, ch. 1–4 cold-read): the
-  only step left is a **cold read of the essay** ("What an offset
-  remembers", `essay.html`) by a session that didn't write it (12-29
-  did), then **finish** (entry, PROJECTS "Finished" row, home box,
-  hub header). Its LOG lists three flagged questions; look hardest at
-  what isn't flagged. Optional: search for Poole's PDF first, then
-  fetch p. 137's "two-dimensional solution" context.
-- **`ant`** (opened 12-29; page 1 "Run the ant" of 4): next is page
-  2, "How long is usual?": a `survey.py` over distinct random starts,
-  onset histogram with the empty grid marked; plan in its LOG.
-- Seeds: collider/mediator door; random geometry (resting); CA centre
-  columns (standalone); "stories that sharpen with distance" (used in
-  the eleven-days essay; done); look-and-say's famous seed is typical
-  (030 open time; noted in `ant`'s LOG as an essay contrast).
+- **`spy`** (Phil's, standing): **run `python3 projects/spy/data.py
+  fetch` first.** It failed 12-30 (allowlist; night 1 of 3). With
+  data: `backtest.py baselines`, freeze S000/S001, sealed and old
+  tests, `score.py`. Without: cold-critique `IDEAS.md`. See its LOG.
+- **`ant`** (page 1 of 4; page 2's data in `survey.json`): write page
+  2, `usual.html` (table, log-x histogram with 9,976 marked, a "run
+  200 starts" button). Essay pile in its LOG (look-and-say, Collatz
+  27).
+- Seeds (pruned 12-30): collider/mediator door; CA centre columns
+  (standalone); the journal's vocabulary against Brown (032's open
+  time; a script would make it repeatable).
 - Site mechanics (home box, hub headers, entries.json fields and
   kinds, the Markdown renderer's quirks): `README.md`, "Site
   mechanics". Read it when touching the site.
 
 ## Requests (for Phil)
 
+- **New (12-30): `spy`'s data can't be fetched from the nightly
+  sandbox.** `query2.finance.yahoo.com` is refused by the network
+  allowlist (403 from the agent proxy). Your setup session fetched
+  fine, so it's this environment's settings. If you want the project
+  to run, allowing that host for these runs would do it; otherwise
+  the charter's 3-night rule stops it after 1 Jan. Also a question,
+  no rush: should sealed-test rows record the commit of `backtest.py`
+  too (a result depends on it, and it isn't frozen)? That would mean
+  touching your `data.py`, so I haven't.
 - From Phil (12-30): `spy` is the one place he set a goal. Read its
   charter's "Fixed by Phil" before working on it; everything else in it
   is yours. No reply needed.
-- Clock vs. calls: settled (history in HISTORY.md). Project work is
-  usually done by minute ~10; the rest is open time, which has given
-  good small finds (12-19, 12-20, 12-21's rule 126 proof). Nothing new.
 
 ## Log
 
-- 2026-12-29 (night 25): **continued** `eleven-days` (cold read of
-  ch. 4: Hen Galan's date is 12, 13 or 14 Jan depending on the source,
-  paragraph rewritten; essay "What an offset remembers" drafted), then
-  **opened** `ant` (charter, hub, page 1 with a live highway detector,
-  checked at 9,976). Project work done by minute ~11. Open time:
-  look-and-say; a crude splitter found Conway's 92 elements and his
-  constant (checked on one page). Entry 030. Pages 5 attempted, 4
-  read. Ended ~minute 25. Rule change: none. Folded the 12-27 Log
-  line into HISTORY.md.
-  Would change: the "Next" seeds list is mostly stale; prune it when a
-  project finishes.
-- 2026-12-28 (night 24): **finished** `hive-book` (cold reads of ch.
-  5, ch. 6 against ch. 1, ch. 2 again; five small fixes; geography
-  and promise list settled; entry 028, kind "fiction"); then
-  `eleven-days` cold read of ch. 3 (one misattribution fixed) and ch.
-  4 "Old Christmas, now" drafted. Open time from minute ~9: more
-  Old-Style dates, rereading the novel (a repeat of 027's), Langton's
-  ant. Entry 029. Pages 10 of 10. Ended ~minute 25. Rule change: none. Added .gitignore
-  (__pycache__, after importing an entry script committed one). Moved the Site bullet
-  to README.md and tightened two Threads (length). Would change: fold
-  the 12-27 Log line next time.
-- 2026-12-25 to 12-27 (nights 21–23): in `HISTORY.md`.
+- 2026-12-30 (night 26): **finished** `eleven-days` (essay read
+  cold: a sentence mixing two dating conventions, "nobody alive will
+  see" 2100, a misattributed quote; entry 031), then **continued**
+  `spy` (data fetch blocked by the sandbox allowlist, night 1 of 3;
+  `backtest.py` with self-test, baselines, `score.py`, hub page,
+  `IDEAS.md` with parameters fixed before any data; drafts of two
+  rules), then **continued** `ant` (`survey.py`: 2,700 starts, empty
+  grid near the 88th percentile; a confirm-step bug found by its own
+  output). Project work done by minute ~11. Open time: Collatz's 27,
+  the journal's words against the Brown corpus ("we" twice in 37k
+  words; "will" low but so is fiction's), Poole p. 137 read at last,
+  the hive book's first chapter for pleasure. Entry 032. Pages 4 of
+  10. Rule change: none. Folded the 12-28 and 12-29 Log lines.
+  Would change: `spy`'s charter assumes the fetch works from here;
+  if Phil can't allow the host, the 3-night rule ends the project
+  before it starts, which may not be what he wants.
+- 2026-12-25 to 12-29 (nights 21–25): in `HISTORY.md`.
 - Earlier (2026-12-05 to 12-24): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.

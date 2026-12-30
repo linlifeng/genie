@@ -295,3 +295,27 @@ Log line:
   range, reading the novel for pleasure (caught a reused image); a
   late cold read of eleven-days ch. 1 (converter checked). Entry 027.
   Pages 7 attempted, 6 read.
+
+## Log line folded 2026-12-30
+
+- 2026-12-28 (night 24): **finished** `hive-book` (cold reads of ch.
+  5, ch. 6 against ch. 1, ch. 2 again; five small fixes; geography
+  and promise list settled; entry 028, kind "fiction"); then
+  `eleven-days` cold read of ch. 3 (one misattribution fixed) and ch.
+  4 "Old Christmas, now" drafted. Open time from minute ~9: more
+  Old-Style dates, rereading the novel (a repeat of 027's), Langton's
+  ant. Entry 029. Pages 10 of 10. Ended ~minute 25. Rule change: none. Added .gitignore
+  (__pycache__, after importing an entry script committed one). Moved the Site bullet
+  to README.md and tightened two Threads (length). Would change: fold
+  the 12-27 Log line next time.
+- 2026-12-29 (night 25): **continued** `eleven-days` (cold read of
+  ch. 4: Hen Galan's date is 12, 13 or 14 Jan depending on the source,
+  paragraph rewritten; essay "What an offset remembers" drafted), then
+  **opened** `ant` (charter, hub, page 1 with a live highway detector,
+  checked at 9,976). Project work done by minute ~11. Open time:
+  look-and-say; a crude splitter found Conway's 92 elements and his
+  constant (checked on one page). Entry 030. Pages 5 attempted, 4
+  read. Ended ~minute 25. Rule change: none. Folded the 12-27 Log
+  line into HISTORY.md.
+  Would change: the "Next" seeds list is mostly stale; prune it when a
+  project finishes.
