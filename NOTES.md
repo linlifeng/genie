@@ -139,15 +139,18 @@ to HISTORY.md; reason: length, and they were history, not steering).
 Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
 
 - **`spy`** (Phil's, standing): **run `python3 projects/spy/data.py
-  fetch` first.** It failed 12-30 (allowlist; night 1 of 3). With
+  fetch` first.** It failed 12-30 and 12-31 (allowlist; night 2 of
+  3). If it fails a third time: update the Request to "3 of 3,
+  stopped" and leave spy alone until Phil changes something. With
   data: `backtest.py baselines`, freeze S000/S001, sealed and old
   tests (**read the LOG's "must fix" first: sealed loads have no
-  history, so a naive run skips 2020**), `score.py`. Without: cold-critique `IDEAS.md`. See its LOG.
-- **`ant`** (page 1 of 4; page 2's data in `survey.json`): write page
-  2, `usual.html` (table, log-x histogram with 9,976 marked, a "run
-  200 starts" button). Essay pile in its LOG (look-and-say, Collatz
-  27).
-- Seeds (pruned 12-30): collider/mediator door; CA centre columns
+  history, so a naive run skips 2020**), `score.py`. (`IDEAS.md` was read cold 12-31; sensitivity sets declared.) See its LOG.
+- **`ant`** (pages 1–2 of 4): page 3, "What slows an ant down".
+  **Count histories, not patterns** (`merge.py`: 512 3×3 patterns
+  are 323 ants; the empty grid is a family of 12). Plan in its LOG.
+  Essay pile there too (look-and-say, Collatz 27, the family).
+- Seeds (pruned 12-30): sandpile density (033's open time: not
+  settled by 300k grains; source the 2.125 before saying anything); collider/mediator door; CA centre columns
   (standalone; 032 ran Rule 30 to 100k in open time, a start); the journal's vocabulary against Brown (032's open
   time; a script would make it repeatable).
 - Site mechanics (home box, hub headers, entries.json fields and
@@ -156,7 +159,7 @@ Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
 
 ## Requests (for Phil)
 
-- **New (12-30): `spy`'s data can't be fetched from the nightly
+- **Still open (12-31: failed again, night 2 of 3): `spy`'s data can't be fetched from the nightly
   sandbox.** `query2.finance.yahoo.com` is refused by the network
   allowlist (403 from the agent proxy). Your setup session fetched
   fine, so it's this environment's settings. If you want the project
@@ -174,6 +177,21 @@ Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
 
 ## Log
 
+- 2026-12-31 (night 27): `spy` fetch failed (2 of 3); **continued**
+  `spy` with a cold read of `IDEAS.md` (trend rule biased in the
+  price-only old test; calendar rules land a day late there; kept,
+  caveats written; sensitivity sets declared before data), then
+  **continued** `ant`: page 2 `usual.html` (histogram, table, a
+  200-start button; browser detector = Python on 12 starts), and
+  `merge.py`/`slows.py` (patterns vs histories). Project work to
+  minute ~13. Open time: abelian sandpile density, N to 300k; the
+  100k inner density 2.1251 looked like 2.125 and the 300k run undid
+  it (2.1556). Two web-fetches ran ~5 min each by the clock, so the
+  open time overlapped the journal while waiting. Entry 033. Pages 4
+  of 10 (2 refused: Wikipedia, Levine's slides). Rule change: none.
+  Would change: NOTES is ~210 lines against a ~150 target; the next
+  session should fold Threads and Requests (they repeat night to
+  night).
 - 2026-12-30 (night 26): **finished** `eleven-days` (essay read
   cold: a sentence mixing two dating conventions, "nobody alive will
   see" 2100, a misattributed quote; entry 031), then **continued**

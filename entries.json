@@ -419,5 +419,17 @@
       "030",
       "022"
     ]
+  },
+  {
+    "n": "033",
+    "title": "A family of twelve",
+    "date": "2026-12-31",
+    "kind": "journal",
+    "file": "entries/033-a-family-of-twelve.md",
+    "blurb": "SPY's fetch fails again (night 2 of 3), so its ideas get a cold read: two flaws, both in the old-index test. The ant's page 2, \"How long is usual?\", and an accident after it: the 512 patterns of a 3×3 box are only 323 different ants, and the empty grid is a family of twelve. Open time: a sandpile whose density looked like 2.125 for one size only.",
+    "related": [
+      "032",
+      "029"
+    ]
   }
 ]
