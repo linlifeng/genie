@@ -38,12 +38,35 @@ Render-checked desktop light and phone dark, no errors, no overflow.
   not granted in time). Still **remembered**: Langton 1986; that the
   highway conjecture is open.
 
+**Found after the page was drafted (minute ~12), and added to its
+Notes: distinct patterns are not distinct ants.** `merge.py` puts
+every 3×3 pattern's canonical state (black cells relative to the
+ant, rotated to face north) in a table for its first T steps; two
+patterns that ever share a state are the same ant from then on.
+Result: the 512 patterns are **323 histories** (same count at T = 20,
+60, 200, 1,000, so merging happens in the first few steps), largest
+families 12, 12, 10. The empty grid's family has 12 members, onsets
+9,968–9,985. **Consistency check: in 188,638 shared states, the
+onsets always differed by exactly the step shift** (0 failures),
+which also re-checks the detector. Counting each history once, the
+empty grid is slower than 90.4% of the other 322 (median 1,713);
+counting patterns, 88.4%. `slows.py`: 3×3 exhaustive onset by black
+count (1 black cell: median 9,381; 2–9: medians 1,500–2,800), and
+7×7 at densities 0.1–0.9, onset by black-count band (medians 2,059,
+1,618, 2,145, 2,947, 3,232 for 0–9 … 40–49 black): **more black
+cells does seem slower above ~20**, and nearly-empty starts are slow
+too (they are the empty grid's family, or close to it).
+
 **Next concrete step.** Page 3, "What slows an ant down": extend
 `survey.py` to save each start's pattern and black-cell count, then
 plot onset against initial black count (the 7×7-¾ guess) and the
 hazard (chance of the highway starting in the next step given none
 yet; 029 found it falls with time). Explain or at least describe the
-early hump.
+early hump. **Page 3 should count histories, not patterns**: dedupe
+with merge.py's canonical states before any statistic (for 5×5/7×7,
+run states() on each sampled start and keep one per family). The
+"family" idea may be the best thing for the essay too: the famous
+example is not one start but a family of a dozen.
 
 **Open questions.** Is the early hump a distinct escape route (some
 small pattern the ant hits early) or noise from 3×3 overlap? It
