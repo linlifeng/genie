@@ -93,3 +93,63 @@ Overnight-only holding (the overnight return has been most of the
 index's return in some studies, remembered): the charter executes at
 the next open and holds open to open, so a rule can't hold only
 overnight. Noted so nobody re-derives it.
+
+## Cold critique (2026-12-31, night 27, still no data)
+
+Read cold by a session that didn't write the above. Nothing here was
+run on real data; these are changes and declarations made *before*
+the first run, so they cost nothing in honesty.
+
+1. **The trend rule is biased in the old test (a real flaw).** The
+   draft compares the trailing *price* ratio with the T-bill return.
+   On SPY rows that is fine (`close` is total-return adjusted). On
+   ^GSPC rows it is price-only, so the rule compares a return *without
+   dividends* against cash, and will sit in cash more than it should
+   by roughly the dividend yield, which was several percent a year in
+   1960–92 (*remembered*; check against a source before quoting a
+   number). That makes the old test harder for #2 than for S001 (whose
+   signal compares price with its own average, so dividends mostly
+   cancel). Options, to be settled before the first run: (a) accept it
+   and say so in the registry row; (b) compare the price ratio with 1
+   instead of with cash (the "is it up on the year" rule: drops the
+   cash hurdle, but the two tests still differ by the dividend yield,
+   so it fixes nothing); (c) leave cash in and
+   note that the old test is a stricter test for this rule. **My
+   pick: (c), stated in the registry row,** because changing the rule
+   to suit one test is the kind of fitting this file is meant to
+   prevent, and a harder old test is not a loophole.
+2. **Calendar rules land a day late in the old test.** The old test
+   applies w[i] to row i+2's close-to-close return (the charter's
+   extra day of delay, fixed by Phil). A rule that doesn't know which
+   test it's in can't correct for that, so #4 (turn of the month) as
+   written would, in the old test, hold days +1 to +4 rather than the
+   last day to +3. That is not the anomaly as published. Either accept
+   that the old test checks "turn of the month, a day late" (and say
+   so), or drop #4. **My pick: keep it as the deliberate example it
+   was meant to be, with this stated beside its result;** it is fourth
+   in line anyway.
+3. **Sensitivity sets, declared now (before any data).** IDEAS'
+   discipline allows at most three values per parameter, declared
+   first. Declared: #1 window {10, 20, 60} days × target {10%, 15%,
+   20%} (nine runs, all recorded, the fixed 20/15% being the one that
+   counts); #2 lookback {126, 252} days only (two, because monthly
+   checking already halves the information). Nothing else will be
+   swept.
+4. **Turnover is the vol target's likely failure mode.** A daily
+   continuous weight trades a little every day. At an average |Δw| of
+   a couple of percent a day (a guess, not computed), 0.05% × |Δw| ×
+   252 is ~0.25% a year, enough to eat a small Sharpe gain. Report
+   average daily turnover beside its result. A no-trade band would be
+   a *new* idea with its own registry entry, not a fix.
+5. **The cap matters for the cited evidence.** Moreira and Muir's
+   managed portfolios can lever up in calm spells; ours stops at 100%,
+   so in calm markets #1 is just buy-and-hold and all its effect comes
+   from cutting exposure in volatile spells. Their abstract is
+   therefore weaker support than it looks. There is also later work
+   arguing the out-of-sample gains are fragile (*remembered*:
+   Cederburg and others, around 2020; unchecked). Prior unchanged: a
+   small gain at best.
+6. Small: the vol draft's warm-up returns 0 for the first 20 rows;
+   harmless (scoring starts after 252), but the old test starts in
+   1960, so its first year is lost either way, as last night's LOG
+   said.

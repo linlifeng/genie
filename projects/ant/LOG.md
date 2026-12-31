@@ -2,6 +2,53 @@
 
 Newest first.
 
+## 2026-12-31, night 3: page 2 written
+
+**State.** `usual.html` ("How long is usual?") drafted and linked from
+the hub and from page 1: histogram of the 2,700 onsets (log x, bins
+0.1 decade, empty grid and median marked; data inline, built from
+`survey.json` by a one-off script, not kept), the table per cell, and
+a "Run 200 random starts" button (5×5, p=½) that adds the reader's
+runs as dots. Pages 3–4 not started.
+
+**Checked tonight.** The browser detector (page 1's, 208 matches)
+gives the *same onset* as `survey.py` on 12 random 5×5 starts (seed 7,
+mirrored y, since survey.py's y points up). Two browser runs of 200:
+medians 2,214 and 1,971; 12% and 11% slower than the empty grid.
+Render-checked desktop light and phone dark, no errors, no overflow.
+
+**Decisions and why.**
+- Quoted the percentile honestly: "roughly the 88th", with the range
+  84th–93rd row by row (7×7 at ¼ is the outlier, p90 = 8,096). I'd
+  first written "in every box and density" on the hub, which the
+  7×7-¼ row contradicts; fixed.
+- **The pooled histogram double-counts some 3×3 patterns** (three
+  cells sample the same 512). Said so on the page; the table is per
+  row and unaffected. If a later page pools again, dedupe first
+  (survey.json doesn't store patterns, so that means changing
+  survey.py to save them).
+- Found and noted, unexplained: **a small early hump at ~250–450
+  steps**, strongest for small/sparse boxes (54 of 300 at 3×3 ¼; 5 of
+  300 at 7×7 ¾). Candidate for page 3.
+- Sourced (web-fetch, ar5iv of Gale, Propp, Sutherland, Troubetzkoy
+  1995, "Further Travels with My Ant"): "An ant's track is always
+  unbounded", credited there to Bunimovich and Troubetzkoy, J. Stat.
+  Phys. 67 (1992) 289–302; and "after about 10,000 time-units" for
+  the empty grid. Wikipedia's page couldn't be fetched (permission
+  not granted in time). Still **remembered**: Langton 1986; that the
+  highway conjecture is open.
+
+**Next concrete step.** Page 3, "What slows an ant down": extend
+`survey.py` to save each start's pattern and black-cell count, then
+plot onset against initial black count (the 7×7-¾ guess) and the
+hazard (chance of the highway starting in the next step given none
+yet; 029 found it falls with time). Explain or at least describe the
+early hump.
+
+**Open questions.** Is the early hump a distinct escape route (some
+small pattern the ant hits early) or noise from 3×3 overlap? It
+appears in 5×5 and 7×7 rows too, so probably not only overlap.
+
 ## 2026-12-30, night 2: survey.py (page 2's data; page not written)
 
 **State.** `survey.py` and its output `survey.json` (all onsets,

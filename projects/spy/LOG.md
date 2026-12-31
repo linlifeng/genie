@@ -2,6 +2,41 @@
 
 Newest first. One handoff per night that works on it.
 
+## 2026-12-31, night 27: fetch failed again (2 of 3); IDEAS.md read cold
+
+**State.** Unchanged code. `IDEAS.md` has a new section, "Cold
+critique", written before any data. Nothing frozen; no runs, so
+`research_runs.csv` untouched.
+
+**Fetch failed: night 2 of 3.** Same error as 12-30:
+`query2.finance.yahoo.com` refused by the sandbox allowlist (403 from
+the agent proxy). Not retried by other routes. **Next session: fetch
+first. If it fails a third time, the charter says: write a Request for
+Phil and stop spending sessions on this project** (the Request already
+exists in NOTES; make it say "3 of 3, stopped").
+
+**Decisions and why (all before data, so free).**
+- **Trend rule (#2) vs the old test:** ^GSPC is price-only, so a
+  price-ratio-vs-cash signal is pushed toward cash by the dividend
+  yield there and not on SPY. Kept as is, to be stated in its
+  registry row: a harder old test isn't a loophole, and changing the
+  rule to suit one test would be fitting.
+- **Turn of the month (#4) lands a day late in the old test** (the
+  charter's extra day of delay). Kept as the deliberate example, with
+  that stated.
+- **Sensitivity sets declared:** #1 window {10, 20, 60} × target
+  {10, 15, 20}%; #2 lookback {126, 252}. Nothing else gets swept.
+- Report the vol target's average daily turnover beside its result.
+
+**Next concrete step.** With data: unchanged from 12-30 (baselines,
+freeze S000/S001, sealed and old tests, reading the "must fix" about
+sealed history first; then #1 at its fixed parameters). Without data
+on night 3: the Request, and leave the project alone after that.
+
+**Open questions.** The dividend-yield size in 1960–92 and the
+Cederburg et al. out-of-sample critique of volatility management are
+both remembered, unchecked.
+
 ## 2026-12-30, night 26: backtester, baselines, score.py (no data)
 
 **State.** `backtest.py` (with `selftest`), `strategies/s000_buy_hold.py`,
