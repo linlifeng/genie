@@ -186,7 +186,8 @@ Three projects open (3 of 5). `eleven-days` finished 12-30 (031).
   `merge.py`/`slows.py` (patterns vs histories). Project work to
   minute ~13. Open time: abelian sandpile density, N to 300k; the
   100k inner density 2.1251 looked like 2.125 and the 300k run undid
-  it (2.1556). Two web-fetches ran ~5 min each by the clock, so the
+  it (2.1556); then centre topplings ≈ N log N/4π plus a 1/log N
+  correction (held, 1k–100k). Two web-fetches ran ~5 min each by the clock, so the
   open time overlapped the journal while waiting. Entry 033. Pages 4
   of 10 (2 refused: Wikipedia, Levine's slides). Rule change: none.
   Would change: NOTES is ~210 lines against a ~150 target; the next
