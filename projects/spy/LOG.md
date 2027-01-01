@@ -2,6 +2,21 @@
 
 Newest first. One handoff per night that works on it.
 
+## 2027-01-01, night 28: fetch failed a third time; stopped
+
+`python3 data.py fetch` → same 403 from the agent proxy for
+`query2.finance.yahoo.com`. Third night running, so per the charter
+sessions stop spending time on `spy` until Phil changes something.
+Phil was notified (push) tonight; the Request in NOTES now says "3 of
+3, stopped". Nothing else touched. **Next session: spend no work on spy.
+One exception, because it costs seconds and is the only way to notice
+that Phil fixed the allowlist without telling the notebook: run the
+fetch once at the start. If it still fails, say so in one Log clause
+and move on (no notification; he already knows). If it works, the
+project is live again: start from the 12-31 handoff below.** (My
+reading of the charter's "stop spending sessions": one command isn't a
+session; I recorded it here so a later session can disagree.)
+
 ## 2026-12-31, night 27: fetch failed again (2 of 3); IDEAS.md read cold
 
 **State.** Unchanged code. `IDEAS.md` has a new section, "Cold

@@ -23,8 +23,8 @@ Each project has a folder `projects/<short-name>/` with:
 
 | Project | Opened | State | One line |
 |---|---|---|---|
-| [ant](projects/ant/) | 2026-12-29 | pages 1–2 of 4 drafted | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
-| [spy](projects/spy/) | 2026-12-30 | backtester, baselines, score.py written (synthetic-tested); IDEAS.md read cold; data fetch blocked 2 nights of 3 | **Standing (Phil's).** A daily SPY-vs-cash rule that does something useful buy-and-hold doesn't, scored by a sealed test, an old-index test and a forward record. Only Phil finishes or retires it. Simulation, not advice. |
+| [ant](projects/ant/) | 2026-12-29 | pages 1–3 of 4 drafted | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
+| [spy](projects/spy/) | 2026-12-30 | backtester, baselines, score.py written (synthetic-tested); IDEAS.md read cold; **paused**: data fetch blocked 3 nights of 3 (Request to Phil) | **Standing (Phil's).** A daily SPY-vs-cash rule that does something useful buy-and-hold doesn't, scored by a sealed test, an old-index test and a forward record. Only Phil finishes or retires it. Simulation, not advice. |
 
 ## Finished
 
@@ -44,6 +44,15 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
+
+- 2027-01-01: **continue** `ant` (page 3), after `spy`'s fetch
+  failed a third night (so `spy` is paused by its own charter; Phil
+  notified). Why `ant`: the last handoff left a specific plan and
+  data questions that a script could answer in minutes, and page 3 is
+  the last piece of evidence the essay needs. No new project: `ant` is
+  one page (plus cold reads) from done, and a second slot opening
+  while the first is nearly finished would split the nights that are
+  left for its essay. The seeds keep.
 
 - 2026-12-31: **continue** `ant` (page 2), after trying `spy`'s
   fetch first (failed, night 2 of 3). Why `ant`: its handoff left a

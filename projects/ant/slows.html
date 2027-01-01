@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What slows an ant down</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #d9d6cf; --panel: #f2f0ea; --accent: #9a4a1c; --blue: #2b5c8a; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  }
+  :root[data-theme="dark"] { --bg: #161614; --fg: #ecebe6; --muted: #9c9b95; --line: #3a3934; --panel: #201f1c; --accent: #e0915e; --blue: #7fb0e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  a { color: inherit; }
+  .back { font: 15px system-ui, sans-serif; margin: 0 0 16px; }
+  .back a { text-decoration: none; }
+  .date { color: var(--muted); font-style: italic; margin: 0 0 24px; }
+  blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  figure { margin: 24px 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 8px; }
+  .note { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); border-left: 3px solid var(--line); padding: 4px 12px; }
+  ul.src { font: 15px/1.5 system-ui, sans-serif; padding-left: 20px; }
+  svg text { font-family: system-ui, sans-serif; fill: var(--fg); font-size: 19px; }
+  svg .m { fill: var(--muted); }
+  svg .ax { stroke: var(--line); }
+  svg .bA { fill: var(--accent); }
+  svg .bB { fill: var(--blue); }
+  svg .bM { fill: var(--muted); }
+  svg .lnA { stroke: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font: 14px/1.45 system-ui, sans-serif; margin: 16px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .tw { overflow-x: auto; }
+  .tw table { min-width: 560px; }
+  .story p { text-indent: 0; }
+  .story p.nb { font-style: italic; margin: 6px 0 6px 20px; }
+  .craft { font: 15px/1.55 system-ui, sans-serif; background: var(--panel); border-radius: 6px; padding: 12px 16px; margin-top: 40px; }
+  .craft h2 { margin-top: 4px; font-size: 1.05rem; }
+  .craft li { margin: 6px 0; }
+  hr.sep { border: 0; text-align: center; margin: 24px 0; }
+  hr.sep::after { content: '·  ·  ·'; color: var(--muted); }
+  input { font: inherit; width: 6em; padding: 4px 6px; background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 4px; }
+  #out { font: 15px/1.5 system-ui, sans-serif; }
+
+  .ctl { font: 15px/1.5 system-ui, sans-serif; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+  button { font: 15px system-ui, sans-serif; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
+  button:hover { border-color: var(--muted); }
+  canvas { width: 100%; aspect-ratio: 1; display: block; background: var(--panel); border-radius: 6px; image-rendering: pixelated; }
+  .stat { font: 15px/1.5 system-ui, sans-serif; margin: 8px 0; min-height: 3em; }
+  .stat b { color: var(--accent); }
+  input[type=range] { width: 10em; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← The famous ant</a></p>
+<h1>What slows an ant down</h1>
+<p class="date">The famous ant, page 3 · drafted 2027-01-01</p>
+
+<p><a href="usual.html">Page 2</a> found that a typical random start finds its highway after about 2,000 to 2,500 steps, and that the empty grid's 9,976 is slower than roughly seven starts in eight. It left two questions. Does a start with more black squares take longer? And why do a few ants escape almost at once, in a small hump at the far left of the histogram? This page answers the first, mostly answers the second, and on the way finds a simpler way to describe the whole distribution.</p>
+
+<p>The data is a fresh run (<a href="hazard.py">hazard.py</a>): 2,000 random starts, in a 5×5 or 7×7 box, at five densities from 0.1 to 0.9, 200 of each. One correction from page 2 first. Different starting patterns can become <em>the same ant</em> within a few steps (page 2's notes), so counting patterns counts some ants twice. This time each start's first 60 steps were compared with every other's, and only one start was kept from each family that shares a state. The 2,000 patterns came to <b>1,899 different ants</b>, after twenty patterns that turned out to be the empty grid in disguise (members of its family, with onsets within a few steps of 9,976) were set aside.</p>
+
+<h2>More black squares: slower, somewhat</h2>
+
+<div class="tw"><table>
+<tr><th>black squares at the start</th><th>ants</th><th>median step the highway began</th></tr>
+<tr><td>0–9</td><td>547</td><td>1,949</td></tr>
+<tr><td>10–19</td><td>567</td><td>2,249</td></tr>
+<tr><td>20–29</td><td>385</td><td>2,591</td></tr>
+<tr><td>30–39</td><td>202</td><td>2,900</td></tr>
+<tr><td>40–49</td><td>198</td><td>3,792</td></tr>
+</table></div>
+
+<p>Yes: the median rises steadily, and the densest starts take about twice as long as the sparsest. But the spread inside each row is far wider than the differences between rows (in every row some ants finish in a few hundred steps and some take tens of thousands), so the starting mess is a nudge, not the main story. And it cannot be the empty grid's story, which starts with no black squares at all.</p>
+
+<h2>The chance of escaping, step by step</h2>
+
+<p>A better question than "how long on average" is: of the ants <em>still wandering</em> at some step, what fraction start their highway soon after? Statisticians call this the hazard. If escaping were like a coin tossed every step, the hazard would be flat, and the ant would have no memory: an ant that had wandered for 10,000 steps would be no worse off than a new one. The first chart shows what happens instead.</p>
+
+<figure>
+<svg id="ht" viewBox="0 0 640 300" role="img" aria-label="Chance of starting the highway per 1,000 steps, for ants still wandering, against step on a log scale: zero before about 170 steps, a peak near 0.38 between 300 and 1,000 steps, then falling to about 0.09 by 40,000"></svg>
+<figcaption>The escape rate per 1,000 steps among ants still wandering (escapes ÷ thousands of steps wandered, so 0.38 means about a third of the wanderers escape within the next thousand steps; each point is a range of steps, log scale; bins with fewer than 20 ants still wandering left out). 1,899 ants.</figcaption>
+</figure>
+
+<p>Nobody escapes before step 174. The hazard then climbs quickly to a peak between about 300 and 1,000 steps, at a rate of about 0.38 per thousand steps: of the ants still wandering there, roughly a third escape within the next thousand. After that it falls, and keeps falling: past 20,000 steps the rate is about 0.10, one ant in ten per thousand steps. <b>The longer an ant has wandered, the less likely it is to escape soon.</b> That is why the distribution has its long tail, and it is also the left-hand hump from page 2: a hazard that starts at zero, rises and then falls draws a hump like that on a log-scale histogram. (Page 2's hump looked sharper for small 3×3 boxes; part of that is the clumping of 3×3 patterns into families, which makes a few onsets count many times.)</p>
+
+<h2>Count new ground, not steps</h2>
+
+<p>Why would wandering longer make escape less likely? One guess: the highway has to start somewhere, and perhaps it can only start near where the ant is breaking new ground, at the edge of its mess (tested below). Early on, almost every step lands on a fresh square. Later, the mess is large and the ant spends most of its time re-treading squares it has already flipped. In these runs the number of different squares an ant has visited grows more slowly than the number of steps, roughly as steps<sup>0.74</sup>.</p>
+
+<p>So the second chart measures time differently: not in steps, but in <em>squares visited for the first time</em>.</p>
+
+<figure>
+<svg id="hv" viewBox="0 0 640 300" role="img" aria-label="Chance of starting the highway per 100 new squares visited, against squares visited on a log scale: zero before about 59 squares, then roughly flat between 0.13 and 0.20, with a dashed line at the fitted constant 0.16"></svg>
+<figcaption>The same 1,899 ants, with the hazard counted per 100 new squares visited instead of per 1,000 steps. The dashed line is a constant: one chance in 612 per new square (fitted from all 1,899 ants).</figcaption>
+</figure>
+
+<p>Measured this way, the hazard is <b>nearly flat</b>. No ant escapes before it has visited 59 squares, and the chance climbs over the next few dozen; from about 100 squares on, each new square an ant visits carries a chance of roughly <b>1 in 600</b> of being where the highway starts, and that chance barely changes as the mess grows. It drifts down a little (from about 1 in 500 at a few hundred squares to 1 in 750 past a thousand), so this is not the whole truth, but it is most of it. The ant has <em>almost</em> no memory, provided you count the right thing.</p>
+
+<p>That one number describes the whole distribution surprisingly well. If every new square carries a 1-in-612 chance, then half of all ants should need more than 463 squares, and in fact half do (the model says 51.7%, the runs say 50.0%). The chance of needing more than 1,376 squares should be 11.6%; it is 11.2%. Only in the far tail does it slip: 0.8% expected beyond 3,000 squares, 1.1% observed.</p>
+
+<h2>Where the highway starts</h2>
+
+<p>The guess that led here, that the highway starts at the edge of the mess, can be checked directly (<a href="where.py">where.py</a>). At the step each highway began, how far was the ant from the nearest square it had never visited? And, for comparison, how far was the same ant from new ground at a random moment while it was still wandering?</p>
+
+<div class="tw"><table>
+<tr><th>squares to the nearest unvisited square</th><th>1 (at the edge)</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6 or more</th></tr>
+<tr><td>when the highway began</td><td>7%</td><td>23%</td><td>59%</td><td>10%</td><td>0.4%</td><td>0</td></tr>
+<tr><td>at a random wandering step</td><td>53%</td><td>22%</td><td>10%</td><td>6%</td><td>3%</td><td>5%</td></tr>
+</table></div>
+
+<p>At first sight the guess is half right. Highways never began deep inside the mess: at random moments an ant was five or more squares from new ground about one time in twelve, but only 8 of the 1,899 highways began that far in, and none farther. Yet they also almost never began <em>at</em> the edge, where a wandering ant spends half its time. The typical highway began <b>three squares in</b>, and reached its first never-visited square 14 to 19 steps later.</p>
+
+<p>But "three squares in" turns out to be the highway's own shape, not something about the mess. A highway is a swath a few squares wide, and the ant weaves across it; even far out on open ground it is at the very edge of its track only part of the time (on the empty grid's highway, 65 of the 104 steps of each cycle). The detector dates a highway from the first step of its repeating cycle, and that step falls at a point in the cycle where the ant is at the back of its swath. Checked directly: for 65% of the 1,899 ants, the distance to new ground at the onset step is exactly the same as at the same point of the cycle forty cycles later, when the highway is far from any mess (for the empty grid: 3 squares both times). So the fair reading is that highways begin <b>right at the rim of the mess</b>, as close to new ground as a highway ever gets, and never deep inside it. The guess survives, after nearly being thrown out for the wrong reason.</p>
+
+<p>What this doesn't explain is why the chance of a highway forming should track new squares visited so closely. Starting at the rim says where to look; it doesn't say why each fresh square is worth about the same 1 in 600. That is a regularity these runs show, not something this page explains.</p>
+
+<h2>And the empty grid?</h2>
+
+<p>When the empty grid's ant starts its highway at step 9,976, it has visited <b>1,376 squares</b> (and left 716 of them black). That is more than 88.8% of the random ants needed. So the empty grid is slow in new ground too, at almost exactly the same rank as it is in steps (87.7% by steps in this sample). Counting new ground doesn't rescue it, as it might have if it had simply dawdled on old squares. It is slow because it happened to need about twice as much new ground as a typical ant before the highway appeared, and with a 1-in-612 chance per square, needing 1,376 or more is what happens about one time in nine.</p>
+
+<p>That is a plainer answer than I expected when this page was planned. Nothing in particular slows the empty grid down. Its start has no mess to chew through, and it does not stall. It is simply an unlucky draw from the same process as everything else: an ordinary ant at the 88th percentile.</p>
+
+<h2>Not a mix of fast and slow ants</h2>
+
+<p>One worry about any falling hazard: it can be an illusion of mixing. If some kinds of ant are fast and others slow, the fast ones leave early and the ants still wandering late are mostly slow ones, so the hazard falls even if no single kind of ant changes. (The <a href="../selection/">selection</a> project calls this a door: who is still in the room depends on who has left.) The test is to split the ants into groups and see whether the hazard still falls inside each.</p>
+
+<div class="tw"><table>
+<tr><th>black squares at the start</th><th colspan="4">per 1,000 steps, at steps<br>300–1k · 1k–3k · 3k–10k · 10k–30k</th><th colspan="3">per 100 new squares, at squares<br>100–300 · 300–1k · 1k–3k</th></tr>
+<tr><td>0–9 (547 ants)</td><td>0.50</td><td>0.28</td><td>0.18</td><td>0.10</td><td>0.23</td><td>0.17</td><td>0.13</td></tr>
+<tr><td>10–24 (853)</td><td>0.40</td><td>0.27</td><td>0.21</td><td>0.14</td><td>0.20</td><td>0.18</td><td>0.16</td></tr>
+<tr><td>25 or more (499)</td><td>0.25</td><td>0.24</td><td>0.18</td><td>0.12</td><td>0.13</td><td>0.16</td><td>0.14</td></tr>
+</table></div>
+
+<p>Inside every group the per-step hazard still falls, by a factor of two to five, so mixing is not the explanation. The per-square hazard is much flatter in every group; the sparsest starts show the most drift (0.23 to 0.13), and the densest starts are slow at first even per square, then settle to the same 0.14–0.16 as the others. So the black squares a start begins with do matter, but mainly early: they are a mess the ant must work through before it is breaking truly new ground.</p>
+
+<section class="craft">
+<h2>Notes</h2>
+<ul>
+<li><strong>A guess, tested after it was written.</strong> The first draft of this page said the flat per-square rate was "consistent with" the highway starting at the edge, and left the direct test for later. Running it (<a href="where.py">where.py</a>, all 1,899 kept ants, a few seconds) seemed to show the highway starts three squares <em>inside</em> the edge, not at it, and the section was rewritten to say so. A second check (also in where.py) showed the three squares are the highway's own geometry, the same at that point of the cycle out on open ground, so the section was rewritten again. Two quick checks, two reversals, the second undoing the first. "Onset" here is the first step of the repeating 104-step cycle, the same definition as pages 1 and 2; the ant is already on the highway at that step even though it hasn't yet left old ground.</li>
+<li><strong>Counting.</strong> The hazard in each bin is escapes ÷ total steps (or new squares) wandered inside the bin by the ants still wandering, so ants that escape partway through a bin count only for the part they spent in it. "Visited" means squares the ant has stood on, counting the start square; black squares placed at the start but never stood on don't count.</li>
+<li><strong>Families.</strong> Two starts are put in the same family if, at any two of their first 60 steps, they reach the same arrangement of black squares relative to the ant, facing the same way (as in <a href="merge.py">merge.py</a>); from then on they are the same ant. One start per family was kept. This can only merge ants that meet early; two that meet after step 60 would still be counted twice. Page 2's 3×3 check found all merging done within the first 20 steps.</li>
+<li><strong>The model.</strong> The "1 in 612" is the number of ants divided by the total new squares they visited beyond 59, the fewest any ant needed (the usual estimate for a constant rate). It was fitted to the same data it is checked against, so those matches are a description, not a prediction. The fair test is a fresh sample: <code>python3 hazard.py 3</code> (a different seed; 1,917 ants after dedup) against the same 1 in 612, unrefitted. Predicted 51.7%, 11.6% and 0.8% beyond 463, 1,376 and 3,000 squares; observed <b>48.9%, 10.9% and 1.4%</b>. The middle of the distribution holds up; the far tail is heavier than a constant rate allows, in both samples, which fits the slow downward drift in the second chart. (The empty grid's 1,376 squares ranks at 89.1% in the fresh sample.)</li>
+<li><strong>Reproduce:</strong> <code>python3 hazard.py</code> (seed 20261232, about 20 seconds), then <code>python3 where.py</code> (seeds 7 and 8 for the random comparison steps), print every number on this page; hazard.py also writes <a href="hazard.json">hazard.json</a>, whose bins the two charts are drawn from. 2,000 starts, none without a highway by step 200,000.</li>
+</ul>
+</section>
+<p class="note">Next: an essay on famous examples and typical ones (not written yet).</p>
+</main>
+<script>
+const D={"t": [[100, 178, 0.0203, 1899], [178, 316, 0.2904, 1896], [316, 562, 0.3832, 1821], [562, 1000, 0.3802, 1657], [1000, 1778, 0.2886, 1402], [1778, 3162, 0.2451, 1121], [3162, 5623, 0.21, 800], [5623, 10000, 0.1669, 479], [10000, 17783, 0.1289, 233], [17783, 31623, 0.1039, 88], [31623, 56234, 0.0902, 20]], "v": [[56, 100, 0.0933, 1899], [100, 178, 0.1685, 1822], [178, 316, 0.2019, 1597], [316, 562, 0.1645, 1210], [562, 1000, 0.175, 808], [1000, 1778, 0.1469, 379], [1778, 3162, 0.132, 119]], "rate": 0.1635};
+(function(){
+const NS='http://www.w3.org/2000/svg';
+function chart(id, pts, lo, hi, ticks, ymax, ystep, ylab, xlab, flat){
+  const svg=document.getElementById(id), W=640,H=300,L=56,R=20,T=16,B=60;
+  const X=v=>L+(Math.log10(v)-lo)/(hi-lo)*(W-L-R), Y=v=>H-B-v/ymax*(H-B-T);
+  function el(n,a,txt){const e=document.createElementNS(NS,n); for(const k in a) e.setAttribute(k,a[k]); if(txt!=null) e.textContent=txt; svg.appendChild(e); return e;}
+  el('line',{x1:L,x2:W-R,y1:H-B,y2:H-B,class:'ax'}); el('line',{x1:L,x2:L,y1:T,y2:H-B,class:'ax'});
+  ticks.forEach(v=>{ el('line',{x1:X(v),x2:X(v),y1:H-B,y2:H-B+5,class:'ax'}); el('text',{x:X(v),y:H-B+22,'text-anchor':'middle',class:'m'},v.toLocaleString('en')); });
+  for(let k=0;k*ystep<=ymax+1e-9;k++){ const v=k*ystep; el('text',{x:L-8,y:Y(v)+6,'text-anchor':'end',class:'m'},v.toFixed(2)); if(k) el('line',{x1:L,x2:W-R,y1:Y(v),y2:Y(v),class:'ax','stroke-dasharray':'2 4'}); }
+  el('text',{x:(L+W-R)/2,y:H-4,'text-anchor':'middle',class:'m'},xlab);
+  el('text',{x:L+6,y:T+4,class:'m'},ylab);
+  if(flat!=null) el('line',{x1:X(pts[0][0]),x2:X(pts[pts.length-1][1]),y1:Y(flat),y2:Y(flat),class:'lnA','stroke-dasharray':'6 4','stroke-width':1.5});
+  const mid=p=>Math.sqrt(p[0]*p[1]);
+  el('polyline',{points:pts.map(p=>X(mid(p))+','+Y(p[2])).join(' '),style:'fill:none;stroke:var(--blue);stroke-width:2'});
+  pts.forEach(p=>{ el('line',{x1:X(p[0]),x2:X(p[1]),y1:Y(p[2]),y2:Y(p[2]),style:'stroke:var(--blue);stroke-width:1',opacity:0.5}); el('circle',{cx:X(mid(p)),cy:Y(p[2]),r:4.5,class:'bB'}); });
+}
+chart('ht', D.t, 2, 4.85, [100,300,1000,3000,10000,30000], 0.4, 0.1, 'escapes per 1,000 steps', 'steps wandered', null);
+chart('hv', D.v, 1.6, 3.6, [50,100,300,1000,3000], 0.25, 0.05, 'escapes per 100 new squares', 'squares visited', D.rate);
+})();
+</script>
+</body>
+</html>
