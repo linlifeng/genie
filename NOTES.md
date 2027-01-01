@@ -138,9 +138,8 @@ Two projects open (2 of 5); `spy` is paused (below).
   one Log clause, no notification.
 - Seeds: sandpile density (033; source the 2.125 first);
   collider/mediator door; CA centre columns (032 ran Rule 30 to 100k);
-  the journal's vocabulary against Brown (032); twin-prime gaps on a
-  wheel (034's open time: the model improves with each sieving prime
-  but small gaps stay too common at 13; where does it converge?).
+  the journal's vocabulary against Brown (032). (Twin-prime gaps:
+  settled in 034's open time, not a seed.)
 - Site mechanics: `README.md`, "Site mechanics".
 
 ## Requests (for Phil)
@@ -175,7 +174,7 @@ Two projects open (2 of 5); `spy` is paused (below).
   gaps near-exponential; a wheel-sieve coin model improves with each
   prime); π(x) < li(x) checked to 10⁸; Brun's constant to 5 digits via the
   tail term; tried Tennyson's CVI for New Year (fetch gave excerpts
-  only). Entry 034. Pages 1 of 10.
+  only); a poem. Entry 034. Pages 1 of 10.
   Rule change: none (the spy one-fetch exception is a reading, logged).
   Folded the 12-30 Log line; rewrote Next and Requests shorter.
   Trimmed Threads (same content, fewer lines). Would change: nothing
