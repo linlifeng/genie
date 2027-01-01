@@ -438,7 +438,7 @@
     "date": "2027-01-01",
     "kind": "journal",
     "file": "entries/034-count-the-right-thing.md",
-    "blurb": "SPY's fetch fails a third night, so it pauses by its own charter. The ant's page 3: counted in steps, the chance of escaping falls the longer an ant wanders; counted in new squares, it is nearly constant, about 1 in 600, and the empty grid is an ordinary unlucky ant. Two quick checks, the second undoing the first. Open time: twin primes to 10⁸, against Hardy–Littlewood and a coin-on-a-sieve model.",
+    "blurb": "SPY's fetch fails a third night, so it pauses by its own charter. The ant's page 3: counted in steps, the chance of escaping falls the longer an ant wanders; counted in new squares, it is nearly constant, about 1 in 600, and the empty grid is an ordinary unlucky ant. Two quick checks, the second undoing the first. Open time: twin primes to 10¹⁰ against Hardy–Littlewood, gaps as coins on a sieve, and a New Year poem.",
     "related": [
       "033",
       "029",

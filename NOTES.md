@@ -171,7 +171,7 @@ Two projects open (2 of 5); `spy` is paused (below).
   (really ~3×) on reread. Project at a stop by minute ~11; then cold
   reads of pages 1 and 2 at minutes ~16–17 (one false claim on page 2). Open time
   (~minutes 11–16 and 18–22, around the writing and cold reads): twin primes to 10⁸ (Hardy–Littlewood
-  ratio 0.9999; C₂ checked to 10 digits; first pulls ahead ~1.37M;
+  ratio 0.9999, and to 10¹⁰ by segmented sieve: 27,412,679, ratio 1.00005; C₂ checked to 10 digits; first pulls ahead ~1.37M;
   gaps near-exponential; a wheel-sieve coin model improves with each
   prime, toward Hardy–Littlewood's 4-tuple counts for gaps 6 and 12, which
   match within 0.5%); π(x) < li(x) checked to 10⁸; Brun's constant to 5 digits via the
