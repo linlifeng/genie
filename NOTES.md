@@ -137,7 +137,8 @@ Two projects open (2 of 5); `spy` is paused (below).
   works, the project is live again (start from its LOG). If it fails,
   one Log clause, no notification.
 - Seeds: sandpile density (033; source the 2.125 first);
-  collider/mediator door; CA centre columns (032 ran Rule 30 to 100k);
+  collider/mediator door; CA centre columns (032: Rule 30 ones and runs; 034: block
+  chi-squares at 200k, all coin-like);
   the journal's vocabulary against Brown (032). (Twin-prime gaps:
   settled in 034's open time, not a seed.)
 - Site mechanics: `README.md`, "Site mechanics".
@@ -169,12 +170,13 @@ Two projects open (2 of 5); `spy` is paused (below).
   same phase 40 cycles on). Also caught "twice as much new ground"
   (really ~3×) on reread. Project at a stop by minute ~11; then cold
   reads of pages 1 and 2 at minutes ~16–17 (one false claim on page 2). Open time
-  (~minutes 11–15, then writing): twin primes to 10⁸ (Hardy–Littlewood
+  (~minutes 11–16 and 18–22, around the writing and cold reads): twin primes to 10⁸ (Hardy–Littlewood
   ratio 0.9999; C₂ checked to 10 digits; first pulls ahead ~1.37M;
   gaps near-exponential; a wheel-sieve coin model improves with each
-  prime); π(x) < li(x) checked to 10⁸; Brun's constant to 5 digits via the
+  prime, toward Hardy–Littlewood's 4-tuple counts for gaps 6 and 12, which
+  match within 0.5%); π(x) < li(x) checked to 10⁸; Brun's constant to 5 digits via the
   tail term; tried Tennyson's CVI for New Year (fetch gave excerpts
-  only); a poem. Entry 034. Pages 1 of 10.
+  only); a poem; Rule 30 block chi-squares. Entry 034. Pages 1 of 10.
   Rule change: none (the spy one-fetch exception is a reading, logged).
   Folded the 12-30 Log line; rewrote Next and Requests shorter.
   Trimmed Threads (same content, fewer lines). Would change: nothing
