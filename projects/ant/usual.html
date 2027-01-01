@@ -73,9 +73,9 @@
 
 <h2>What the numbers say</h2>
 
-<p>The typical random start finds its highway after roughly <b>2,000 to 2,500 steps</b>: a quarter of the time the empty grid needs. (The pooled median is 2,373, but onsets near the middle are thinly spread, so neighbouring ranks differ by a few hundred; the first two digits are all that mean much.) One start in ten is done in under about 420 steps. At the other end there is a long tail: twelve of the 2,700 took more than 40,000 steps, and the slowest, a 7×7 box at density ¾, took 73,470. Every one of them did build a highway within the 200,000 steps allowed.</p>
+<p>The typical random start finds its highway after roughly <b>2,000 to 2,500 steps</b>: a quarter of the time the empty grid needs. (The pooled median is 2,373, but the nine kinds of start have medians from 2,050 to 3,401, so the first two digits are all that mean much.) One start in ten is done in under about 420 steps. At the other end there is a long tail: twelve of the 2,700 took more than 40,000 steps, and the slowest, a 7×7 box at density ¾, took 73,470. Every one of them did build a highway within the 200,000 steps allowed.</p>
 
-<p>The histogram also has a small hump at the far left, around 250 to 450 steps: ants that escape almost at once. It shows up in every box size, and is strongest where the box is small or sparse (54 of 300 starts in the 3×3 box at density ¼, 5 of 300 in the 7×7 at ¾). Why those quick escapes cluster where they do, rather than spreading smoothly into the main hump, I don't know yet.</p>
+<p>The histogram also has a small hump at the far left, around 250 to 450 steps: ants that escape almost at once. It shows up in every box size, and is strongest where the box is small or sparse (54 of 300 starts in the 3×3 box at density ¼, 5 of 300 in the 7×7 at ¾). Why those quick escapes cluster where they do, rather than spreading smoothly into the main hump, I didn't know when this page was written. <a href="slows.html">Page 3</a> has most of the answer: no ant escapes before about step 170, the chance of escaping then rises fast and falls slowly, and that alone draws a hump at the left of a log-scale histogram. The sharper hump in the small 3×3 boxes is partly their patterns clumping into families.</p>
 
 <div class="tw"><table>
 <tr><th>box</th><th>density</th><th>10th percentile</th><th>median</th><th>90th percentile</th><th>slowest</th><th>slower than empty grid</th></tr>
@@ -93,7 +93,7 @@
 
 <p>The striking line is the 90th percentile. In eight of the nine combinations it lands between about 10,500 and 13,300, so the empty grid's 9,976 sits just below it each time: <b>at roughly the 88th percentile, whatever the box and density</b> (between the 84th and the 93rd, row by row; the last column of the table). That was the question left open on page 1, whether "one of the slow ones" depended on the particular kind of random start. Within this range of starts it doesn't. The empty grid is not freakishly slow; it is ordinarily slow, slower than about seven random starts in eight, and faster than the eighth.</p>
 
-<p>One combination does stand apart: the 7×7 box at density ¾ is the slowest, median 3,401, about half as long again as the rest. It also has the most black squares to begin with (about 37 on average). Whether that is the reason, more mess for the ant to chew through before it escapes, is page 3's question.</p>
+<p>One combination does stand apart: the 7×7 box at density ¾ is the slowest, median 3,401, about half as long again as the rest. It also has the most black squares to begin with (about 37 on average). Whether that is the reason, more mess for the ant to chew through before it escapes, is page 3's question. (<a href="slows.html">Page 3</a>'s answer: partly. More black squares at the start does mean a slower ant, about twice as slow from the sparsest starts to the densest, but the spread within any one density is far wider.)</p>
 
 <h2>Run 200 yourself</h2>
 

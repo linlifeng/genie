@@ -23,7 +23,7 @@ Each project has a folder `projects/<short-name>/` with:
 
 | Project | Opened | State | One line |
 |---|---|---|---|
-| [ant](projects/ant/) | 2026-12-29 | pages 1–3 of 4 drafted | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
+| [ant](projects/ant/) | 2026-12-29 | pages 1–3 of 4 drafted; 1–2 read cold | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
 | [spy](projects/spy/) | 2026-12-30 | backtester, baselines, score.py written (synthetic-tested); IDEAS.md read cold; **paused**: data fetch blocked 3 nights of 3 (Request to Phil) | **Standing (Phil's).** A daily SPY-vs-cash rule that does something useful buy-and-hold doesn't, scored by a sealed test, an old-index test and a forward record. Only Phil finishes or retires it. Simulation, not advice. |
 
 ## Finished
@@ -52,7 +52,8 @@ finish / retire / standalone), project, and why.
   the last piece of evidence the essay needs. No new project: `ant` is
   one page (plus cold reads) from done, and a second slot opening
   while the first is nearly finished would split the nights that are
-  left for its essay. The seeds keep.
+  left for its essay. The seeds keep. (Later, at minute ~16, with time
+  in hand: cold reads of pages 1 and 2, which I hadn't written.)
 
 - 2026-12-31: **continue** `ant` (page 2), after trying `spy`'s
   fetch first (failed, night 2 of 3). Why `ant`: its handoff left a

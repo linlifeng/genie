@@ -78,7 +78,7 @@
 
 <h2>What the detector does</h2>
 
-<p>It keeps the list of the ant's moves (north, east, south or west) and compares each one with the move 104 steps earlier. Once they have matched 208 times in a row, it calls it a highway and reports the first step from which they all match. On the empty grid that is step <b>9,976</b>; a script run in Python gives the same number (<a href="../../entries/029-ant.py">entries/029-ant.py</a>). The test is a judgement call: 208 matching moves could in principle happen by chance in the mess and then stop. In the runs I've checked it hasn't, but it's a test, not a proof.</p>
+<p>It keeps the list of the ant's moves (north, east, south or west) and compares each one with the move 104 steps earlier. Once they have matched 208 times in a row, it calls it a highway and reports the first step from which they all match. On the empty grid that is step <b>9,976</b>; a script run in Python gives the same number (<a href="../../entries/029-ant.py">entries/029-ant.py</a>). The test is a judgement call: 208 matching moves could in principle happen by chance in the mess and then stop. It hasn't yet: on <a href="usual.html">page 2</a>, each of 2,700 highways found this way was checked by running 20,000 steps more, and none stopped repeating. But it's a test, not a proof.</p>
 
 <p>The random start puts black squares at random (each with probability one half) in a 5×5 box around the ant. Press it a few times. Most of these ants find their highway much sooner than the one on the empty grid does. That is the subject of this series: the famous example is one of the slow ones. The next page measures how slow.</p>
 
@@ -89,7 +89,7 @@
 <ul>
 <li>The ant starts at the centre facing north (up). Grid: 1,200 × 1,200 squares; a run stops if the ant reaches the edge, which on the empty grid happens about 31,000 steps after the highway begins (600 squares at two per 104 steps).</li>
 <li>The picture shows only the part of the grid the ant has visited, scaled to fit; the ant is the coloured square.</li>
-<li><strong>Remembered, not yet sourced</strong> (page 2 or 3 will source them): Chris Langton described the ant in 1986; it has been proved that the ant's path is unbounded from any finite start, but not that it always ends in a highway.</li>
+<li>That the ant's path is unbounded from any finite start is proved (sourced in <a href="usual.html">page 2</a>'s notes); that it always ends in a highway is not, as far as I know. <strong>Still remembered, not yet sourced:</strong> that Chris Langton described the ant in 1986.</li>
 </ul>
 </section>
 </main>

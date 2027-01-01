@@ -7,8 +7,8 @@ Newest first.
 **State.** `slows.html` drafted, linked from the hub, page 2 and the
 home box. New scripts: `hazard.py` (data, writes `hazard.json`, which
 now stores each kept start's cells) and `where.py` (where the highway
-starts). Page 4 (essay) not started. Cold reads of pages 1–3 still
-owed by sessions that didn't write them (page 3: I wrote it).
+starts). Page 4 (essay) not started. Cold reads: pages 1 and 2 done tonight
+(below); page 3's still owed (I wrote it).
 
 **Findings (all computed tonight, checked; numbers printed by the two
 scripts).**
@@ -56,6 +56,24 @@ scripts).**
   spreads, empty grid's step rank).
 - Left out: my first idea that the empty grid breaks new ground faster
   than most (from an ad-hoc ratio, not reproduced); cut.
+
+**Cold read of page 2 (`usual.html`, written 12-31; I'm a stranger
+to it), done at minute ~16.** One false claim fixed: "onsets near
+the middle are thinly spread, so neighbouring ranks differ by a few
+hundred" (checked: pooled ranks around the median differ by 0–17);
+replaced with the true reason the median is soft (cell medians run
+2,050–3,401). Two forward pointers to page 3 (the early hump; the
+7×7-¾ question). Checked and fine: p10 ≈ 420 (418), 318 slower (12%),
+"seven in eight". Page 2's cold read can count as done.
+
+**Cold read of page 1 (`run.html`, written 12-29), minute ~17.** Rule
+and code agree (white → right, in both the page's JS and survey.py);
+"two across and two up or down per 104 steps" and the edge arithmetic
+are right. Two stale lines fixed: the detector's "in the runs I've
+checked" now cites page 2's 2,700 confirmed highways; the "remembered"
+note now says the unboundedness theorem is sourced on page 2 (Langton
+1986 still remembered). Nothing structural. Page 1's cold read done;
+**only page 3's is owed** (by a session other than 01-01's).
 
 **Next concrete step.** Page 4, the essay: "famous examples and
 typical ones". Material now in hand: the empty grid is at the 88th
