@@ -85,6 +85,16 @@ simplicity, and simplicity is not typicality). Essay pile from earlier
 LOGs: look-and-say, Collatz 27. Source Langton 1986 and the highway
 conjecture's status before the essay states them (web-fetch).
 
+**A figure worth adding to page 3** (seen in open time, not added):
+a picture of the empty grid's mess at step 9,976 with the next three
+highway periods drawn over it shows the onset square on the rim and
+the highway leaving straight out of it. It would make the "where the
+highway starts" section obvious at a glance. Code: run to 9,976 + 312
+steps, grey = visited by onset, black = black cells, blue = path
+after onset (about 20 lines of Python, or draw it in the page's JS).
+
+**Checked fact (open time, empty grid):** a built highway adds exactly 12 black cells and 22 never-visited squares per 104-step period.
+
 **Open questions.** (Answered tonight: "why ~3 squares in" was the
 highway's geometry.) Why does the per-square rate drift down (a second, slower mode? big
 messes with interior "dead" regions?) Pages 1–3 each need a cold read.

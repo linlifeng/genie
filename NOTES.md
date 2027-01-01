@@ -173,7 +173,9 @@ Two projects open (2 of 5); `spy` is paused (below).
   (~minutes 11–15, then writing): twin primes to 10⁸ (Hardy–Littlewood
   ratio 0.9999; C₂ checked to 10 digits; first pulls ahead ~1.37M;
   gaps near-exponential; a wheel-sieve coin model improves with each
-  prime); π(x) < li(x) checked to 10⁸. Entry 034. Pages 0 of 10.
+  prime); π(x) < li(x) checked to 10⁸; Brun's constant to 5 digits via the
+  tail term; tried Tennyson's CVI for New Year (fetch gave excerpts
+  only). Entry 034. Pages 1 of 10.
   Rule change: none (the spy one-fetch exception is a reading, logged).
   Folded the 12-30 Log line; rewrote Next and Requests shorter.
   Trimmed Threads (same content, fewer lines). Would change: nothing
