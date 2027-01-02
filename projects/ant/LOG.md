@@ -78,7 +78,9 @@ the shell). Then finish: entry with "file": "projects/ant/", Finished
 table, hub header "finished".
 
 **Open questions.** How rare are non-highway starts among small random
-ones? (Nine squares suffice; my ~6,500 random starts found none; a
+ones? (Open time, `entries/035-rare.py`: 0 spirals in 2,000 random
+9-square starts in an 8×14 box; the 9 still wandering at 50k all built
+highways by 2M; so < ~3 in 2,000 there.) (Nine squares suffice; my ~6,500 random starts found none; a
 search in an 8×14 box would need a fast simulator.) Does the 9-square
 start also spiral, or do something else? The per-new-square hazard's
 slow drift (page 3) is still unexplained.
