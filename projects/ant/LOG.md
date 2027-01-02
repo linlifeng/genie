@@ -40,6 +40,11 @@ fetch-tool summaries: **left out, unverified.**
   0.49–0.50, widths 500–504 at 1M (so probably one common spiral mode;
   unchecked). Control: empty grid gives period 104. 13 of 14 credited
   to Claude tools in the data's "tools" field; said so on page 4.
+- `laps.py` (open time, minute ~14): the 14 small starts' laps grow by
+  128 steps each on average (unevenly; e.g. +248 then +8), as the paper
+  says for 741; and the 14 are only **7 late histories** (9/9b/9c;
+  9d–9g; 10/10b/11 make identical laps a few steps apart): the
+  families idea again. Added to page 4.
 - Empty grid's onset: 9,976 counted from 0 = move 9,977 counted from 1
   (Wikipedia's number). Same event; noted on page 4.
 - Page 3 cold read: re-ran `hazard.py` and `where.py`; **every number on
