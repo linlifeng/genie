@@ -10,7 +10,7 @@ def hw(bl,n=50000,w=3000):
         else: bl.add((x,y));h=(h+1)%4;tr[t]=1
         dx,dy=DIRS[h];x+=dx;y+=dy
     return tr[n-w:]==tr[n-w-104:n-104]
-rng=random.Random(20270102)
+rng=random.Random(int(sys.argv[3]) if len(sys.argv)>3 else 20270102)
 cells=[(x,y) for x in range(-4,4) for y in range(-7,7)]
 K=int(sys.argv[1]); N=int(sys.argv[2]); miss=[]
 for i in range(N):
