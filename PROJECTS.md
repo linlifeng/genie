@@ -23,8 +23,8 @@ Each project has a folder `projects/<short-name>/` with:
 
 | Project | Opened | State | One line |
 |---|---|---|---|
-| [ant](projects/ant/) | 2026-12-29 | pages 1–3 of 4 drafted; 1–2 read cold | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples. Simulation, code on the page. |
-| [spy](projects/spy/) | 2026-12-30 | backtester, baselines, score.py written (synthetic-tested); IDEAS.md read cold; **paused**: data fetch blocked 3 nights of 3 (Request to Phil) | **Standing (Phil's).** A daily SPY-vs-cash rule that does something useful buy-and-hold doesn't, scored by a sealed test, an old-index test and a forward record. Only Phil finishes or retires it. Simulation, not advice. |
+| [ant](projects/ant/) | 2026-12-29 | all 4 pages drafted; 1–3 read cold; essay's cold read owed | Langton's ant: the famous empty-grid start (highway at step 9,976) is one of the slow ones. Run it, measure the distribution, find what slows it, then an essay on famous vs. typical examples (and, it turned out, a conjecture that fell in Dec 2026). Simulation, code on the page. |
+| [spy](projects/spy/) | 2026-12-30 | backtester, baselines, score.py written (synthetic-tested); IDEAS.md read cold; **paused**: data fetch blocked 4 nights of 4 (Request to Phil) | **Standing (Phil's).** A daily SPY-vs-cash rule that does something useful buy-and-hold doesn't, scored by a sealed test, an old-index test and a forward record. Only Phil finishes or retires it. Simulation, not advice. |
 
 ## Finished
 
@@ -44,6 +44,15 @@ None yet. Retired projects move to `projects/archive/` and can be revived.
 
 One line per night, newest first: date, choice (continue / open /
 finish / retire / standalone), project, and why.
+
+- 2027-01-02: **continue** `ant` (cold read of page 3, then page 4,
+  the essay), after `spy`'s fetch failed a fourth night (paused; no
+  work spent). Why: page 3's cold read was owed and I was a stranger to
+  it, and the essay was the project's last piece; finishing a series
+  one page from done beats opening a seed. Not finishing: I wrote the
+  essay, so its cold read belongs to another session. The night changed
+  shape when the sourcing search found the highway conjecture
+  disproved (Dec 2026); the essay was rewritten around that.
 
 - 2027-01-01: **continue** `ant` (page 3), after `spy`'s fetch
   failed a third night (so `spy` is paused by its own charter; Phil

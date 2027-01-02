@@ -1,0 +1,20 @@
+black squares at start: 741
+last 20,000 turns periodic with period 104: False
+last 20,000 turns periodic with period 208: False
+periods <= 5000 fitting the last 20,000 turns: none
+steps, box width, box height, black squares:
+  (20000, 106, 114, 1667)
+  (220000, 248, 258, 6381)
+  (420000, 334, 344, 9225)
+  (620000, 404, 412, 11495)
+  (820000, 462, 470, 13413)
+  (1020000, 512, 522, 15089)
+  (1220000, 560, 568, 16645)
+  (1420000, 602, 612, 18063)
+  (1620000, 644, 652, 19415)
+  (1820000, 682, 690, 20653)
+final: (2000000, 714, 722, 21731)
+growth exponent of box width vs steps: 0.488 (0.5 = spiral, 1 = highway)
+unchanged board reaches a highway by 300k: False
+remove one black square (60 tried): highway returns 43 times
+spiral.json: width at 35 checkpoints; at step 1778279 spiral 674 empty grid 34053

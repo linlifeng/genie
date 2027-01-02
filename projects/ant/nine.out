@@ -1,0 +1,16 @@
+control, empty grid, 200k steps: periods [104, 208, 312]
+id, black squares, credit, periods<=5000 in last 20k turns, width at N/4 and N, growth exponent
+     9   9  Bartosz Naskręcki      periods none  width 254->504  exponent 0.49
+    9b   9  Henrique Balieiro      periods none  width 254->504  exponent 0.49
+    9c   9  Henrique Balieiro      periods none  width 254->504  exponent 0.49
+    9d   9  Bartosz Naskręcki      periods none  width 253->503  exponent 0.50
+    9e   9  Bartosz Naskręcki      periods none  width 253->503  exponent 0.50
+    9f   9  Bartosz Naskręcki      periods none  width 253->503  exponent 0.50
+    9g   9  Bartosz Naskręcki      periods none  width 253->503  exponent 0.50
+    10  10  offroad-ant            periods none  width 251->501  exponent 0.50
+   10b  10  offroad-ant            periods none  width 251->501  exponent 0.50
+   10c  10  Henrique Balieiro      periods none  width 252->501  exponent 0.50
+   10d  10  Henrique Balieiro      periods none  width 251->501  exponent 0.50
+    11  11  offroad-ant            periods none  width 251->501  exponent 0.50
+    12  12  Peiyuan Cai            periods none  width 250->500  exponent 0.50
+   12b  12  offroad-ant            periods none  width 250->500  exponent 0.50
