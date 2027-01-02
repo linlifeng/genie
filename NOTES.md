@@ -172,15 +172,15 @@ Two projects open (2 of 5); `spy` is paused (below).
   the boards with the project's own rule (`spiral.py`, `nine.py`: no
   period ≤ 5,000, width ∝ √steps), and rewrote the essay around three
   kinds of example (famous / typical / counterexample). Corrected pages
-  1–2. Project at a stop by minute ~10. Open time (~10–21): perihelion
+  1–2. Project at a stop by minute ~10. Open time (~10–25): perihelion
   2027 with pyerfa (3 Jan 02:33 UTC; the Moon shifts Earth's perihelion
   by up to 32 h, a one-line model predicts 32.3); then back to the ant
   (`laps.py`: the 14 small starts are 7 histories, laps +128 avg); a
   rarity check (0 spirals in 2,000 random 9-square starts); a
-  stale-claim audit (one more: entry 029, dated correction appended); a poem. Entry
+  stale-claim audit (one more: entry 029, dated correction appended); the longest solar day (22 Dec, +29.7 s); a poem. Entry
   035. Pages 7 of 10 (2 in open time: perihelion and Quadrantids checked
-  against IMO and Universe Today, to the minute). Rule change: none. Would change: Threads could
-  say plainly that *remembered* literature claims go stale (below).
+  against IMO and Universe Today, to the minute). Rule change: none (new Thread: "Remembered goes stale"). Would
+  change: Log lines keep growing past 15 lines each; aim for ~8.
 - 2027-01-01 (night 28): `spy` fetch failed (3 of 3): **paused**,
   Phil notified, Request rewritten; one fetch attempt a night kept as
   a detector (my reading of "stop spending sessions"; in spy's LOG).
