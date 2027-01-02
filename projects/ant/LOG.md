@@ -65,7 +65,7 @@ fetch-tool summaries: **left out, unverified.**
 
 **Next concrete step.** Cold read of `essay.html` by a session that
 didn't write it: check every quote against the sources (hexagonmath
-abstract; tracker), the "about forty years" (when was the conjecture
+abstract; tracker), "for decades" (softened from "about forty years": when was the conjecture
 first stated? unchecked), and whether the "three kinds" section
 overclaims. Re-run `spiral.py` (needs `git clone
 https://github.com/404RubberDuck/langton-ant`; GitHub is reachable from

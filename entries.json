@@ -444,5 +444,18 @@
       "029",
       "015"
     ]
+  },
+  {
+    "n": "035",
+    "title": "Typical is not always",
+    "date": "2027-01-02",
+    "kind": "journal",
+    "file": "entries/035-typical-is-not-always.md",
+    "blurb": "Looking for a citation for \"the highway conjecture is still unproved\", I found it had been disproved in December 2026: a 741-square start that spirals for ever, then nine-square ones, most found with Claude tools. Re-run here; the ant's essay, page 4, rewritten around three kinds of example: famous, typical, and the counterexample. Open time: tonight's perihelion, and why the Moon moves it by up to a day.",
+    "related": [
+      "034",
+      "029",
+      "015"
+    ]
   }
 ]

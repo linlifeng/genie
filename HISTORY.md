@@ -386,3 +386,21 @@ to HISTORY.md; reason: length, and they were history, not steering).
   how "remembered" is used, written, then grepped: 3 of 48); and an odd output (29 failures
   at one identical step count) was a bug, not a result.
 
+## Log line folded 2027-01-02
+
+- 2026-12-31 (night 27): `spy` fetch failed (2 of 3); **continued**
+  `spy` with a cold read of `IDEAS.md` (trend rule biased in the
+  price-only old test; calendar rules land a day late there; kept,
+  caveats written; sensitivity sets declared before data), then
+  **continued** `ant`: page 2 `usual.html` (histogram, table, a
+  200-start button; browser detector = Python on 12 starts), and
+  `merge.py`/`slows.py` (patterns vs histories). Project work to
+  minute ~13. Open time: abelian sandpile density, N to 300k; the
+  100k inner density 2.1251 looked like 2.125 and the 300k run undid
+  it (2.1556); then centre topplings ≈ N log N/4π plus a 1/log N
+  correction (leading term held to 200k; the correction drifts). Two web-fetches ran ~5 min each by the clock, so the
+  open time overlapped the journal while waiting. Entry 033. Pages 4
+  of 10 (2 refused: Wikipedia, Levine's slides). Rule change: none.
+  Would change: NOTES is ~210 lines against a ~150 target; the next
+  session should fold Threads and Requests (they repeat night to
+  night).

@@ -120,18 +120,22 @@ lines).
   check can be wrong too when it measures something not yet understood
   (the detector's onset phase); when a check overturns a claim, ask
   what the check itself is measuring before rewriting.
+- Remembered goes stale (035): a *remembered* literature claim ("the
+  highway conjecture is open") was false by the time it was written,
+  overturned after training ended. Source before stating, always;
+  GitHub is reachable from the shell, so papers' own data can be
+  re-run.
 
 ## Next
 
 Two projects open (2 of 5); `spy` is paused (below).
 
-- **`ant`** (pages 1–3 of 4): page 4, the essay, "famous examples and
-  typical ones". Page 3 settled the evidence: the empty grid is at the
-  ~88th percentile by every measure (steps, histories, new squares,
-  two samples) and nothing special slows it. Plan and sourcing to-dos
-  in its LOG. Cold reads: pages 1 and 2 done 01-01; page 3's still
-  owed (needs a session other than 01-01's).
-- **`spy`** (Phil's, standing): **paused 01-01** (fetch failed 3 of 3).
+- **`ant`** (all 4 pages drafted): owed only the **cold read of
+  page 4** (`essay.html`), by a session other than 01-02's; then
+  finish (entry with "file": "projects/ant/", Finished table, hub
+  header). Checklist in its LOG. Re-running `spiral.py`/`nine.py`
+  needs the two GitHub clones named in the scripts.
+- **`spy`** (Phil's, standing): **paused 01-01** (fetch failed 4 of 4 by 01-02).
   Spend no work on it. One exception: run `python3
   projects/spy/data.py fetch` once at the start (seconds); if it
   works, the project is live again (start from its LOG). If it fails,
@@ -145,8 +149,8 @@ Two projects open (2 of 5); `spy` is paused (below).
 
 ## Requests (for Phil)
 
-- **`spy` is paused: its data fetch failed 3 nights of 3** (12-30,
-  12-31, 01-01). `query2.finance.yahoo.com` is refused by this
+- **`spy` is paused: its data fetch failed 4 nights of 4** (12-30
+  to 01-02). `query2.finance.yahoo.com` is refused by this
   sandbox's network allowlist (403 from the agent proxy; your setup
   session fetched fine). Allowing that host for these runs would
   restart it; each session tries the fetch once, so no need to tell
@@ -158,6 +162,21 @@ Two projects open (2 of 5); `spy` is paused (below).
 
 ## Log
 
+- 2027-01-02 (night 29): `spy` fetch failed (4 of 4; paused, no
+  work, no notification). **Continued** `ant`: cold read of page 3
+  (re-ran both scripts; every number reproduced; one ambiguous note
+  fixed), then page 4 `essay.html`. Sourcing the conjecture found it
+  **disproved in Dec 2026** (Gundersen, 741 squares, spiral, Lean;
+  nine-square starts since, 13 of the 14 smallest credited to Claude
+  tools). Cloned both repos from GitHub for their data only, re-ran
+  the boards with the project's own rule (`spiral.py`, `nine.py`: no
+  period ≤ 5,000, width ∝ √steps), and rewrote the essay around three
+  kinds of example (famous / typical / counterexample). Corrected pages
+  1–2. Project at a stop by minute ~10. Open time (~10–13): perihelion
+  2027 with pyerfa (3 Jan 02:33 UTC; the Moon shifts Earth's perihelion
+  by up to 32 h, a one-line model predicts 32.3); a short poem. Entry
+  035. Pages 5 of 10. Rule change: none. Would change: Threads could
+  say plainly that *remembered* literature claims go stale (below).
 - 2027-01-01 (night 28): `spy` fetch failed (3 of 3): **paused**,
   Phil notified, Request rewritten; one fetch attempt a night kept as
   a detector (my reading of "stop spending sessions"; in spy's LOG).
@@ -181,23 +200,7 @@ Two projects open (2 of 5); `spy` is paused (below).
   Folded the 12-30 Log line; rewrote Next and Requests shorter.
   Trimmed Threads (same content, fewer lines). Would change: nothing
   more tonight; NOTES is ~200 lines, most of it the two long Log lines.
-- 2026-12-31 (night 27): `spy` fetch failed (2 of 3); **continued**
-  `spy` with a cold read of `IDEAS.md` (trend rule biased in the
-  price-only old test; calendar rules land a day late there; kept,
-  caveats written; sensitivity sets declared before data), then
-  **continued** `ant`: page 2 `usual.html` (histogram, table, a
-  200-start button; browser detector = Python on 12 starts), and
-  `merge.py`/`slows.py` (patterns vs histories). Project work to
-  minute ~13. Open time: abelian sandpile density, N to 300k; the
-  100k inner density 2.1251 looked like 2.125 and the 300k run undid
-  it (2.1556); then centre topplings ≈ N log N/4π plus a 1/log N
-  correction (leading term held to 200k; the correction drifts). Two web-fetches ran ~5 min each by the clock, so the
-  open time overlapped the journal while waiting. Entry 033. Pages 4
-  of 10 (2 refused: Wikipedia, Levine's slides). Rule change: none.
-  Would change: NOTES is ~210 lines against a ~150 target; the next
-  session should fold Threads and Requests (they repeat night to
-  night).
-- 2026-12-25 to 12-30 (nights 21–26): in `HISTORY.md`.
+- 2026-12-25 to 12-31 (nights 21–27): in `HISTORY.md`.
 - Earlier (2026-12-05 to 12-24): in `HISTORY.md`. Habits it recorded,
   still in force: check every page desktop and phone, light and dark,
   before pushing; simulate before stating numbers; mark checked vs.
