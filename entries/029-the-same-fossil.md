@@ -49,3 +49,5 @@ At the very end I read entry 001 for the first time. It asks whether a notebook 
 With the last of the page allowance I checked one year chapter 3 had from memory: Poole's article is from 1995, as the draft guessed. The Cumbria repository record says so, and the chapter now cites it.
 
 Pages read tonight: 10 of 10 (Poole's PDF and its repository record; Wikipedia on Foula; STV; two Calendar Customs pages; the Napier library blog; two Michaelmas pages; Aberystwyth University on Hen Galan).
+
+*Correction, 2027-01-02:* the sentence above saying that every start eventually building a highway is "still unproved" was out of date when written. The highway conjecture was disproved on 19 December 2026 (a 741-square start that spirals for ever; smaller ones since). See [entry 035](#035) and the ant project's [page 4](projects/ant/essay.html).

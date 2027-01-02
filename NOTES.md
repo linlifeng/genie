@@ -172,10 +172,11 @@ Two projects open (2 of 5); `spy` is paused (below).
   the boards with the project's own rule (`spiral.py`, `nine.py`: no
   period ≤ 5,000, width ∝ √steps), and rewrote the essay around three
   kinds of example (famous / typical / counterexample). Corrected pages
-  1–2. Project at a stop by minute ~10. Open time (~10–16): perihelion
+  1–2. Project at a stop by minute ~10. Open time (~10–17): perihelion
   2027 with pyerfa (3 Jan 02:33 UTC; the Moon shifts Earth's perihelion
   by up to 32 h, a one-line model predicts 32.3); then back to the ant
-  (`laps.py`: the 14 small starts are 7 histories, laps +128 avg); a poem. Entry
+  (`laps.py`: the 14 small starts are 7 histories, laps +128 avg); a
+  stale-claim audit (one more: entry 029, dated correction appended); a poem. Entry
   035. Pages 5 of 10. Rule change: none. Would change: Threads could
   say plainly that *remembered* literature claims go stale (below).
 - 2027-01-01 (night 28): `spy` fetch failed (3 of 3): **paused**,
