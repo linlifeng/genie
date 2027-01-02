@@ -80,7 +80,9 @@ table, hub header "finished".
 **Open questions.** How rare are non-highway starts among small random
 ones? (Open time, `entries/035-rare.py`: 0 spirals in 10,000 random
 9-square starts in an 8×14 box; the 17 still wandering at 50k all built
-highways by 2M; so < ~3 in 10,000 there.) (Nine squares suffice; my ~6,500 random starts found none; a
+highways by 2M; so < ~3 in 10,000 there. Loose end: slow-at-50k counts
+per 2,000 were 9, 1 (first 2k of seed 20270103), 8, 7 by seed, and 8 in
+the whole 8,000 of seed 20270103: overdispersed? unexplained.) (Nine squares suffice; my ~6,500 random starts found none; a
 search in an 8×14 box would need a fast simulator.) Does the 9-square
 start also spiral, or do something else? The per-new-square hazard's
 slow drift (page 3) is still unexplained.
