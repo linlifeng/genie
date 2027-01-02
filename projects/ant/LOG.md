@@ -45,6 +45,11 @@ fetch-tool summaries: **left out, unverified.**
   says for 741; and the 14 are only **7 late histories** (9/9b/9c;
   9d–9g; 10/10b/11 make identical laps a few steps apart): the
   families idea again. Added to page 4.
+- Last minutes, the 741 start's laps (east-record method): late laps
+  15,640, 15,768, 15,896, 16,024: +128 exactly each. Mod 128 they are 24
+  vs the paper's first lap 2,488 ≡ 56: differ by 32, one side's worth
+  of growth, as expected when laps are timed from the east side rather
+  than the paper's start corner. Consistent; not a full lap-by-lap check.
 - Empty grid's onset: 9,976 counted from 0 = move 9,977 counted from 1
   (Wikipedia's number). Same event; noted on page 4.
 - Page 3 cold read: re-ran `hazard.py` and `where.py`; **every number on
